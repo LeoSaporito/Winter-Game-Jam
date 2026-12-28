@@ -212,17 +212,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PhysicsObject
   velocity: {x: 0, y: 0}
-  mass: 8
+  isGrabbed: 0
   apexHeight: 3.5
   apexTime: 0.5
-  groundCheckOffset: {x: 0, y: -0.4, z: 0}
-  groundCheckSize: {x: 0.85, y: 0.25, z: 0}
+  isGrounded: 0
   groundedLayer:
     serializedVersion: 2
-    m_Bits: 64
-  HitWall: 0
-  hitWallCheckOffset: {x: 0, y: 0, z: 0}
-  hitWallCheckSize: {x: 0, y: 0, z: 0}
-  wallLayer:
-    serializedVersion: 2
     m_Bits: 192
+  friction: 0.9
+  decelerationTime: 0.2
+  maxSpeed: 3

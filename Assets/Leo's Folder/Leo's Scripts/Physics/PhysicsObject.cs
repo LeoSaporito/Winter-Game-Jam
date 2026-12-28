@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 public class PhysicsObject : MonoBehaviour
@@ -5,26 +6,23 @@ public class PhysicsObject : MonoBehaviour
     [Header("Data")]
     public Vector2 velocity;
     private Rigidbody2D rb;
+    public bool isGrabbed;
 
     [Header("Gravity")]
-    public float mass;
     private float gravity;
     public float apexHeight;
     public float apexTime;
     private float terminalVelocity;
 
-    [Header("Ground Check")]
-    public bool IsGrounded { get; private set; }
-    public Vector3 groundCheckOffset;
-    public Vector3 groundCheckSize;
+    [Header("Grounded Check")]
+    public bool isGrounded;
     public LayerMask groundedLayer;
 
-    [Header("Side Check")]
-    public bool HitWall;
-    //{ get; private set; }
-    public Vector3 hitWallCheckOffset;
-    public Vector3 hitWallCheckSize;
-    public LayerMask wallLayer;
+    [Header("Friction")]
+    public float friction;
+    private float deceleration;
+    public float decelerationTime;
+    public float maxSpeed;
 
     private void Awake()
     {
@@ -32,15 +30,26 @@ public class PhysicsObject : MonoBehaviour
 
         gravity = -2 * apexHeight / Mathf.Pow(apexTime, 2);
         terminalVelocity = gravity * apexTime;
+
+        deceleration = maxSpeed / decelerationTime;
     }
-    void Start()
-    {
-    }
+
     public void SimulateUpdate()
     {
-        GroundCheck();
-        HitWallCheck();
+        if (!isGrabbed && velocity.x != 0)
+        {
+            Friction();
+        }
     }
+    public void Movement(float movement)
+    {
+        velocity.x = movement;
+    }
+    public void Friction()
+    {
+        velocity.x = Mathf.MoveTowards(velocity.x, 0, deceleration * Time.deltaTime);
+    }
+
     public void SimulateFixedUpdate()
     {
         Gravity();
@@ -49,56 +58,32 @@ public class PhysicsObject : MonoBehaviour
     }
     private void Gravity()
     {
-        if (!IsGrounded)
+        if (!isGrounded)
         {
             velocity.y += gravity * Time.fixedDeltaTime;
+            velocity.y = Mathf.Clamp(velocity.y, terminalVelocity, velocity.y);
         }
         else
         {
             velocity.y = 0f;
         }
     }
-    private void GroundCheck()
-    {
-        if (velocity.y > 0)
-        {
-            IsGrounded = false;
-            
-            return;
-        }
 
-        IsGrounded = Physics2D.OverlapBox(transform.position + groundCheckOffset, groundCheckSize, 0, groundedLayer);
-    }
-    private void HitWallCheck()
-    {
-        if (HitWall)
-        {
-            velocity.x = 0f;
-        }
-
-        HitWall = Physics2D.OverlapBox(transform.position + hitWallCheckOffset, hitWallCheckSize, 0, wallLayer);
-    }
-    public void Movement(float movement)
-    {
-        velocity.x = movement;
-
-        HitWall = false;
-    }
-    public void Jump(float velocityY)
-    {
-        velocity.y = velocityY;
-
-        IsGrounded = false;
-
-        //print("recieved from physics object");
-    }
-    public float GetJumpHeight(float height)
-    {
-        return Mathf.Sqrt(2F * Mathf.Abs(gravity) * height);
-    }
-    private void OnDrawGizmos()
+    /*private void OnDrawGizmos()
     {
         Gizmos.DrawWireCube(transform.position + groundCheckOffset, groundCheckSize);
         Gizmos.DrawWireCube(transform.position + hitWallCheckOffset, hitWallCheckSize);
+    }*/
+    private void OnCollisionStay2D(Collision2D collision)
+    {
+/*        print(collision.gameObject.layer);
+        print(groundedLayer);*/
+        isGrounded = true;
+    }
+    private void OnCollisionExit2D(Collision2D collision)
+    {
+/*        print(collision.gameObject.layer);
+        print(groundedLayer);*/
+        isGrounded = false;
     }
 }

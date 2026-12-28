@@ -105,7 +105,7 @@ GameObject:
   - component: {fileID: 837186645185441379}
   - component: {fileID: 445780191632418948}
   - component: {fileID: 794584968548241508}
-  - component: {fileID: 5849971284863214730}
+  - component: {fileID: 3634497703793437238}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -127,6 +127,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 6311788322643632581}
+  - {fileID: 1826870944591253284}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &4175612210786735165
@@ -332,26 +333,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eb23a86715d257e47adb697c156721ae, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
-  grabHitbox: {fileID: 0}
+  playerGrab: {fileID: 6928395732024101178}
   directionalInput: {x: 0, y: 0}
-  horizontalVelocity: 0
-  direction: 0
   facingRight: 0
   maxSpeed: 6
   accelerationTime: 0.2
   decelerationTime: 0.1
   jumpHeight: 2.5
   grabbedObj: {fileID: 0}
-  isGrabbing: 0
   grabMaxSpeed: 3
   grabAccelerationTime: 1
   grabDecelerationTime: 0.1
-  canGrab: 0
-  grabCheckOffset: {x: 0.24, y: -0.39, z: 0}
-  grabCheckSize: {x: 0.62, y: 0.71, z: 0}
-  grabLayer:
-    serializedVersion: 2
-    m_Bits: 128
+  isGrabbing: 0
 --- !u!114 &794584968548241508
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -364,7 +357,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 33f5f01a1c62a674bb979c54696c20b5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
---- !u!114 &5849971284863214730
+--- !u!114 &3634497703793437238
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -373,9 +366,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 5092050755015873713}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 723c858b30c6ee742ba2eea487595e87, type: 3}
+  m_Script: {fileID: 11500000, guid: b0983a0463164fc49a98ae8fedec8c05, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PhysicsObject
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerPhysics
   velocity: {x: 0, y: 0}
   mass: 1
   apexHeight: 2
@@ -384,10 +377,102 @@ MonoBehaviour:
   groundCheckSize: {x: 0.69, y: 0.2, z: 0}
   groundedLayer:
     serializedVersion: 2
-    m_Bits: 64
+    m_Bits: 192
   HitWall: 0
   hitWallCheckOffset: {x: 0, y: 0, z: 0}
   hitWallCheckSize: {x: 0.85, y: 1.4, z: 0}
   wallLayer:
     serializedVersion: 2
     m_Bits: 192
+--- !u!1 &8778633416714189872
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1826870944591253284}
+  - component: {fileID: 47670648062660330}
+  - component: {fileID: 6928395732024101178}
+  m_Layer: 0
+  m_Name: GrabHitbox
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1826870944591253284
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8778633416714189872}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.35, y: -0.189, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5696666825530760857}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!61 &47670648062660330
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8778633416714189872}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 0.7865639, y: 0.6110679}
+  m_EdgeRadius: 0
+--- !u!114 &6928395732024101178
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8778633416714189872}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99c4c9249fba67c4ea9d37edb650d96f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerGrab
+  detectedObject: {fileID: 0}

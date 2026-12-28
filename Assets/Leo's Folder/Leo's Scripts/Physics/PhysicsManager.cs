@@ -4,17 +4,24 @@ using System.Collections.Generic;
 
 public class PhysicsManager : MonoBehaviour
 {
+    public PlayerPhysics playerPhysics;
     [SerializeField]private List<PhysicsObject> physicsObjects = new List<PhysicsObject>();
-    
+
+    private void Start()
+    {
+        playerPhysics = FindFirstObjectByType<PlayerPhysics>();
+    }
     void Update()
     {
-        foreach(PhysicsObject obj in physicsObjects)
+        playerPhysics.SimulateUpdate();
+        foreach (PhysicsObject obj in physicsObjects)
         {
             obj.SimulateUpdate();
         }
     }
     void FixedUpdate()
     {
+        playerPhysics.SimulateFixedUpdate();
         foreach(PhysicsObject obj in physicsObjects)
         {
             obj.SimulateFixedUpdate();

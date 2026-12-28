@@ -3,7 +3,8 @@ using UnityEngine.InputSystem;
 
 public class PlayerController : MonoBehaviour
 {
-    PlayerMovement playerMovement;
+    [SerializeField] private PlayerMovement playerMovement;
+    [SerializeField] private PlayerGrab playerGrab;
     private void Awake()
     {
         playerMovement = GetComponent<PlayerMovement>();
@@ -21,13 +22,13 @@ public class PlayerController : MonoBehaviour
     }
     public void OnGrab(InputAction.CallbackContext context)
     {
-        if (context.performed)
+        if (context.performed && playerGrab.CanGrab)
         {
-            playerMovement.isGrabbing = true;
+            playerGrab.isGrabbing = true;
         }
         if (context.canceled)
         {
-            playerMovement.isGrabbing = false;
+            playerGrab.isGrabbing = false;
         }
     }
 }
