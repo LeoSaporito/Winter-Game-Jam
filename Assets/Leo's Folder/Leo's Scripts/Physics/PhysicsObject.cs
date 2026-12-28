@@ -88,6 +88,8 @@ public class PhysicsObject : MonoBehaviour
         velocity.y = velocityY;
 
         IsGrounded = false;
+
+        print("recieved from physics object");
     }
     public float GetJumpHeight(float height)
     {
