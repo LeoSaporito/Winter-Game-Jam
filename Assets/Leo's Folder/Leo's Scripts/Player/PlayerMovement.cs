@@ -10,6 +10,8 @@ public class PlayerMovement : MonoBehaviour
     [Header("Data")]
     public Vector2 directionalInput;
     public float horizontalVelocity;
+    public int direction;
+    public bool facingRight;
 
     [Header("Acceleration and Deceleration")]
     public float maxSpeed;
@@ -23,6 +25,7 @@ public class PlayerMovement : MonoBehaviour
     private float jumpVelocity;
 
     [Header("Grab")]
+    public GameObject grabbedObj;
     public bool isGrabbing;
     public float grabMaxSpeed;
     public float grabAccelerationTime;
@@ -50,35 +53,68 @@ public class PlayerMovement : MonoBehaviour
 
         grabAcceleration = maxSpeed / grabAccelerationTime;
         grabDeceleration = maxSpeed / grabDecelerationTime;
+
+        direction = 1;
+        facingRight = true;
     }
 
     private void Update()
     {
+        GrabCheck();
+        Grabing();
+
         Vector2 movement = new Vector2();
 
         if (directionalInput.x > 0)
         {
             movement.x += 1;
+
+            if (!facingRight && grabbedObj == null)
+            {
+                direction = 1;
+                FlipDirection(direction);
+            }
         }
         if (directionalInput.x < 0)
         {
-            movement.x -= 1;
-        }
+            movement.x -= 1;            
 
-        GrabCheck();
+            if (facingRight && grabbedObj == null)
+            {
+                direction = -1;
+                FlipDirection(direction);
+            }
+        }
 
         MovementUpdate(movement);
     }
     private void MovementUpdate(Vector2 movement)
     {
-        if (movement.x != 0f)
+        if (canGrab && isGrabbing)
         {
-            horizontalVelocity += movement.x * acceleration * Time.deltaTime;
-            horizontalVelocity = Mathf.Clamp(horizontalVelocity, -maxSpeed, maxSpeed);
+            PhysicsObject objPhysicsObject = grabbedObj.GetComponent<PhysicsObject>();
+
+            if (movement.x != 0f)
+            {
+                horizontalVelocity += (movement.x * grabAcceleration * Time.deltaTime);
+                horizontalVelocity = Mathf.Clamp(horizontalVelocity, -grabMaxSpeed, grabMaxSpeed);
+            }
+            else
+            {
+                horizontalVelocity = Mathf.MoveTowards(horizontalVelocity, 0, (grabDeceleration * Time.deltaTime));
+            }
         }
-        else
+        else 
         {
-            horizontalVelocity = Mathf.MoveTowards(horizontalVelocity, 0, deceleration * Time.deltaTime);
+            if (movement.x != 0f)
+            {
+                horizontalVelocity += movement.x * acceleration * Time.deltaTime;
+                horizontalVelocity = Mathf.Clamp(horizontalVelocity, -maxSpeed, maxSpeed);
+            }
+            else
+            {
+                horizontalVelocity = Mathf.MoveTowards(horizontalVelocity, 0, deceleration * Time.deltaTime);
+            }
         }
 
         physicsObject.Movement(horizontalVelocity);
@@ -89,10 +125,31 @@ public class PlayerMovement : MonoBehaviour
     }
     public void GrabCheck()
     {
-        canGrab = Physics2D.OverlapBox(transform.position + grabCheckOffset, grabCheckSize, 0, grabLayer);
+        canGrab = Physics2D.OverlapBox(transform.position + new Vector3(grabCheckOffset.x * direction, grabCheckOffset.y, grabCheckOffset.z), grabCheckSize, 0, grabLayer);
+    }
+    public void Grabing()
+    {
+        if (canGrab && isGrabbing)
+        {
+            grabbedObj = Physics2D.OverlapBox(transform.position + new Vector3(grabCheckOffset.x * direction, grabCheckOffset.y, grabCheckOffset.z), grabCheckSize, 0, grabLayer).gameObject;
+
+            PhysicsObject objPhysicsObject = grabbedObj.GetComponent<PhysicsObject>();
+
+            objPhysicsObject.velocity.x = physicsObject.velocity.x;
+        }
+        else
+        {
+            grabbedObj = null;
+        }
+    }
+    private void FlipDirection(int facingDirection)
+    {
+        facingRight = !facingRight;
+
+        transform.localScale = new Vector3(transform.localScale.x * facingDirection, transform.localScale.y, transform.localScale.z);
     }
     private void OnDrawGizmos()
     {
-        Gizmos.DrawWireCube(transform.position + grabCheckOffset, grabCheckSize);
+        Gizmos.DrawWireCube(transform.position + new Vector3(grabCheckOffset.x * direction, grabCheckOffset.y, grabCheckOffset.z), grabCheckSize);
     }
 }

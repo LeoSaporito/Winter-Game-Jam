@@ -271,6 +271,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PhysicsObject
   velocity: {x: 0, y: 0}
+  mass: 8
   apexHeight: 3.5
   apexTime: 0.5
   groundCheckOffset: {x: 0, y: -0.4, z: 0}
@@ -791,9 +792,10 @@ MonoBehaviour:
   accelerationTime: 0.2
   decelerationTime: 0.1
   jumpHeight: 2
+  grabbedObj: {fileID: 0}
   isGrabbing: 0
   grabMaxSpeed: 5
-  grabAccelerationTime: 0.35
+  grabAccelerationTime: 1
   grabDecelerationTime: 0.1
   canGrab: 0
   grabCheckOffset: {x: 0.24, y: -0.39, z: 0}
@@ -932,6 +934,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PhysicsObject
   velocity: {x: 0, y: 0}
+  mass: 1
   apexHeight: 2
   apexTime: 0.4
   groundCheckOffset: {x: 0, y: -0.7, z: 0}

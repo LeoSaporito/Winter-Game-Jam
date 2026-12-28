@@ -7,6 +7,7 @@ public class PhysicsObject : MonoBehaviour
     private Rigidbody2D rb;
 
     [Header("Gravity")]
+    public float mass;
     private float gravity;
     public float apexHeight;
     public float apexTime;
