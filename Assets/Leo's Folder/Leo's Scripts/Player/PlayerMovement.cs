@@ -46,8 +46,6 @@ public class PlayerMovement : MonoBehaviour
 
     private void Start()
     {
-        jumpVelocity = physicsObject.GetJumpHeight(jumpHeight);
-
         acceleration = maxSpeed / accelerationTime;
         deceleration = maxSpeed / decelerationTime;
 
@@ -56,6 +54,8 @@ public class PlayerMovement : MonoBehaviour
 
         direction = 1;
         facingRight = true;
+
+        jumpVelocity = physicsObject.GetJumpHeight(jumpHeight);
     }
 
     private void Update()

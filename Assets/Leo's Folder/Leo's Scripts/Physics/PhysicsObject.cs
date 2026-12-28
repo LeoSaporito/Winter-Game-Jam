@@ -29,11 +29,12 @@ public class PhysicsObject : MonoBehaviour
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
+
+        gravity = -2 * apexHeight / Mathf.Pow(apexTime, 2);
+        terminalVelocity = gravity * apexTime;
     }
     void Start()
     {
-        gravity = -2 * apexHeight / Mathf.Pow(apexTime, 2);
-        terminalVelocity = gravity * apexTime;
     }
     public void SimulateUpdate()
     {
@@ -56,6 +57,9 @@ public class PhysicsObject : MonoBehaviour
         {
             velocity.y = 0f;
         }
+
+        print("Velocity Y: " + velocity.y);
+        print("IsGrounded: " + IsGrounded);
     }
     private void GroundCheck()
     {
@@ -85,11 +89,15 @@ public class PhysicsObject : MonoBehaviour
     }
     public void Jump(float velocityY)
     {
+        print("Jump called!");
+        print("IsGrounded: " + IsGrounded);
+        print("Jump velocity: " + velocityY);
+
         velocity.y = velocityY;
 
         IsGrounded = false;
 
-        print("recieved from physics object");
+        //print("recieved from physics object");
     }
     public float GetJumpHeight(float height)
     {
