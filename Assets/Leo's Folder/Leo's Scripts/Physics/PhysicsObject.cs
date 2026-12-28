@@ -57,9 +57,6 @@ public class PhysicsObject : MonoBehaviour
         {
             velocity.y = 0f;
         }
-
-        print("Velocity Y: " + velocity.y);
-        print("IsGrounded: " + IsGrounded);
     }
     private void GroundCheck()
     {
@@ -89,10 +86,6 @@ public class PhysicsObject : MonoBehaviour
     }
     public void Jump(float velocityY)
     {
-        print("Jump called!");
-        print("IsGrounded: " + IsGrounded);
-        print("Jump velocity: " + velocityY);
-
         velocity.y = velocityY;
 
         IsGrounded = false;
