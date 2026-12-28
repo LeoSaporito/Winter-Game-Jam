@@ -209,6 +209,7 @@ GameObject:
   - component: {fileID: 778553484}
   - component: {fileID: 778553483}
   - component: {fileID: 778553485}
+  - component: {fileID: 778553486}
   m_Layer: 0
   m_Name: Little Guy
   m_TagString: Untagged
@@ -336,6 +337,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &778553486
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 778553482}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6620e27a1affbd84faddfba5b11f6124, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FinishingPoint
 --- !u!1 &828393517
 GameObject:
   m_ObjectHideFlags: 0
