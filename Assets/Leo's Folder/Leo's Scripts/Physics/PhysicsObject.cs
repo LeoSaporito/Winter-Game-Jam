@@ -7,6 +7,7 @@ public class PhysicsObject : MonoBehaviour
     [Header("Data")]
     public Vector2 velocity;
     public bool isGrabbed;
+    private Collider2D col;
 
     [Header("Rigidbody")]
     private Rigidbody2D rb;
@@ -35,6 +36,7 @@ public class PhysicsObject : MonoBehaviour
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
+        col = GetComponent<Collider2D>();
 
         gravity = -2 * apexHeight / Mathf.Pow(apexTime, 2);
         terminalVelocity = gravity * apexTime;
@@ -44,7 +46,7 @@ public class PhysicsObject : MonoBehaviour
 
     public void SimulateUpdate()
     {
-        GroundedCheck();        
+        GroundedCheck();
     }
     public void Movement(Vector2 movementVelocity)
     {
@@ -79,45 +81,48 @@ public class PhysicsObject : MonoBehaviour
         {
             return;
         }
-        else if (!isGravity && isGrounded && !isGrabbed)
+        else if (!isGravity && !isGrabbed)
         {
-            velocity.y = 0f;
             Friction();
 
             return;
         }
-        else if (isGravity && !isGrounded && !isGrabbed ||
-            isGravity && isGrounded && !isGrabbed)
+        else if (isGrounded)
+        {
+            velocity.y = 0f;
+        }
+        else if (isGravity && !isGrabbed)
         {
             velocity.x = 0f;
 
             velocity.y += gravity * Time.fixedDeltaTime;
             velocity.y = Mathf.Clamp(velocity.y, terminalVelocity, velocity.y);
 
-            return;
-        }    
+            return;        
+        }
     }
     public void Friction()
     {
         velocity.x = Mathf.MoveTowards(velocity.x, 0, deceleration * Time.deltaTime);
+        velocity.y = Mathf.MoveTowards(velocity.y, 0, deceleration * Time.deltaTime);
     }
 
     private void GroundedCheck()
     {
-        isGrounded = Physics2D.OverlapBox(transform.position + groundCheckOffset, groundCheckSize, 0, groundedLayer);
-    }
+        Collider2D[] hits = Physics2D.OverlapBoxAll(transform.position + groundCheckOffset, groundCheckSize, 0, groundedLayer);
 
-    /*private void OnDrawGizmos()
-    {
-        Gizmos.DrawWireCube(transform.position + groundCheckOffset, groundCheckSize);
-        Gizmos.DrawWireCube(transform.position + hitWallCheckOffset, hitWallCheckSize);
-    }*/
+        foreach (Collider2D hit in hits)
+        {
+            if (hit == col) { continue; }
+            
+            isGrounded = Physics2D.OverlapBox(transform.position + groundCheckOffset, groundCheckSize, 0, groundedLayer);            
+        }
+
+        //Collider2D hit = Physics2D.OverlapBox(transform.position + groundCheckOffset, groundCheckSize, 0, groundedLayer);
+    }
     private void OnCollisionEnter2D(Collision2D collision)
-    {
-/*        print(collision.gameObject.layer);
-        print(groundedLayer);*/
-        
-        if (collision.gameObject.CompareTag("Ground") || collision.gameObject.CompareTag("Interactable") && !this)
+    {        
+        if (collision.gameObject.CompareTag("Ground") || collision.gameObject.CompareTag("Interactable"))
         {
             isGravity = true;
 
@@ -126,8 +131,8 @@ public class PhysicsObject : MonoBehaviour
     }
 /*    private void OnCollisionExit2D(Collision2D collision)
     {
-        *//*        print(collision.gameObject.layer);
-                print(groundedLayer);*//*
+        print(collision.gameObject.layer);
+        print(groundedLayer);
 
         isGravity = false;
     }*/

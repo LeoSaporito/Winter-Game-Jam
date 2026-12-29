@@ -151,3 +151,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6620e27a1affbd84faddfba5b11f6124, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FinishingPoint
+  stageManager: {fileID: 0}

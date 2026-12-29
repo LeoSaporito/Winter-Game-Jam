@@ -74,8 +74,8 @@ public class PlayerPhysics : MonoBehaviour
     {
         return Mathf.Sqrt(2F * Mathf.Abs(gravity) * height);
     }
-/*    private void OnDrawGizmos()
+    private void OnDrawGizmos()
     {
         Gizmos.DrawWireCube(transform.position + groundCheckOffset, groundCheckSize);
-    }*/
+    }
 }

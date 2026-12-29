@@ -12,6 +12,7 @@ public class PlayerMovement : MonoBehaviour
     public Vector2 velocity;
     public int direction;
     public bool facingRight;
+    public bool levelCompleted;
 
     [Header("Acceleration and Deceleration")]
     public float maxSpeed;
@@ -36,6 +37,7 @@ public class PlayerMovement : MonoBehaviour
     private void Awake()
     {
         playerPhysics = GetComponent<PlayerPhysics>();
+        playerGrab = GetComponentInChildren<PlayerGrab>();
     }
 
     private void Start()
@@ -51,6 +53,15 @@ public class PlayerMovement : MonoBehaviour
 
     private void Update()
     {
+        if (levelCompleted) 
+        {
+            velocity.x = Mathf.MoveTowards(velocity.x, 0, deceleration * Time.deltaTime);
+
+            playerPhysics.Movement(velocity.x);
+
+            return; 
+        }
+        
         Vector2 movement = new Vector2();
 
         if (directionalInput.x > 0)
@@ -81,24 +92,7 @@ public class PlayerMovement : MonoBehaviour
         playerPhysics.Movement(velocity.x);
     }
     private void MovementUpdate(Vector2 movement)
-    {
-/*        if (isGrabbing)
-        {
-            PhysicsObject objPhysicsObject = grabbedObj.GetComponent<PhysicsObject>();
-
-            if (movement.x != 0f)
-            {
-                horizontalVelocity += (movement.x * grabAcceleration * Time.deltaTime);
-                horizontalVelocity = Mathf.Clamp(horizontalVelocity, -grabMaxSpeed, grabMaxSpeed);
-            }
-            else
-            {
-                horizontalVelocity = Mathf.MoveTowards(horizontalVelocity, 0, (grabDeceleration * Time.deltaTime));
-            }
-        }
-        else 
-        {*/
-        
+    {        
         if (movement.x != 0f)
         {
             velocity.x += movement.x * acceleration * Time.deltaTime;

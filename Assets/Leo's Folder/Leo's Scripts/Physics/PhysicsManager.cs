@@ -7,7 +7,7 @@ public class PhysicsManager : MonoBehaviour
     public PlayerPhysics playerPhysics;
     [SerializeField]private List<PhysicsObject> physicsObjects = new List<PhysicsObject>();
 
-    private void Start()
+    private void Awake()
     {
         playerPhysics = FindFirstObjectByType<PlayerPhysics>();
     }
