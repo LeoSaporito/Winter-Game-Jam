@@ -14,6 +14,10 @@ public class PlayerAnimation : MonoBehaviour
     private AnimationState currentState;
     private Coroutine currentTransition;
 
+    [SerializeField] private ParticleSystem StepParticles;
+    [SerializeField] private ParticleSystem JumpParticles;
+    [SerializeField] private ParticleSystem LandParticles;
+
     [SerializeField] private Animator animator;
     [SerializeField] private Rigidbody2D playerRb;
     [SerializeField] private PlayerMovement playerMovement;
@@ -105,5 +109,20 @@ public class PlayerAnimation : MonoBehaviour
         animator.CrossFade(animation, 0, 0);
 
         currentTransition = null;
+    }
+
+    public void PlayStepParticles()
+    {
+        StepParticles.Play();
+    }
+
+    public void PlayJumpParticles()
+    {
+        JumpParticles.Play();
+    }
+
+    public void PlayLandParticles()
+    {
+        LandParticles.Play();
     }
 }
