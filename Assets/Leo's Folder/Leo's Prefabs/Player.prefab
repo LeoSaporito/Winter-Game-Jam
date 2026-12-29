@@ -335,16 +335,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   playerGrab: {fileID: 6928395732024101178}
   directionalInput: {x: 0, y: 0}
-  facingRight: 0
+  velocity: {x: 0, y: 0}
+  direction: 1
+  facingRight: 1
   maxSpeed: 6
   accelerationTime: 0.2
   decelerationTime: 0.1
   jumpHeight: 2.5
-  grabbedObj: {fileID: 0}
-  grabMaxSpeed: 3
+  grabMaxSpeed: 5
   grabAccelerationTime: 1
   grabDecelerationTime: 0.1
-  isGrabbing: 0
 --- !u!114 &794584968548241508
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -357,6 +357,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 33f5f01a1c62a674bb979c54696c20b5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
+  playerMovement: {fileID: 0}
+  playerGrab: {fileID: 6928395732024101178}
 --- !u!114 &3634497703793437238
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -376,12 +378,6 @@ MonoBehaviour:
   groundCheckOffset: {x: 0, y: -0.7, z: 0}
   groundCheckSize: {x: 0.69, y: 0.2, z: 0}
   groundedLayer:
-    serializedVersion: 2
-    m_Bits: 192
-  HitWall: 0
-  hitWallCheckOffset: {x: 0, y: 0, z: 0}
-  hitWallCheckSize: {x: 0.85, y: 1.4, z: 0}
-  wallLayer:
     serializedVersion: 2
     m_Bits: 192
 --- !u!1 &8778633416714189872
@@ -411,7 +407,7 @@ Transform:
   m_GameObject: {fileID: 8778633416714189872}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.35, y: -0.189, z: 0}
+  m_LocalPosition: {x: 0.35, y: -0.141, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -475,4 +471,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 99c4c9249fba67c4ea9d37edb650d96f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerGrab
+  playerPhysics: {fileID: 0}
   detectedObject: {fileID: 0}
+  grabbedObj: {fileID: 0}
+  isGrabbing: 0

@@ -9,7 +9,7 @@ public class PlayerMovement : MonoBehaviour
 
     [Header("Data")]
     public Vector2 directionalInput;
-    private float horizontalVelocity;
+    public Vector2 velocity;
     public int direction;
     public bool facingRight;
 
@@ -78,7 +78,7 @@ public class PlayerMovement : MonoBehaviour
 
         MovementUpdate(movement);
 
-        playerPhysics.Movement(horizontalVelocity);
+        playerPhysics.Movement(velocity.x);
     }
     private void MovementUpdate(Vector2 movement)
     {
@@ -101,25 +101,17 @@ public class PlayerMovement : MonoBehaviour
         
         if (movement.x != 0f)
         {
-            horizontalVelocity += movement.x * acceleration * Time.deltaTime;
-            horizontalVelocity = Mathf.Clamp(horizontalVelocity, -maxSpeed, maxSpeed);
+            velocity.x += movement.x * acceleration * Time.deltaTime;
+            velocity.x = Mathf.Clamp(velocity.x, -maxSpeed, maxSpeed);
         }
         else
         {
-            horizontalVelocity = Mathf.MoveTowards(horizontalVelocity, 0, deceleration * Time.deltaTime);
+            velocity.x = Mathf.MoveTowards( velocity.x, 0, deceleration * Time.deltaTime);
         }       
     }
     public void JumpPressed()
     {
         playerPhysics.Jump(jumpVelocity);
-    }
-    public void MoveBox(GameObject grabbedObj)
-    {
-        PhysicsObject objPhysicsObject = grabbedObj.GetComponent<PhysicsObject>();
-
-        objPhysicsObject.velocity.x = playerPhysics.velocity.x;
-
-        horizontalVelocity *= objPhysicsObject.friction;
     }
     private void FlipDirection(int facingDirection)
     {

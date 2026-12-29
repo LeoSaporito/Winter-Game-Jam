@@ -3,7 +3,7 @@ using UnityEngine;
 public class PlayerGrab : MonoBehaviour
 {
     [Header("References")]
-    public PlayerMovement playerMovement;
+    public PlayerPhysics playerPhysics;
 
     [Header("Grab")]
     public bool CanGrab { get; private set; }
@@ -12,16 +12,11 @@ public class PlayerGrab : MonoBehaviour
 
     public GameObject grabbedObj;
 
-    public bool isGrabbing;
+    public bool isGrabbing;    
 
-    private void Start()
-    {
-        playerMovement = GetComponent<PlayerMovement>();
-    }
     private void Update()
     {
-        Grabing();
-
+        Grab();
     }
     private void OnTriggerEnter2D(Collider2D collision)
     {
@@ -38,22 +33,34 @@ public class PlayerGrab : MonoBehaviour
         {
             CanGrab = false;
 
-            detectedObject = null;
+            Release();
         }
     }
-    public void Grabing()
+    public void Grab()
     {
-        if (CanGrab || isGrabbing)
+        if (!CanGrab || !isGrabbing)
         {
-            grabbedObj = null;
+            Release();
             return;
         }
 
         if (CanGrab && isGrabbing)
         {
-            grabbedObj = detectedObject;
+            grabbedObj = detectedObject;            
 
-            playerMovement.MoveBox(grabbedObj);
+            PhysicsObject objPhysicsObject = grabbedObj.GetComponent<PhysicsObject>();
+
+            objPhysicsObject.MoveBox(grabbedObj, playerPhysics.velocity);
+        }
+    }
+    public void Release()
+    {
+        if (grabbedObj != null)
+        {
+            PhysicsObject objPhysicsObject = grabbedObj.GetComponent<PhysicsObject>();
+            objPhysicsObject.ReleaseBox();
+
+            grabbedObj = null;
         }
     }
 }

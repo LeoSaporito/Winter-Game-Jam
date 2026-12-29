@@ -19,13 +19,6 @@ public class PlayerPhysics : MonoBehaviour
     public Vector3 groundCheckSize;
     public LayerMask groundedLayer;
 
-    [Header("Side Check")]
-    public bool HitWall;
-    //{ get; private set; }
-    public Vector3 hitWallCheckOffset;
-    public Vector3 hitWallCheckSize;
-    public LayerMask wallLayer;
-
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
@@ -39,12 +32,10 @@ public class PlayerPhysics : MonoBehaviour
     public void SimulateUpdate()
     {
         GroundCheck();
-        HitWallCheck();
     }
     public void SimulateFixedUpdate()
     {
         Gravity();
-
         rb.linearVelocity = velocity;
     }
     private void Gravity()
@@ -69,20 +60,9 @@ public class PlayerPhysics : MonoBehaviour
 
         IsGrounded = Physics2D.OverlapBox(transform.position + groundCheckOffset, groundCheckSize, 0, groundedLayer);
     }
-    private void HitWallCheck()
-    {
-        if (HitWall)
-        {
-            velocity.x = 0f;
-        }
-
-        HitWall = Physics2D.OverlapBox(transform.position + hitWallCheckOffset, hitWallCheckSize, 0, wallLayer);
-    }
     public void Movement(float movement)
     {
         velocity.x = movement;
-
-        HitWall = false;
     }
     public void Jump(float velocityY)
     {
@@ -94,9 +74,8 @@ public class PlayerPhysics : MonoBehaviour
     {
         return Mathf.Sqrt(2F * Mathf.Abs(gravity) * height);
     }
-    private void OnDrawGizmos()
+/*    private void OnDrawGizmos()
     {
         Gizmos.DrawWireCube(transform.position + groundCheckOffset, groundCheckSize);
-        Gizmos.DrawWireCube(transform.position + hitWallCheckOffset, hitWallCheckSize);
-    }
+    }*/
 }
