@@ -4,11 +4,13 @@ using UnityEngine.InputSystem;
 public class PlayerController : MonoBehaviour
 {
     [SerializeField] private PlayerMovement playerMovement;
+    [SerializeField] private PlayerThrow playerThrow;
     [SerializeField] private PlayerGrab playerGrab;
     [SerializeField] private StageManager stageManager;
     private void Awake()
     {
         playerMovement = GetComponent<PlayerMovement>();
+        playerThrow = GetComponentInChildren<PlayerThrow>();
         playerGrab = GetComponentInChildren<PlayerGrab>();
         stageManager = FindFirstObjectByType<StageManager>();
     }
@@ -18,7 +20,7 @@ public class PlayerController : MonoBehaviour
     }
     public void OnJump(InputAction.CallbackContext context)
     {
-        if (context.performed)
+        if (context.started)
         {
             playerMovement.JumpPressed();
         }
@@ -27,18 +29,25 @@ public class PlayerController : MonoBehaviour
     {
         if (context.performed && playerGrab.CanGrab)
         {
-            playerGrab.isGrabbing = true;
-        }
-        if (context.canceled)
-        {
-            playerGrab.isGrabbing = false;
+            playerGrab.isGrabbing = !playerGrab.isGrabbing;
         }
     }
     public void OnRestart(InputAction.CallbackContext context)
     {
-        if (context.performed)
+        if (context.started)
         {
             stageManager.LevelRestart();
+        }
+    }
+    public void OnThrow(InputAction.CallbackContext context)
+    {
+        if (context.started && playerGrab.isGrabbing)
+        {
+            playerThrow.isThrown = true;
+        }
+        if (context.canceled)
+        {
+            playerThrow.isThrown = false;
         }
     }
 }

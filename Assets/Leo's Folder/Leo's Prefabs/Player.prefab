@@ -127,7 +127,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 987fe9358dd819745b3a60063094833c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerAnimation
+  animator: {fileID: 0}
   playerRb: {fileID: 1552885872184657607}
+  playerMovement: {fileID: 0}
+  frameRate: 8
+  frameDuration: 0
 --- !u!1 &5092050755015873713
 GameObject:
   m_ObjectHideFlags: 0
@@ -296,6 +300,22 @@ MonoBehaviour:
         m_CallState: 2
     m_ActionId: 1a349aa5-cab9-4354-abe2-61f68ab30bf3
     m_ActionName: 'Player/RestartLevel[/Keyboard/r]'
+  - m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 794584968548241508}
+        m_TargetAssemblyTypeName: PlayerController, Assembly-CSharp
+        m_MethodName: OnThrow
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_ActionId: e7a03e64-9187-4fb0-bc3b-ec6f2b255cd1
+    m_ActionName: 'Player/Throw[/Keyboard/leftCtrl]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: 
   m_DefaultActionMap: Player
@@ -412,6 +432,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   playerMovement: {fileID: 0}
+  playerThrow: {fileID: 0}
   playerGrab: {fileID: 0}
   stageManager: {fileID: 0}
 --- !u!114 &3634497703793437238
@@ -430,8 +451,8 @@ MonoBehaviour:
   mass: 1
   apexHeight: 2
   apexTime: 0.4
-  groundCheckOffset: {x: 0, y: -0.36, z: 0}
-  groundCheckSize: {x: 0.35, y: 0.08, z: 0}
+  groundCheckOffset: {x: 0, y: -0.38, z: 0}
+  groundCheckSize: {x: 0.27, y: 0.08, z: 0}
   groundedLayer:
     serializedVersion: 2
     m_Bits: 192
@@ -446,6 +467,7 @@ GameObject:
   - component: {fileID: 1826870944591253284}
   - component: {fileID: 47670648062660330}
   - component: {fileID: 6928395732024101178}
+  - component: {fileID: 4748051590824626195}
   m_Layer: 0
   m_Name: GrabHitbox
   m_TagString: Untagged
@@ -462,7 +484,7 @@ Transform:
   m_GameObject: {fileID: 8778633416714189872}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.35, y: -0.141, z: 0}
+  m_LocalPosition: {x: 0.31, y: -0.04, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -530,3 +552,18 @@ MonoBehaviour:
   detectedObject: {fileID: 0}
   grabbedObj: {fileID: 0}
   isGrabbing: 0
+--- !u!114 &4748051590824626195
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8778633416714189872}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2d4a26fb42d61c74792da0965667da16, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerThrow
+  playerGrab: {fileID: 0}
+  isThrown: 0
+  throwPower: 0

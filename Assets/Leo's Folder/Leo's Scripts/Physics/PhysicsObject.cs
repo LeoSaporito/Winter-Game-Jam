@@ -50,7 +50,15 @@ public class PhysicsObject : MonoBehaviour
 
     public void SimulateUpdate()
     {
-        if(isGrabbed) { return; }
+        if (isGrabbed)
+        {
+            isGravity = false;
+            return;
+        }
+        else
+        {
+            Gravity();
+        }
 
         GroundedCheck();
 
@@ -61,11 +69,6 @@ public class PhysicsObject : MonoBehaviour
             Friction();
             
             velocity.y = 0f;
-        }
-
-        if (isGravity)
-        {
-            Gravity();
         }
     }
     public void Movement(Vector2 movementVelocity)
@@ -88,24 +91,14 @@ public class PhysicsObject : MonoBehaviour
         rb.mass = increaseMass;
         isGrabbed = false;
     }
-
     public void SimulateFixedUpdate()
     {
         rb.linearVelocity = velocity;
     }
     private void Gravity()
-    {
-        if (isGrabbed)
-        {
-            return;
-        }
-        else if (isGravity && !isGrabbed)
-        {
-            velocity.y += gravity * Time.deltaTime;
-            velocity.y = Mathf.Clamp(velocity.y, terminalVelocity, velocity.y);
-
-            return;
-        }
+    {        
+        velocity.y += gravity * Time.deltaTime;
+        velocity.y = Mathf.Clamp(velocity.y, terminalVelocity, velocity.y);
     }
     public void Friction()
     {
@@ -123,17 +116,10 @@ public class PhysicsObject : MonoBehaviour
             
             velocity = Vector2.zero;
 
-            velocity = KnockbackPower(xKnockbackPower, yKnockbackPower, directionalMovement);
+            //velocity = KnockbackPower(xKnockbackPower, yKnockbackPower, directionalMovement);
         }
     }
 
-    /*    private void OnCollisionExit2D(Collision2D collision)
-        {
-            print(collision.gameObject.layer);
-            print(groundedLayer);
-
-            isGravity = false;
-        }*/
     private void GroundedCheck()
     {
         //isGrounded = Physics2D.OverlapBox(transform.position + groundCheckOffset, groundCheckSize, 0, groundedLayer);

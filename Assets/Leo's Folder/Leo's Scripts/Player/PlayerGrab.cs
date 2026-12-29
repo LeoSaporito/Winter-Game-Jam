@@ -43,12 +43,12 @@ public class PlayerGrab : MonoBehaviour
     }
     public void Grab()
     {
-        if (!CanGrab || !isGrabbing)
+/*        if (!CanGrab || !isGrabbing)
         {
             Release();
             return;
         }
-
+*/
         if (CanGrab && isGrabbing)
         {
             grabbedObj = detectedObject;            
