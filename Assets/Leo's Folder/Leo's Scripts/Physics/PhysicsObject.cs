@@ -33,6 +33,10 @@ public class PhysicsObject : MonoBehaviour
     public float decelerationTime;
     public float maxSpeed;
 
+    [Header("Collisions")]
+    public bool hasCollidedWithObj;
+    public float xKnockbackPower;
+    public float yKnockbackPower;
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
@@ -46,7 +50,23 @@ public class PhysicsObject : MonoBehaviour
 
     public void SimulateUpdate()
     {
+        if(isGrabbed) { return; }
+
         GroundedCheck();
+
+        if (isGrounded)
+        {
+            isGravity = false;
+
+            Friction();
+            
+            velocity.y = 0f;
+        }
+
+        if (isGravity)
+        {
+            Gravity();
+        }
     }
     public void Movement(Vector2 movementVelocity)
     {
@@ -60,7 +80,7 @@ public class PhysicsObject : MonoBehaviour
         Movement(movementVelocity);
 
         isGrabbed = true;
-
+        isGrounded = false;
         isGravity = false;
     }
     public void ReleaseBox()
@@ -72,8 +92,6 @@ public class PhysicsObject : MonoBehaviour
     public void SimulateFixedUpdate()
     {
         rb.linearVelocity = velocity;
-
-        Gravity();
     }
     private void Gravity()
     {
@@ -81,67 +99,70 @@ public class PhysicsObject : MonoBehaviour
         {
             return;
         }
-        else if (!isGravity && !isGrabbed)
-        {
-            Friction();
-
-            return;
-        }
-        else if (isGrounded)
-        {
-            velocity.y = 0f;
-        }
         else if (isGravity && !isGrabbed)
         {
-            velocity.x = 0f;
-
-            velocity.y += gravity * Time.fixedDeltaTime;
+            velocity.y += gravity * Time.deltaTime;
             velocity.y = Mathf.Clamp(velocity.y, terminalVelocity, velocity.y);
 
-            return;        
+            return;
         }
     }
     public void Friction()
     {
         velocity.x = Mathf.MoveTowards(velocity.x, 0, deceleration * Time.deltaTime);
-        velocity.y = Mathf.MoveTowards(velocity.y, 0, deceleration * Time.deltaTime);
+        //velocity.y = Mathf.MoveTowards(velocity.y, 0, deceleration * Time.deltaTime);
     }
 
-    private void GroundedCheck()
-    {
-        Collider2D[] hits = Physics2D.OverlapBoxAll(transform.position + groundCheckOffset, groundCheckSize, 0, groundedLayer);
-
-        foreach (Collider2D hit in hits)
-        {
-            if (hit == col) { continue; }
-            
-            isGrounded = Physics2D.OverlapBox(transform.position + groundCheckOffset, groundCheckSize, 0, groundedLayer);            
-        }
-
-        //Collider2D hit = Physics2D.OverlapBox(transform.position + groundCheckOffset, groundCheckSize, 0, groundedLayer);
-    }
     private void OnCollisionEnter2D(Collision2D collision)
-    {        
+    {
         if (collision.gameObject.CompareTag("Ground") || collision.gameObject.CompareTag("Interactable"))
         {
             isGravity = true;
 
+            Vector2 directionalMovement = velocity;
+            
             velocity = Vector2.zero;
+
+            velocity = KnockbackPower(xKnockbackPower, yKnockbackPower, directionalMovement);
         }
     }
-/*    private void OnCollisionExit2D(Collision2D collision)
-    {
-        print(collision.gameObject.layer);
-        print(groundedLayer);
 
-        isGravity = false;
-    }*/
+    /*    private void OnCollisionExit2D(Collision2D collision)
+        {
+            print(collision.gameObject.layer);
+            print(groundedLayer);
+
+            isGravity = false;
+        }*/
+    private void GroundedCheck()
+    {
+        //isGrounded = Physics2D.OverlapBox(transform.position + groundCheckOffset, groundCheckSize, 0, groundedLayer);
+
+        Collider2D[] hits = Physics2D.OverlapBoxAll(transform.position + groundCheckOffset, groundCheckSize, 0, groundedLayer);
+
+        isGrounded = false;
+
+        foreach (Collider2D hit in hits)
+        {
+            if (hit.gameObject == gameObject)
+                continue;
+
+            isGrounded = true;
+            break;
+        }
+    }
     private void OnDrawGizmos()
     {
         Gizmos.DrawWireCube(transform.position + groundCheckOffset, groundCheckSize);
     }
-    private void CollisionKnockback()
+    private Vector2 KnockbackPower(float xPower, float yPower, Vector2 directionalMovement)
     {
-        int direction = (int)Mathf.Sign(velocity.x);
+        float xKnockback = xPower * -directionalMovement.x;
+        float yKnockback = yPower * directionalMovement.y;
+
+        print("xKnockback: " + xKnockback + ", " + "yKnockback: " + yKnockback);
+
+
+        return new Vector2(xKnockback, yKnockback);
     }
 }
