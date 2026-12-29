@@ -12,10 +12,12 @@ public class PlayerAnimation : MonoBehaviour
     }
 
     private AnimationState currentState;
+    private Coroutine currentTransition;
 
     [SerializeField] private Animator animator;
     [SerializeField] private Rigidbody2D playerRb;
     [SerializeField] private PlayerMovement playerMovement;
+    [SerializeField] private PlayerPhysics playerPhysics;
 
     private int Idle;
     private int IdleTransition;
@@ -27,7 +29,7 @@ public class PlayerAnimation : MonoBehaviour
     private int FallTransition;
 
     [SerializeField] private float frameRate = 8f;
-    [SerializeField] private float frameDuration;
+    [SerializeField] private float frameDuration = 1f;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Awake()
@@ -35,6 +37,7 @@ public class PlayerAnimation : MonoBehaviour
         animator = GetComponent<Animator>();
         playerRb = GetComponentInParent<Rigidbody2D>();
         playerMovement = GetComponentInParent<PlayerMovement>();
+        playerPhysics = GetComponentInParent<PlayerPhysics>();
 
         Idle = Animator.StringToHash("PlayerIdle");
         IdleTransition = Animator.StringToHash("PlayerIdleTransition");
@@ -45,35 +48,49 @@ public class PlayerAnimation : MonoBehaviour
         Fall = Animator.StringToHash("PlayerFall");
         FallTransition = Animator.StringToHash("PlayerFallTransition");
 
-        frameDuration = 1f / frameDuration;
+        frameDuration = 1f / frameRate;
     }
 
     // Update is called once per frame
     void Update()
     {
-        
+        ChangeState();
     }
 
     private void ChangeState()
     {
         AnimationState targetState;
+
+        if (!playerPhysics.IsGrounded)
+            targetState = playerRb.linearVelocityY < 0 ? AnimationState.FallState : AnimationState.JumpState;
+        else
+            targetState = playerMovement.directionalInput.x == 0 ? AnimationState.IdleState : AnimationState.WalkState;
+
+        if (currentState != targetState)
+        {
+            currentState = targetState;
+            PlayAnimation(targetState);
+        }
     }
 
     private void PlayAnimation(AnimationState state)
     {
+        if (currentTransition  != null) 
+            StopCoroutine(currentTransition);
+
         switch (state)
         {
             case AnimationState.FallState:
-                StartCoroutine(TriggerAnimationSequence(FallTransition, Fall, 2));
+                currentTransition = StartCoroutine(TriggerAnimationSequence(FallTransition, Fall, 2));
                 break;
             case AnimationState.JumpState:
-                StartCoroutine(TriggerAnimationSequence(JumpTransition, Jump, 1));
+                currentTransition = StartCoroutine(TriggerAnimationSequence(JumpTransition, Jump, 1));
                 break;
             case AnimationState.WalkState:
-                StartCoroutine(TriggerAnimationSequence(WalkTransition, Walk, 1));
+                currentTransition = StartCoroutine(TriggerAnimationSequence(WalkTransition, Walk, 1));
                 break;
             case AnimationState.IdleState:
-                StartCoroutine(TriggerAnimationSequence(IdleTransition, Idle, 1));
+                currentTransition = StartCoroutine(TriggerAnimationSequence(IdleTransition, Idle, 1));
                 break;
 
         }
@@ -86,5 +103,7 @@ public class PlayerAnimation : MonoBehaviour
         yield return new WaitForSeconds(frameDuration * transitionFrameLength);
 
         animator.CrossFade(animation, 0, 0);
+
+        currentTransition = null;
     }
 }
