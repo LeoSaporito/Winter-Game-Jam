@@ -1,0 +1,66 @@
+using UnityEngine;
+
+public class PlayerGrab : MonoBehaviour
+{
+    [Header("References")]
+    public PlayerPhysics playerPhysics;
+
+    [Header("Grab")]
+    public bool CanGrab { get; private set; }
+
+    public GameObject detectedObject;
+
+    public GameObject grabbedObj;
+
+    public bool isGrabbing;    
+
+    private void Update()
+    {
+        Grab();
+    }
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.CompareTag("Ground") || collision.CompareTag("Interactable"))
+        {
+            CanGrab = true;
+
+            detectedObject = collision.gameObject;
+        }
+    }
+    private void OnTriggerExit2D(Collider2D collision)
+    {
+        if (collision.gameObject == detectedObject)
+        {
+            CanGrab = false;
+
+            Release();
+        }
+    }
+    public void Grab()
+    {
+        if (!CanGrab || !isGrabbing)
+        {
+            Release();
+            return;
+        }
+
+        if (CanGrab && isGrabbing)
+        {
+            grabbedObj = detectedObject;            
+
+            PhysicsObject objPhysicsObject = grabbedObj.GetComponent<PhysicsObject>();
+
+            objPhysicsObject.MoveBox(grabbedObj, playerPhysics.velocity);
+        }
+    }
+    public void Release()
+    {
+        if (grabbedObj != null)
+        {
+            PhysicsObject objPhysicsObject = grabbedObj.GetComponent<PhysicsObject>();
+            objPhysicsObject.ReleaseBox();
+
+            grabbedObj = null;
+        }
+    }
+}
