@@ -227,3 +227,6 @@ MonoBehaviour:
   friction: 0.9
   decelerationTime: 2
   maxSpeed: 8
+  hasCollidedWithObj: 0
+  xKnockbackPower: 0.3
+  yKnockbackPower: 0.3
