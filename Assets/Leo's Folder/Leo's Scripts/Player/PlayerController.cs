@@ -29,12 +29,12 @@ public class PlayerController : MonoBehaviour
     {
         if (context.started && playerGrab.CanGrab)
         {
-            playerGrab.isGrabbing = true;
+            playerGrab.isGrabbing = !playerGrab.isGrabbing;
         }
-        if (context.canceled)
+/*        if (context.canceled)
         {
             playerGrab.isGrabbing = false;
-        }
+        }*/
     }
     public void OnRestart(InputAction.CallbackContext context)
     {

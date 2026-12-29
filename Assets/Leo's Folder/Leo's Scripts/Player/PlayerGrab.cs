@@ -56,10 +56,10 @@ public class PlayerGrab : MonoBehaviour
 
             PhysicsObject objPhysicsObject = grabbedObj.GetComponent<PhysicsObject>();
 
-            float moveObjToHands = Mathf.MoveTowards(objPhysicsObject.transform.position.y, transform.position.y, objPhysicsObject.deceleration * Time.deltaTime);
+            float moveObjToHands = Mathf.MoveTowards(objPhysicsObject.transform.position.y, transform.position.y + 0.5f, objPhysicsObject.deceleration * Time.deltaTime);
 
-            objPhysicsObject.transform.position = 
-                =
+            objPhysicsObject.transform.position = new Vector3(objPhysicsObject.transform.position.x, moveObjToHands, objPhysicsObject.transform.position.z);
+                
             objPhysicsObject.MoveBox(grabbedObj, playerPhysics.velocity);
         }
     }
