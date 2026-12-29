@@ -123,7 +123,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 8.08, y: -3.25, z: 0}
-  m_LocalScale: {x: 0.75, y: 1.5, z: 1}
+  m_LocalScale: {x: 0.75, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 6311788322643632581}
@@ -243,6 +243,22 @@ MonoBehaviour:
         m_CallState: 2
     m_ActionId: 703f92c7-95ca-4af3-8e0d-09d75921cb54
     m_ActionName: 'Player/Grab[/Keyboard/leftShift]'
+  - m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 794584968548241508}
+        m_TargetAssemblyTypeName: PlayerController, Assembly-CSharp
+        m_MethodName: OnRestart
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_ActionId: 1a349aa5-cab9-4354-abe2-61f68ab30bf3
+    m_ActionName: 'Player/RestartLevel[/Keyboard/r]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: 
   m_DefaultActionMap: Player
@@ -333,11 +349,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eb23a86715d257e47adb697c156721ae, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
-  playerGrab: {fileID: 6928395732024101178}
+  playerGrab: {fileID: 0}
   directionalInput: {x: 0, y: 0}
   velocity: {x: 0, y: 0}
   direction: 1
   facingRight: 1
+  levelCompleted: 0
   maxSpeed: 6
   accelerationTime: 0.2
   decelerationTime: 0.1
@@ -358,7 +375,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   playerMovement: {fileID: 0}
-  playerGrab: {fileID: 6928395732024101178}
+  playerGrab: {fileID: 0}
+  stageManager: {fileID: 0}
 --- !u!114 &3634497703793437238
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -375,8 +393,8 @@ MonoBehaviour:
   mass: 1
   apexHeight: 2
   apexTime: 0.4
-  groundCheckOffset: {x: 0, y: -0.7, z: 0}
-  groundCheckSize: {x: 0.69, y: 0.2, z: 0}
+  groundCheckOffset: {x: 0, y: -0.5, z: 0}
+  groundCheckSize: {x: 0.69, y: 0.08, z: 0}
   groundedLayer:
     serializedVersion: 2
     m_Bits: 192
@@ -471,7 +489,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 99c4c9249fba67c4ea9d37edb650d96f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerGrab
-  playerPhysics: {fileID: 0}
+  playerPhysics: {fileID: 3634497703793437238}
   detectedObject: {fileID: 0}
   grabbedObj: {fileID: 0}
   isGrabbing: 0

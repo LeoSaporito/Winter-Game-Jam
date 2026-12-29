@@ -12,7 +12,12 @@ public class PlayerGrab : MonoBehaviour
 
     public GameObject grabbedObj;
 
-    public bool isGrabbing;    
+    public bool isGrabbing;
+
+    private void Awake()
+    {
+        playerPhysics = GetComponentInParent<PlayerPhysics>();
+    }
 
     private void Update()
     {

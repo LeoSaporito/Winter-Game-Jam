@@ -5,9 +5,12 @@ public class PlayerController : MonoBehaviour
 {
     [SerializeField] private PlayerMovement playerMovement;
     [SerializeField] private PlayerGrab playerGrab;
+    [SerializeField] private StageManager stageManager;
     private void Awake()
     {
         playerMovement = GetComponent<PlayerMovement>();
+        playerGrab = GetComponentInChildren<PlayerGrab>();
+        stageManager = FindFirstObjectByType<StageManager>();
     }
     public void OnMove(InputAction.CallbackContext context)
     {
@@ -29,6 +32,13 @@ public class PlayerController : MonoBehaviour
         if (context.canceled)
         {
             playerGrab.isGrabbing = false;
+        }
+    }
+    public void OnRestart(InputAction.CallbackContext context)
+    {
+        if (context.performed)
+        {
+            stageManager.LevelRestart();
         }
     }
 }
