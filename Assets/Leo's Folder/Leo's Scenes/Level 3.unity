@@ -2227,6 +2227,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 4748051590824626195, guid: 3b874af3d20c8cd4db7d14afffa3f091, type: 3}
+      propertyPath: meterSpawnOffset.x
+      value: 0.23
+      objectReference: {fileID: 0}
+    - target: {fileID: 4748051590824626195, guid: 3b874af3d20c8cd4db7d14afffa3f091, type: 3}
+      propertyPath: meterSpawnOffset.y
+      value: 0.18
+      objectReference: {fileID: 0}
     - target: {fileID: 5092050755015873713, guid: 3b874af3d20c8cd4db7d14afffa3f091, type: 3}
       propertyPath: m_Name
       value: Player

@@ -6,12 +6,19 @@ public class PlayerThrow : MonoBehaviour
     [SerializeField] private PlayerGrab playerGrab;
     [SerializeField] private PlayerMovement playerMovement;
 
+
     public bool isCharging;
     public bool isThrowing;
 
+    [Header("Power Meter")]
+    [SerializeField] private GameObject powerMeterPrefab;
+    [SerializeField] private GameObject spawnedMeterObj;
+    [SerializeField] private Vector3 meterSpawnOffset;
+    public float destroyDelay;
     public float powerIncrementSpeed;
     public float throwPower;
     public float maxPower;
+    public bool spawnedPowerMeter;
 
     private void Awake()
     {
@@ -30,10 +37,14 @@ public class PlayerThrow : MonoBehaviour
         if (isThrowing)
         {
             ThrowObj();
+
+            DestroyPowerMeter();
         }
     }
     private void ChargeThrow()
     {
+        SpawnPowerMeter();
+
         if (throwPower < maxPower)
         {
             throwPower += Time.deltaTime * powerIncrementSpeed;
@@ -43,6 +54,27 @@ public class PlayerThrow : MonoBehaviour
             throwPower = maxPower;
         }
     }
+
+    private void SpawnPowerMeter()
+    {
+        if (!spawnedPowerMeter)
+        {
+            spawnedMeterObj = Instantiate(powerMeterPrefab, transform.position + meterSpawnOffset, Quaternion.identity, transform);
+            spawnedMeterObj.GetComponent<PowerMeter>().InitializePlayerThrow(this);
+            
+            spawnedPowerMeter = true;
+        }
+    }
+    private void DestroyPowerMeter()
+    {
+        if (!spawnedMeterObj)
+        {
+            Destroy(spawnedMeterObj, destroyDelay);
+            
+            spawnedPowerMeter = true;
+        }
+    }
+
     private void ThrowObj()
     {
         if (playerGrab.grabbedObj != null)
@@ -58,5 +90,7 @@ public class PlayerThrow : MonoBehaviour
 
             throwPower = 0f;
         }
+
+        isThrowing = false;
     }
 }

@@ -552,6 +552,7 @@ MonoBehaviour:
   detectedObject: {fileID: 0}
   grabbedObj: {fileID: 0}
   isGrabbing: 0
+  pickupHeight: 0.5
 --- !u!114 &4748051590824626195
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -568,6 +569,11 @@ MonoBehaviour:
   playerMovement: {fileID: 0}
   isCharging: 0
   isThrowing: 0
+  powerMeterPrefab: {fileID: 3132776837308045519, guid: b8f804b967034294e988afa3040fffc5, type: 3}
+  spawnedMeterObj: {fileID: 0}
+  meterSpawnOffset: {x: 0, y: 0, z: 0}
+  destroyDelay: 0
   powerIncrementSpeed: 10
   throwPower: 0
   maxPower: 30
+  spawnedPowerMeter: 0
