@@ -565,5 +565,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerThrow
   playerGrab: {fileID: 0}
-  isThrown: 0
+  playerMovement: {fileID: 0}
+  isCharging: 0
+  isThrowing: 0
+  powerIncrementSpeed: 10
   throwPower: 0
+  maxPower: 30

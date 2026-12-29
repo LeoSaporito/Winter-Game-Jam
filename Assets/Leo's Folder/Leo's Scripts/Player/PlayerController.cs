@@ -27,9 +27,13 @@ public class PlayerController : MonoBehaviour
     }
     public void OnGrab(InputAction.CallbackContext context)
     {
-        if (context.performed && playerGrab.CanGrab)
+        if (context.started && playerGrab.CanGrab)
         {
-            playerGrab.isGrabbing = !playerGrab.isGrabbing;
+            playerGrab.isGrabbing = true;
+        }
+        if (context.canceled)
+        {
+            playerGrab.isGrabbing = false;
         }
     }
     public void OnRestart(InputAction.CallbackContext context)
@@ -41,13 +45,20 @@ public class PlayerController : MonoBehaviour
     }
     public void OnThrow(InputAction.CallbackContext context)
     {
-        if (context.started && playerGrab.isGrabbing)
+        if (context.started)
         {
-            playerThrow.isThrown = true;
+            playerThrow.throwPower = 0f;
         }
+
+        if (context.performed && playerGrab.isGrabbing)
+        {
+            playerThrow.isCharging = true;
+        }
+
         if (context.canceled)
         {
-            playerThrow.isThrown = false;
+            playerThrow.isCharging = false;
+            playerThrow.isThrowing = true;
         }
     }
 }

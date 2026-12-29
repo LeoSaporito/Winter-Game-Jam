@@ -49,12 +49,17 @@ public class PlayerGrab : MonoBehaviour
             return;
         }
 */
+        
         if (CanGrab && isGrabbing)
         {
-            grabbedObj = detectedObject;            
+            grabbedObj = detectedObject;
 
             PhysicsObject objPhysicsObject = grabbedObj.GetComponent<PhysicsObject>();
 
+            float moveObjToHands = Mathf.MoveTowards(objPhysicsObject.transform.position.y, transform.position.y, objPhysicsObject.deceleration * Time.deltaTime);
+
+            objPhysicsObject.transform.position = 
+                =
             objPhysicsObject.MoveBox(grabbedObj, playerPhysics.velocity);
         }
     }
@@ -64,6 +69,8 @@ public class PlayerGrab : MonoBehaviour
         {
             PhysicsObject objPhysicsObject = grabbedObj.GetComponent<PhysicsObject>();
             objPhysicsObject.ReleaseBox();
+            
+            isGrabbing = false;
 
             grabbedObj = null;
         }

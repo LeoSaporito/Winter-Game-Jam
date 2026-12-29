@@ -230,3 +230,4 @@ MonoBehaviour:
   hasCollidedWithObj: 0
   xKnockbackPower: 0.3
   yKnockbackPower: 0.3
+  delay: 2
