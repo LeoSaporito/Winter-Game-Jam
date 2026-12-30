@@ -6,6 +6,7 @@ using UnityEngine.SceneManagement;
 public class LevelManager : MonoBehaviour
 {
     [SerializeField] private string activeScene;
+    
 
     private Coroutine nextLevelCoroutine;
     [SerializeField] private float delay;

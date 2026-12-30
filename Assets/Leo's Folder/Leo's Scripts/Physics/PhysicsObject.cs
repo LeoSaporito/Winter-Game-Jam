@@ -9,7 +9,6 @@ public class PhysicsObject : MonoBehaviour
     public Vector2 velocity;
     public bool isGrabbed;
     private Collider2D col;
-    public PlayerGrab playerGrab;
 
     [Header("Rigidbody")]
     private Rigidbody2D rb;
@@ -96,10 +95,6 @@ public class PhysicsObject : MonoBehaviour
             velocity.y = 0f;
         }
     }
-    public void InitializePlayerGrab()
-    {
-
-    }
     public void Movement(Vector2 movementVelocity)
     {
         velocity.x = movementVelocity.x;
@@ -139,7 +134,6 @@ public class PhysicsObject : MonoBehaviour
         if (collision.gameObject.CompareTag("Ground") || collision.gameObject.CompareTag("Interactable"))
         {
             isGravity = true;
-            ReleaseBox();
 
             Vector2 directionalMovement = velocity;
             
