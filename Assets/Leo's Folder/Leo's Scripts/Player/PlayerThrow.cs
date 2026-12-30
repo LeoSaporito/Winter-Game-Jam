@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using UnityEngine;
 
 public class PlayerThrow : MonoBehaviour
@@ -30,17 +31,33 @@ public class PlayerThrow : MonoBehaviour
         if (isCharging)
         {
             ChargeThrow();
+            StartShake();
 
             return;
         }
 
         if (isThrowing)
         {
+            StopShake();
             ThrowObj();
 
-            DestroyPowerMeter();
+            Invoke("DestroyPowerMeter", 1f);
         }
     }
+
+    private void StartShake()
+    {
+        BoxShake boxShake = playerGrab.grabbedObj.GetComponent<BoxShake>();
+
+        boxShake.StartShakeCoroutine(throwPower, playerGrab);
+    }
+    private void StopShake()
+    {
+        BoxShake boxShake = playerGrab.grabbedObj.GetComponent<BoxShake>();
+
+        boxShake.StopShakeCoroutine();
+    }
+
     private void ChargeThrow()
     {
         SpawnPowerMeter();
@@ -74,7 +91,6 @@ public class PlayerThrow : MonoBehaviour
             spawnedPowerMeter = false;
         }
     }
-
     private void ThrowObj()
     {
         if (playerGrab.grabbedObj != null)
@@ -93,4 +109,5 @@ public class PlayerThrow : MonoBehaviour
 
         isThrowing = false;
     }
+
 }

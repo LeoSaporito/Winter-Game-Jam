@@ -227,6 +227,7 @@ GameObject:
   - component: {fileID: 9013744468460452963}
   - component: {fileID: 5997448757036179421}
   - component: {fileID: 2803828097541163862}
+  - component: {fileID: 726557983944242799}
   m_Layer: 7
   m_Name: Interactable Object
   m_TagString: Interactable
@@ -360,6 +361,26 @@ MonoBehaviour:
   isThrown: 0
   delay: 0
   throwDeceleration: 1.05
+--- !u!114 &726557983944242799
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6012398552495018358}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3fc3ebd2d98c4fc45a08dcfd7fcb68cd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BoxShake
+  duration: 1
+  curve:
+    serializedVersion: 2
+    m_Curve: []
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  dampenShake: 40
 --- !u!1001 &6263493551223977829
 PrefabInstance:
   m_ObjectHideFlags: 0
