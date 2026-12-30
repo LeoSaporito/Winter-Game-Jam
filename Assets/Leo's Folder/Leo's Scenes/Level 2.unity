@@ -132,7 +132,7 @@ GameObject:
   - component: {fileID: 221194113}
   - component: {fileID: 221194112}
   m_Layer: 0
-  m_Name: Square
+  m_Name: Backwall2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -394,11 +394,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 335057183678077984, guid: 7bff5e28fdb972640955bd54d02d59bf, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -4.14686
+      value: 1.316
       objectReference: {fileID: 0}
     - target: {fileID: 335057183678077984, guid: 7bff5e28fdb972640955bd54d02d59bf, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.16118
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 335057183678077984, guid: 7bff5e28fdb972640955bd54d02d59bf, type: 3}
       propertyPath: m_LocalPosition.z
@@ -909,7 +909,7 @@ Transform:
   m_GameObject: {fileID: 1987510563}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -4.14686, y: 0.16118, z: 0}
+  m_LocalPosition: {x: 1.316, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1377,6 +1377,6 @@ SceneRoots:
   - {fileID: 8819459202046061098}
   - {fileID: 8284155308429516012}
   - {fileID: 640143983}
-  - {fileID: 1984653419}
   - {fileID: 1432524741}
   - {fileID: 658137154}
+  - {fileID: 1984653419}
