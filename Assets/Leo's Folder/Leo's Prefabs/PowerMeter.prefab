@@ -138,7 +138,7 @@ GameObject:
   - component: {fileID: 1620267638781376379}
   - component: {fileID: 6044947762230199158}
   m_Layer: 5
-  m_Name: Meter
+  m_Name: Background
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -192,7 +192,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_Sprite: {fileID: -2413806693520163455, guid: 29935d463a6c74945ae74ca12979bee8, type: 3}
-  m_Type: 3
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -213,7 +213,7 @@ GameObject:
   - component: {fileID: 3347693464091754900}
   - component: {fileID: 7102315939568582845}
   m_Layer: 5
-  m_Name: Background
+  m_Name: Meter
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -267,11 +267,11 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_Sprite: {fileID: -2413806693520163455, guid: 29935d463a6c74945ae74ca12979bee8, type: 3}
-  m_Type: 0
+  m_Type: 3
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
-  m_FillAmount: 0.984
+  m_FillAmount: 0
   m_FillClockwise: 1
   m_FillOrigin: 2
   m_UseSpriteMesh: 0
@@ -321,5 +321,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fb8d164b7e0c6be4fb34767e15034e94, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PowerMeter
-  meterImage: {fileID: 0}
+  meterImage: {fileID: 7102315939568582845}
   playerThrow: {fileID: 0}

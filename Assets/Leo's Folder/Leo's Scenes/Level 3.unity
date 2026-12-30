@@ -141,6 +141,63 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b0983a0463164fc49a98ae8fedec8c05, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerPhysics
+--- !u!1001 &893682253
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 7303435775417079513, guid: 80e766ca21820e04ca5824a526011920, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7303435775417079513, guid: 80e766ca21820e04ca5824a526011920, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7303435775417079513, guid: 80e766ca21820e04ca5824a526011920, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7303435775417079513, guid: 80e766ca21820e04ca5824a526011920, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7303435775417079513, guid: 80e766ca21820e04ca5824a526011920, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7303435775417079513, guid: 80e766ca21820e04ca5824a526011920, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7303435775417079513, guid: 80e766ca21820e04ca5824a526011920, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7303435775417079513, guid: 80e766ca21820e04ca5824a526011920, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7303435775417079513, guid: 80e766ca21820e04ca5824a526011920, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7303435775417079513, guid: 80e766ca21820e04ca5824a526011920, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8871811090472365449, guid: 80e766ca21820e04ca5824a526011920, type: 3}
+      propertyPath: m_Name
+      value: MusicManager
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 80e766ca21820e04ca5824a526011920, type: 3}
 --- !u!114 &957310249 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 2803828097541163862, guid: 21f87cafb3c31f846bf265e2a114e2ff, type: 3}
@@ -2284,14 +2341,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 4748051590824626195, guid: 3b874af3d20c8cd4db7d14afffa3f091, type: 3}
-      propertyPath: meterSpawnOffset.x
-      value: 0.23
-      objectReference: {fileID: 0}
-    - target: {fileID: 4748051590824626195, guid: 3b874af3d20c8cd4db7d14afffa3f091, type: 3}
-      propertyPath: meterSpawnOffset.y
-      value: 0.18
-      objectReference: {fileID: 0}
     - target: {fileID: 5092050755015873713, guid: 3b874af3d20c8cd4db7d14afffa3f091, type: 3}
       propertyPath: m_Name
       value: Player
@@ -2527,3 +2576,4 @@ SceneRoots:
   - {fileID: 9082372735064222185}
   - {fileID: 1837443647}
   - {fileID: 1305882809}
+  - {fileID: 893682253}
