@@ -710,7 +710,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 10.32
+  orthographic size: 5.5
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -2585,10 +2585,6 @@ PrefabInstance:
     - target: {fileID: 2013797487695109991, guid: 7bff5e28fdb972640955bd54d02d59bf, type: 3}
       propertyPath: CenterOnActivate
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6175974363218030762, guid: 7bff5e28fdb972640955bd54d02d59bf, type: 3}
-      propertyPath: Lens.OrthographicSize
-      value: 10.32
       objectReference: {fileID: 0}
     - target: {fileID: 7606592930260840301, guid: 7bff5e28fdb972640955bd54d02d59bf, type: 3}
       propertyPath: m_Name
