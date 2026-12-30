@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using UnityEngine;
 
 public class BoxAnimation : MonoBehaviour
@@ -9,13 +10,21 @@ public class BoxAnimation : MonoBehaviour
 
     [SerializeField] private PhysicsObject box;
 
+    [SerializeField] private AudioClip pickupSfx;
+    [SerializeField] private AudioSource dragSfx;
+    [SerializeField] private float fadeInRate;
+    [SerializeField] private float fadeOutRate;
+
+    private Coroutine fadeToTarget;
+
+
     private bool wasGrabbed = false;
     private bool wasThrown = false;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        dragSfx.volume = 0f;
     }
 
     // Update is called once per frame
@@ -28,6 +37,9 @@ public class BoxAnimation : MonoBehaviour
                 particle.Play();
             }
             pickupParticles.Play();
+
+            SoundManager.instance.PlaySoundClip(pickupSfx, transform, 1f);
+            FadeVolume(dragSfx, 1, .3f);
         }
         if (!box.isGrabbed && wasGrabbed)
         {
@@ -35,6 +47,7 @@ public class BoxAnimation : MonoBehaviour
             {
                 particle.Stop();
             }
+            FadeVolume(dragSfx, 0, 1f);
         }
 
         if (box.isThrown && !wasThrown)
@@ -43,14 +56,34 @@ public class BoxAnimation : MonoBehaviour
             {
                 particle.Play();
             }
+            FadeVolume(dragSfx, 0, 2f);
         }
 
         wasGrabbed = box.isGrabbed;
         wasThrown = box.isThrown;
     }
 
-    public void PlayPickupParticles()
+    public void FadeVolume(AudioSource audioSource, float targetVolume, float duration)
     {
-        pickupParticles.Play();
+        if (fadeToTarget != null)
+            StopCoroutine(fadeToTarget);
+
+        fadeToTarget = StartCoroutine(FadeToTarget(audioSource, targetVolume, duration));
+    }
+
+    IEnumerator FadeToTarget(AudioSource audioSource, float targetVolume, float duration)
+    {
+        float currentVolume = audioSource.volume;
+        float timer = 0f;
+
+        while (timer < duration)
+        {
+            timer += Time.deltaTime;
+            audioSource.volume = Mathf.Lerp(currentVolume, targetVolume, timer / duration);
+            yield return null;
+        }
+
+        audioSource.volume = targetVolume;
+        fadeToTarget = null;
     }
 }

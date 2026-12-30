@@ -36,6 +36,11 @@ public class PlayerAnimation : MonoBehaviour
     [SerializeField] private float frameRate = 8f;
     [SerializeField] private float frameDuration = 1f;
 
+    [SerializeField] private AudioClip step1Sfx;
+    [SerializeField] private AudioClip step2Sfx;
+    [SerializeField] private AudioClip jumpSfx;
+    [SerializeField] private AudioClip landSfx;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Awake()
     {
@@ -121,16 +126,23 @@ public class PlayerAnimation : MonoBehaviour
 
     public void PlayStepParticles()
     {
+        int randomInt = Random.Range(0, 1);
+
+        AudioClip randomClip = randomInt == 0 ? step1Sfx : step2Sfx;
+
         StepParticles.Play();
+        SoundManager.instance.PlaySoundClip(randomClip, transform, 1);
     }
 
     public void PlayJumpParticles()
     {
         JumpParticles.Play();
+        SoundManager.instance.PlaySoundClip(jumpSfx, transform, 1);
     }
 
     public void PlayLandParticles()
     {
         LandParticles.Play();
+        SoundManager.instance.PlaySoundClip(landSfx, transform, 1);
     }
 }
