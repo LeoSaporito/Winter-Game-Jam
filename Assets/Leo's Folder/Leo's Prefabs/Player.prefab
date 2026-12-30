@@ -127,10 +127,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 987fe9358dd819745b3a60063094833c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerAnimation
+  StepParticles: {fileID: 5274550137098112380}
+  JumpParticles: {fileID: 6866818412603907711}
+  LandParticles: {fileID: 276678292795474529}
   animator: {fileID: 0}
   playerRb: {fileID: 1552885872184657607}
   playerMovement: {fileID: 0}
-  frameRate: 8
+  playerPhysics: {fileID: 0}
+  frameRate: 12
   frameDuration: 0
 --- !u!1 &5092050755015873713
 GameObject:
@@ -169,6 +173,9 @@ Transform:
   m_Children:
   - {fileID: 6311788322643632581}
   - {fileID: 1826870944591253284}
+  - {fileID: 2253100071346940774}
+  - {fileID: 5835995516356080312}
+  - {fileID: 3273965350356170555}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &4175612210786735165
