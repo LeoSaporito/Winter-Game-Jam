@@ -4,6 +4,7 @@ public class ParallaxLayer : MonoBehaviour
 {
     [SerializeField] private Transform cameraTransform;
     [SerializeField] private float parallaxRatio;
+    [SerializeField] private float heightExtend;
 
     private Vector2 position;
 
@@ -17,6 +18,6 @@ public class ParallaxLayer : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        transform.position = new Vector2(cameraTransform.position.x * parallaxRatio, 0);
+        transform.position = new Vector2(cameraTransform.position.x * parallaxRatio, heightExtend);
     }
 }

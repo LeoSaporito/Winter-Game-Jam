@@ -1,0 +1,2665 @@
+fileFormatVersion: 2
+guid: 9c438b9ccc21886408662cdd5e9744c8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2005196069665913091
+    second: ctrlSPRT_0
+  - first:
+      213: 2244168119269563885
+    second: ctrlSPRT_1
+  - first:
+      213: -522825992834112529
+    second: ctrlSPRT_2
+  - first:
+      213: 7586282177550556609
+    second: ctrlSPRT_3
+  - first:
+      213: -5739643626262025710
+    second: ctrlSPRT_4
+  - first:
+      213: -7891045565165693820
+    second: ctrlSPRT_5
+  - first:
+      213: 7595885483296279681
+    second: ctrlSPRT_6
+  - first:
+      213: -3931582929894989267
+    second: ctrlSPRT_7
+  - first:
+      213: -4908614944549270961
+    second: ctrlSPRT_8
+  - first:
+      213: 4467211275050250818
+    second: ctrlSPRT_9
+  - first:
+      213: -2560962097238041413
+    second: ctrlSPRT_10
+  - first:
+      213: -7468193606171009466
+    second: ctrlSPRT_11
+  - first:
+      213: -7161630699397051135
+    second: ctrlSPRT_12
+  - first:
+      213: -1174986487089176160
+    second: ctrlSPRT_13
+  - first:
+      213: 6574310342801697632
+    second: ctrlSPRT_14
+  - first:
+      213: -3677141150145492588
+    second: ctrlSPRT_15
+  - first:
+      213: 5886206608884156274
+    second: ctrlSPRT_16
+  - first:
+      213: 3743901128121904519
+    second: ctrlSPRT_17
+  - first:
+      213: 3494458775942922103
+    second: ctrlSPRT_18
+  - first:
+      213: -3061886820020583901
+    second: ctrlSPRT_19
+  - first:
+      213: 7125672135215392618
+    second: ctrlSPRT_20
+  - first:
+      213: -187108148615253495
+    second: ctrlSPRT_21
+  - first:
+      213: 7056586158087351690
+    second: ctrlSPRT_22
+  - first:
+      213: -2464095003078899856
+    second: ctrlSPRT_23
+  - first:
+      213: -6583805836808676994
+    second: ctrlSPRT_24
+  - first:
+      213: 8994973019361045358
+    second: ctrlSPRT_25
+  - first:
+      213: 1669074520900052066
+    second: ctrlSPRT_26
+  - first:
+      213: 8245963953553553919
+    second: ctrlSPRT_27
+  - first:
+      213: -2161836082689430012
+    second: ctrlSPRT_28
+  - first:
+      213: 9047474190288156334
+    second: ctrlSPRT_29
+  - first:
+      213: -4268992050280204551
+    second: ctrlSPRT_30
+  - first:
+      213: -2489353057003567386
+    second: ctrlSPRT_31
+  - first:
+      213: -6442960387946066095
+    second: ctrlSPRT_32
+  - first:
+      213: 1385958938549803150
+    second: ctrlSPRT_33
+  - first:
+      213: 8348945872023672233
+    second: ctrlSPRT_34
+  - first:
+      213: 1522174953980609655
+    second: ctrlSPRT_35
+  - first:
+      213: -7435612620594435004
+    second: ctrlSPRT_36
+  - first:
+      213: 8975092535990917680
+    second: ctrlSPRT_37
+  - first:
+      213: -4021473377163244575
+    second: ctrlSPRT_38
+  - first:
+      213: -7926223664750737466
+    second: ctrlSPRT_39
+  - first:
+      213: 7063354926240194749
+    second: ctrlSPRT_40
+  - first:
+      213: -979428205114339350
+    second: ctrlSPRT_41
+  - first:
+      213: 1737400054229529326
+    second: ctrlSPRT_42
+  - first:
+      213: -987674326251417781
+    second: ctrlSPRT_43
+  - first:
+      213: 5818037149285601298
+    second: ctrlSPRT_44
+  - first:
+      213: 5503387464667823975
+    second: ctrlSPRT_45
+  - first:
+      213: -4566432430638437496
+    second: ctrlSPRT_46
+  - first:
+      213: 8934610134444957125
+    second: ctrlSPRT_47
+  - first:
+      213: -48582875629082951
+    second: ctrlSPRT_48
+  - first:
+      213: -4816244924098837876
+    second: ctrlSPRT_49
+  - first:
+      213: -9023834263176967582
+    second: ctrlSPRT_50
+  - first:
+      213: 1102921843920532078
+    second: ctrlSPRT_51
+  - first:
+      213: 43922552934108037
+    second: ctrlSPRT_52
+  - first:
+      213: 7729341068634540252
+    second: ctrlSPRT_53
+  - first:
+      213: -5869416542144931802
+    second: ctrlSPRT_54
+  - first:
+      213: 7929825596807905813
+    second: ctrlSPRT_55
+  - first:
+      213: 701362752324879047
+    second: ctrlSPRT_56
+  - first:
+      213: 3725553184974943338
+    second: ctrlSPRT_57
+  - first:
+      213: -1441294177314769456
+    second: ctrlSPRT_58
+  - first:
+      213: -839622514668020885
+    second: ctrlSPRT_59
+  - first:
+      213: -7183178617862460071
+    second: ctrlSPRT_60
+  - first:
+      213: -4505435683199203863
+    second: ctrlSPRT_61
+  - first:
+      213: 5054585152141079069
+    second: ctrlSPRT_62
+  - first:
+      213: -7917165660260740090
+    second: ctrlSPRT_63
+  - first:
+      213: -4419405099963745857
+    second: ctrlSPRT_64
+  - first:
+      213: -368646164606462371
+    second: ctrlSPRT_65
+  - first:
+      213: 6856325963359319531
+    second: ctrlSPRT_66
+  - first:
+      213: -4677481885232475052
+    second: ctrlSPRT_67
+  - first:
+      213: 6001718515269393176
+    second: ctrlSPRT_68
+  - first:
+      213: 8965264538576075522
+    second: ctrlSPRT_69
+  - first:
+      213: 6744069475471698380
+    second: ctrlSPRT_70
+  - first:
+      213: 3273003445710427726
+    second: ctrlSPRT_71
+  - first:
+      213: 165236975833054906
+    second: ctrlSPRT_72
+  - first:
+      213: 3367819920781806182
+    second: ctrlSPRT_73
+  - first:
+      213: -3508867525250883429
+    second: ctrlSPRT_74
+  - first:
+      213: -6446538320214321658
+    second: ctrlSPRT_75
+  - first:
+      213: -11791606570570458
+    second: ctrlSPRT_76
+  - first:
+      213: 3193471077611378523
+    second: ctrlSPRT_77
+  - first:
+      213: -8149283260077315072
+    second: ctrlSPRT_78
+  - first:
+      213: -1494527787485528901
+    second: ctrlSPRT_79
+  - first:
+      213: -5850619516877795540
+    second: ctrlSPRT_80
+  - first:
+      213: -3336800418387680085
+    second: ctrlSPRT_81
+  - first:
+      213: -7493088536884881760
+    second: ctrlSPRT_82
+  - first:
+      213: 5709859289835152866
+    second: ctrlSPRT_83
+  - first:
+      213: 2490794306549577004
+    second: ctrlSPRT_84
+  - first:
+      213: -992932360984943058
+    second: ctrlSPRT_85
+  - first:
+      213: 5734524724185533887
+    second: ctrlSPRT_86
+  - first:
+      213: 2660621559182958880
+    second: ctrlSPRT_87
+  - first:
+      213: 2871046112299684451
+    second: ctrlSPRT_88
+  - first:
+      213: 5440267992802316772
+    second: ctrlSPRT_89
+  - first:
+      213: 1496487587094241920
+    second: ctrlSPRT_90
+  - first:
+      213: -8699116874378899465
+    second: ctrlSPRT_91
+  - first:
+      213: -1958794354479489574
+    second: ctrlSPRT_92
+  - first:
+      213: 5968499588156721378
+    second: ctrlSPRT_93
+  - first:
+      213: 1055820589185463879
+    second: ctrlSPRT_94
+  - first:
+      213: -3670703263722194102
+    second: ctrlSPRT_95
+  - first:
+      213: 7589921498849050829
+    second: ctrlSPRT_96
+  - first:
+      213: -3808139336280211049
+    second: ctrlSPRT_97
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ctrlSPRT_0
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 5956
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df6cd827ccc1c24e0800000000000000
+      internalID: -2005196069665913091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_1
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 5937
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded915da303e42f10800000000000000
+      internalID: 2244168119269563885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_2
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 5889
+        width: 24
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe328c1978c8eb8f0800000000000000
+      internalID: -522825992834112529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_3
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 5834
+        width: 25
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cd17c65273e74960800000000000000
+      internalID: 7586282177550556609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_4
+      rect:
+        serializedVersion: 2
+        x: 2079
+        y: 5814
+        width: 23
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a21572880b850b0800000000000000
+      internalID: -5739643626262025710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_5
+      rect:
+        serializedVersion: 2
+        x: 2591
+        y: 5806
+        width: 42
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48490e5fddf5d7290800000000000000
+      internalID: -7891045565165693820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_6
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 5899
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ccb623a910a6960800000000000000
+      internalID: 7595885483296279681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_7
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 5905
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d22ae9ad7263079c0800000000000000
+      internalID: -3931582929894989267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_8
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 5905
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4a87f207b811ebb0800000000000000
+      internalID: -4908614944549270961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_9
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 5861
+        width: 33
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2427df18cf8befd30800000000000000
+      internalID: 4467211275050250818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_10
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 5862
+        width: 10
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbc13e68a82a57cd0800000000000000
+      internalID: -2560962097238041413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_11
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 5835
+        width: 47
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64e555ebb75ab5890800000000000000
+      internalID: -7468193606171009466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_12
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 5834
+        width: 12
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10d08e5a2d6cc9c90800000000000000
+      internalID: -7161630699397051135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_13
+      rect:
+        serializedVersion: 2
+        x: 1645
+        y: 5835
+        width: 47
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a16a2de30c91bfe0800000000000000
+      internalID: -1174986487089176160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_14
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 5836
+        width: 10
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06b2fd1bc64ac3b50800000000000000
+      internalID: 6574310342801697632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_15
+      rect:
+        serializedVersion: 2
+        x: 2156
+        y: 5835
+        width: 48
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4994b943b9b28fcc0800000000000000
+      internalID: -3677141150145492588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_16
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 5836
+        width: 10
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 277c81d69b100b150800000000000000
+      internalID: 5886206608884156274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_17
+      rect:
+        serializedVersion: 2
+        x: 2669
+        y: 5835
+        width: 47
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78de3ef6d3205f330800000000000000
+      internalID: 3743901128121904519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_18
+      rect:
+        serializedVersion: 2
+        x: 2750
+        y: 5836
+        width: 10
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77ff2560ebfce7030800000000000000
+      internalID: 3494458775942922103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_19
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 5882
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3220936e82ef185d0800000000000000
+      internalID: -3061886820020583901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_20
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 5883
+        width: 34
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a67a965bd0973e260800000000000000
+      internalID: 7125672135215392618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_21
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 5874
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 902f4335122476df0800000000000000
+      internalID: -187108148615253495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_22
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 5872
+        width: 50
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8d2cbf29b70ee160800000000000000
+      internalID: 7056586158087351690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_23
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 5836
+        width: 25
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 077caa866a6cdcdd0800000000000000
+      internalID: -2464095003078899856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_24
+      rect:
+        serializedVersion: 2
+        x: 1605
+        y: 5851
+        width: 50
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7910e2597f91a4a0800000000000000
+      internalID: -6583805836808676994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_25
+      rect:
+        serializedVersion: 2
+        x: 1692
+        y: 5836
+        width: 31
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6bec3fbd4094dc70800000000000000
+      internalID: 8994973019361045358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_26
+      rect:
+        serializedVersion: 2
+        x: 2117
+        y: 5841
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26427e10f6eb92710800000000000000
+      internalID: 1669074520900052066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_27
+      rect:
+        serializedVersion: 2
+        x: 2203
+        y: 5836
+        width: 33
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff93c3ad68c8f6270800000000000000
+      internalID: 8245963953553553919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_28
+      rect:
+        serializedVersion: 2
+        x: 2629
+        y: 5838
+        width: 50
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40eaca4698d9ff1e0800000000000000
+      internalID: -2161836082689430012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_29
+      rect:
+        serializedVersion: 2
+        x: 2716
+        y: 5836
+        width: 32
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea6f3aa27d51f8d70800000000000000
+      internalID: 9047474190288156334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_30
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 5872
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f6f41e295e71c4c0800000000000000
+      internalID: -4268992050280204551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_31
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 5836
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e605c4759a047dd0800000000000000
+      internalID: -2489353057003567386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_32
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 5836
+        width: 10
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15fcf86d9a10696a0800000000000000
+      internalID: -6442960387946066095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_33
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 5289
+        width: 119
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e88d98dbf4aeb3310800000000000000
+      internalID: 1385958938549803150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_34
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 5323
+        width: 47
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a55fe6390a6dd370800000000000000
+      internalID: 8348945872023672233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_35
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 5324
+        width: 32
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 774c20a4e0adf1510800000000000000
+      internalID: 1522174953980609655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_36
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 5324
+        width: 10
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44cae0697b56fc890800000000000000
+      internalID: -7435612620594435004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_37
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 5290
+        width: 293
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a9ff10c1fed8c70800000000000000
+      internalID: 8975092535990917680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_38
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 5287
+        width: 400
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eb8e78254bd038c0800000000000000
+      internalID: -4021473377163244575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_39
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 5289
+        width: 429
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c7cc346295600290800000000000000
+      internalID: -7926223664750737466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_40
+      rect:
+        serializedVersion: 2
+        x: 2078
+        y: 5288
+        width: 441
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db06d05d1e3160260800000000000000
+      internalID: 7063354926240194749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_41
+      rect:
+        serializedVersion: 2
+        x: 2590
+        y: 5288
+        width: 449
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aef49279c3f5862f0800000000000000
+      internalID: -979428205114339350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_42
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 4777
+        width: 451
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee27819e42c7c1810800000000000000
+      internalID: 1737400054229529326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_43
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 4777
+        width: 450
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4fc206ee631b42f0800000000000000
+      internalID: -987674326251417781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_44
+      rect:
+        serializedVersion: 2
+        x: 2078
+        y: 4777
+        width: 450
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 210d13546f1ddb050800000000000000
+      internalID: 5818037149285601298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_45
+      rect:
+        serializedVersion: 2
+        x: 2590
+        y: 4778
+        width: 450
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76ffcdcadb5ff5c40800000000000000
+      internalID: 5503387464667823975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_46
+      rect:
+        serializedVersion: 2
+        x: 2670
+        y: 4942
+        width: 126
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88be8f8f5e5c0a0c0800000000000000
+      internalID: -4566432430638437496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_47
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 4777
+        width: 450
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd5236649c1efb70800000000000000
+      internalID: 8934610134444957125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_48
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 4777
+        width: 452
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b626fbc126635ff0800000000000000
+      internalID: -48582875629082951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_49
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 4265
+        width: 450
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c828fc352c2492db0800000000000000
+      internalID: -4816244924098837876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_50
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 4265
+        width: 453
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26a86574c86e4c280800000000000000
+      internalID: -9023834263176967582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_51
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 4267
+        width: 452
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e62f6e1d29d5e4f00800000000000000
+      internalID: 1102921843920532078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_52
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 4266
+        width: 453
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58b0445445b0c9000800000000000000
+      internalID: 43922552934108037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_53
+      rect:
+        serializedVersion: 2
+        x: 2078
+        y: 4266
+        width: 452
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd8ccc700c2244b60800000000000000
+      internalID: 7729341068634540252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_54
+      rect:
+        serializedVersion: 2
+        x: 2590
+        y: 4265
+        width: 452
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62856ae90c4ab8ea0800000000000000
+      internalID: -5869416542144931802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_55
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 3753
+        width: 449
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5120984cd566c0e60800000000000000
+      internalID: 7929825596807905813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_56
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 3753
+        width: 450
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c2c30f05bdbbb900800000000000000
+      internalID: 701362752324879047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_57
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 3753
+        width: 451
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a64b14602e2d3b330800000000000000
+      internalID: 3725553184974943338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_58
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 3752
+        width: 452
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d57050059e7ffbe0800000000000000
+      internalID: -1441294177314769456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_59
+      rect:
+        serializedVersion: 2
+        x: 2078
+        y: 3753
+        width: 452
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6bdacb75cf0954f0800000000000000
+      internalID: -839622514668020885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_60
+      rect:
+        serializedVersion: 2
+        x: 2590
+        y: 3753
+        width: 452
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95d602cea19305c90800000000000000
+      internalID: -7183178617862460071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_61
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 3241
+        width: 452
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e5ca80fd1a7971c0800000000000000
+      internalID: -4505435683199203863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_62
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 3241
+        width: 449
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1235506a6e752640800000000000000
+      internalID: 5054585152141079069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_63
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 3241
+        width: 453
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 604dc3867c3902290800000000000000
+      internalID: -7917165660260740090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_64
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 3240
+        width: 449
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb97c120a7e1ba2c0800000000000000
+      internalID: -4419405099963745857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_65
+      rect:
+        serializedVersion: 2
+        x: 2078
+        y: 3241
+        width: 451
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5652d6344e42eaf0800000000000000
+      internalID: -368646164606462371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_66
+      rect:
+        serializedVersion: 2
+        x: 2591
+        y: 3241
+        width: 451
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be5f1562320962f50800000000000000
+      internalID: 6856325963359319531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_67
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 2729
+        width: 451
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 454d46bf10f361fb0800000000000000
+      internalID: -4677481885232475052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_68
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 2729
+        width: 450
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81b5480f0336a4350800000000000000
+      internalID: 6001718515269393176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_69
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 2729
+        width: 451
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20bbb3b09940b6c70800000000000000
+      internalID: 8965264538576075522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_70
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 2729
+        width: 452
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc9ab02d47fb79d50800000000000000
+      internalID: 6744069475471698380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_71
+      rect:
+        serializedVersion: 2
+        x: 2078
+        y: 2729
+        width: 452
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e461332fa4b0c6d20800000000000000
+      internalID: 3273003445710427726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_72
+      rect:
+        serializedVersion: 2
+        x: 2590
+        y: 2729
+        width: 452
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abef940772a0b4200800000000000000
+      internalID: 165236975833054906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_73
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 2217
+        width: 452
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66a0faddf56ecbe20800000000000000
+      internalID: 3367819920781806182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_74
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 2216
+        width: 452
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b906489939ffd4fc0800000000000000
+      internalID: -3508867525250883429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_75
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 2217
+        width: 452
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6069ea09d8b4986a0800000000000000
+      internalID: -6446538320214321658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_76
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 2217
+        width: 452
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62da707a89b16dff0800000000000000
+      internalID: -11791606570570458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_77
+      rect:
+        serializedVersion: 2
+        x: 2078
+        y: 2216
+        width: 452
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b57928d760d715c20800000000000000
+      internalID: 3193471077611378523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_78
+      rect:
+        serializedVersion: 2
+        x: 2589
+        y: 2216
+        width: 452
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00ced0d3d0ee7ee80800000000000000
+      internalID: -8149283260077315072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_79
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 1705
+        width: 452
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbc79f745ee524be0800000000000000
+      internalID: -1494527787485528901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_80
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 1705
+        width: 452
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f088c1c8c6ecea0800000000000000
+      internalID: -5850619516877795540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_81
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 1704
+        width: 452
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba4a0a7d2bd41b1d0800000000000000
+      internalID: -3336800418387680085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_82
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 1705
+        width: 450
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a6dc600da3330890800000000000000
+      internalID: -7493088536884881760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_83
+      rect:
+        serializedVersion: 2
+        x: 2078
+        y: 1704
+        width: 452
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e5a610a5ce7d3f40800000000000000
+      internalID: 5709859289835152866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_84
+      rect:
+        serializedVersion: 2
+        x: 2591
+        y: 1706
+        width: 450
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c25f37a9934119220800000000000000
+      internalID: 2490794306549577004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_85
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 1193
+        width: 450
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e26a08947456832f0800000000000000
+      internalID: -992932360984943058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_86
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 1195
+        width: 451
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd06c49adf159f40800000000000000
+      internalID: 5734524724185533887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_87
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 1194
+        width: 453
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 021a8d4263d6ce420800000000000000
+      internalID: 2660621559182958880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_88
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 1193
+        width: 451
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36293694a3108d720800000000000000
+      internalID: 2871046112299684451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_89
+      rect:
+        serializedVersion: 2
+        x: 2082
+        y: 1194
+        width: 445
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e1d8e96ae6bf7b40800000000000000
+      internalID: 5440267992802316772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_90
+      rect:
+        serializedVersion: 2
+        x: 2598
+        y: 1197
+        width: 435
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 082a88f188794c410800000000000000
+      internalID: 1496487587094241920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_91
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 686
+        width: 428
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff0a0bea47864780800000000000000
+      internalID: -8699116874378899465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_92
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 683
+        width: 444
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: add9539a9e6f0d4e0800000000000000
+      internalID: -1958794354479489574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_93
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 678
+        width: 478
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e88522c0ce54d250800000000000000
+      internalID: 5968499588156721378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_94
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 673
+        width: 493
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74671fc5b3707ae00800000000000000
+      internalID: 1055820589185463879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_95
+      rect:
+        serializedVersion: 2
+        x: 2055
+        y: 673
+        width: 496
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4bb8f174da0f0dc0800000000000000
+      internalID: -3670703263722194102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_96
+      rect:
+        serializedVersion: 2
+        x: 2566
+        y: 673
+        width: 499
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc08ffbd361d45960800000000000000
+      internalID: 7589921498849050829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ctrlSPRT_97
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 161
+        width: 499
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79183d53375c62bc0800000000000000
+      internalID: -3808139336280211049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ctrlSPRT_0: -2005196069665913091
+      ctrlSPRT_1: 2244168119269563885
+      ctrlSPRT_10: -2560962097238041413
+      ctrlSPRT_11: -7468193606171009466
+      ctrlSPRT_12: -7161630699397051135
+      ctrlSPRT_13: -1174986487089176160
+      ctrlSPRT_14: 6574310342801697632
+      ctrlSPRT_15: -3677141150145492588
+      ctrlSPRT_16: 5886206608884156274
+      ctrlSPRT_17: 3743901128121904519
+      ctrlSPRT_18: 3494458775942922103
+      ctrlSPRT_19: -3061886820020583901
+      ctrlSPRT_2: -522825992834112529
+      ctrlSPRT_20: 7125672135215392618
+      ctrlSPRT_21: -187108148615253495
+      ctrlSPRT_22: 7056586158087351690
+      ctrlSPRT_23: -2464095003078899856
+      ctrlSPRT_24: -6583805836808676994
+      ctrlSPRT_25: 8994973019361045358
+      ctrlSPRT_26: 1669074520900052066
+      ctrlSPRT_27: 8245963953553553919
+      ctrlSPRT_28: -2161836082689430012
+      ctrlSPRT_29: 9047474190288156334
+      ctrlSPRT_3: 7586282177550556609
+      ctrlSPRT_30: -4268992050280204551
+      ctrlSPRT_31: -2489353057003567386
+      ctrlSPRT_32: -6442960387946066095
+      ctrlSPRT_33: 1385958938549803150
+      ctrlSPRT_34: 8348945872023672233
+      ctrlSPRT_35: 1522174953980609655
+      ctrlSPRT_36: -7435612620594435004
+      ctrlSPRT_37: 8975092535990917680
+      ctrlSPRT_38: -4021473377163244575
+      ctrlSPRT_39: -7926223664750737466
+      ctrlSPRT_4: -5739643626262025710
+      ctrlSPRT_40: 7063354926240194749
+      ctrlSPRT_41: -979428205114339350
+      ctrlSPRT_42: 1737400054229529326
+      ctrlSPRT_43: -987674326251417781
+      ctrlSPRT_44: 5818037149285601298
+      ctrlSPRT_45: 5503387464667823975
+      ctrlSPRT_46: -4566432430638437496
+      ctrlSPRT_47: 8934610134444957125
+      ctrlSPRT_48: -48582875629082951
+      ctrlSPRT_49: -4816244924098837876
+      ctrlSPRT_5: -7891045565165693820
+      ctrlSPRT_50: -9023834263176967582
+      ctrlSPRT_51: 1102921843920532078
+      ctrlSPRT_52: 43922552934108037
+      ctrlSPRT_53: 7729341068634540252
+      ctrlSPRT_54: -5869416542144931802
+      ctrlSPRT_55: 7929825596807905813
+      ctrlSPRT_56: 701362752324879047
+      ctrlSPRT_57: 3725553184974943338
+      ctrlSPRT_58: -1441294177314769456
+      ctrlSPRT_59: -839622514668020885
+      ctrlSPRT_6: 7595885483296279681
+      ctrlSPRT_60: -7183178617862460071
+      ctrlSPRT_61: -4505435683199203863
+      ctrlSPRT_62: 5054585152141079069
+      ctrlSPRT_63: -7917165660260740090
+      ctrlSPRT_64: -4419405099963745857
+      ctrlSPRT_65: -368646164606462371
+      ctrlSPRT_66: 6856325963359319531
+      ctrlSPRT_67: -4677481885232475052
+      ctrlSPRT_68: 6001718515269393176
+      ctrlSPRT_69: 8965264538576075522
+      ctrlSPRT_7: -3931582929894989267
+      ctrlSPRT_70: 6744069475471698380
+      ctrlSPRT_71: 3273003445710427726
+      ctrlSPRT_72: 165236975833054906
+      ctrlSPRT_73: 3367819920781806182
+      ctrlSPRT_74: -3508867525250883429
+      ctrlSPRT_75: -6446538320214321658
+      ctrlSPRT_76: -11791606570570458
+      ctrlSPRT_77: 3193471077611378523
+      ctrlSPRT_78: -8149283260077315072
+      ctrlSPRT_79: -1494527787485528901
+      ctrlSPRT_8: -4908614944549270961
+      ctrlSPRT_80: -5850619516877795540
+      ctrlSPRT_81: -3336800418387680085
+      ctrlSPRT_82: -7493088536884881760
+      ctrlSPRT_83: 5709859289835152866
+      ctrlSPRT_84: 2490794306549577004
+      ctrlSPRT_85: -992932360984943058
+      ctrlSPRT_86: 5734524724185533887
+      ctrlSPRT_87: 2660621559182958880
+      ctrlSPRT_88: 2871046112299684451
+      ctrlSPRT_89: 5440267992802316772
+      ctrlSPRT_9: 4467211275050250818
+      ctrlSPRT_90: 1496487587094241920
+      ctrlSPRT_91: -8699116874378899465
+      ctrlSPRT_92: -1958794354479489574
+      ctrlSPRT_93: 5968499588156721378
+      ctrlSPRT_94: 1055820589185463879
+      ctrlSPRT_95: -3670703263722194102
+      ctrlSPRT_96: 7589921498849050829
+      ctrlSPRT_97: -3808139336280211049
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

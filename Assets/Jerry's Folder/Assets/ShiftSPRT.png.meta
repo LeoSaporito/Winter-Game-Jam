@@ -1,0 +1,3211 @@
+fileFormatVersion: 2
+guid: 9b86beff589d8394a92bc8edf560b597
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4082364878813198532
+    second: ShiftSPRT_0
+  - first:
+      213: 2852916200219509382
+    second: ShiftSPRT_1
+  - first:
+      213: 3882131207606240624
+    second: ShiftSPRT_2
+  - first:
+      213: 6401523212662757857
+    second: ShiftSPRT_3
+  - first:
+      213: -8946497886613409503
+    second: ShiftSPRT_4
+  - first:
+      213: -3432059140899627056
+    second: ShiftSPRT_5
+  - first:
+      213: -8931599980769768546
+    second: ShiftSPRT_6
+  - first:
+      213: -4302222920681419207
+    second: ShiftSPRT_7
+  - first:
+      213: 7854537245971330574
+    second: ShiftSPRT_8
+  - first:
+      213: -2526436296208104219
+    second: ShiftSPRT_9
+  - first:
+      213: -5078379430913454911
+    second: ShiftSPRT_10
+  - first:
+      213: 701605486003940318
+    second: ShiftSPRT_11
+  - first:
+      213: 1717815817750974709
+    second: ShiftSPRT_12
+  - first:
+      213: -1720471169743227273
+    second: ShiftSPRT_13
+  - first:
+      213: 7228376271345603017
+    second: ShiftSPRT_14
+  - first:
+      213: 3446123341508730287
+    second: ShiftSPRT_15
+  - first:
+      213: 4892704377243797125
+    second: ShiftSPRT_16
+  - first:
+      213: -1395880778888805043
+    second: ShiftSPRT_17
+  - first:
+      213: 3649775840253696411
+    second: ShiftSPRT_18
+  - first:
+      213: 4273355183766798548
+    second: ShiftSPRT_19
+  - first:
+      213: 4186215057953670401
+    second: ShiftSPRT_20
+  - first:
+      213: -883214717570789526
+    second: ShiftSPRT_21
+  - first:
+      213: -7593352668809137573
+    second: ShiftSPRT_22
+  - first:
+      213: -705194303871960076
+    second: ShiftSPRT_23
+  - first:
+      213: -1170564599017789149
+    second: ShiftSPRT_24
+  - first:
+      213: -5613309167004337620
+    second: ShiftSPRT_25
+  - first:
+      213: -6052977136761311873
+    second: ShiftSPRT_26
+  - first:
+      213: -3054868615163837544
+    second: ShiftSPRT_27
+  - first:
+      213: 8794787726572721394
+    second: ShiftSPRT_28
+  - first:
+      213: -5634369136205266903
+    second: ShiftSPRT_29
+  - first:
+      213: 6174575696090135856
+    second: ShiftSPRT_30
+  - first:
+      213: 8622011222059005544
+    second: ShiftSPRT_31
+  - first:
+      213: -4737835839095668486
+    second: ShiftSPRT_32
+  - first:
+      213: 534088511157414391
+    second: ShiftSPRT_33
+  - first:
+      213: 1178558104859978584
+    second: ShiftSPRT_34
+  - first:
+      213: 3231179265937880730
+    second: ShiftSPRT_35
+  - first:
+      213: -4068595730299985216
+    second: ShiftSPRT_36
+  - first:
+      213: 4661415053468146161
+    second: ShiftSPRT_37
+  - first:
+      213: -4832060748656861723
+    second: ShiftSPRT_38
+  - first:
+      213: 5151992272489270504
+    second: ShiftSPRT_39
+  - first:
+      213: -3120805577703414419
+    second: ShiftSPRT_40
+  - first:
+      213: 6563401864156915360
+    second: ShiftSPRT_41
+  - first:
+      213: 5412801159712035009
+    second: ShiftSPRT_42
+  - first:
+      213: 6467995218650797149
+    second: ShiftSPRT_43
+  - first:
+      213: 4675478019659287927
+    second: ShiftSPRT_44
+  - first:
+      213: 4142295097939481181
+    second: ShiftSPRT_45
+  - first:
+      213: -2445707288554105420
+    second: ShiftSPRT_46
+  - first:
+      213: 6681081600961662669
+    second: ShiftSPRT_47
+  - first:
+      213: 7075650523207368193
+    second: ShiftSPRT_48
+  - first:
+      213: -1211413278772627632
+    second: ShiftSPRT_49
+  - first:
+      213: 6608321051149097312
+    second: ShiftSPRT_50
+  - first:
+      213: -5770743537755591892
+    second: ShiftSPRT_51
+  - first:
+      213: 9021005156094667187
+    second: ShiftSPRT_52
+  - first:
+      213: 837595306700313159
+    second: ShiftSPRT_53
+  - first:
+      213: -1108904668557988583
+    second: ShiftSPRT_54
+  - first:
+      213: 2094875799508378491
+    second: ShiftSPRT_55
+  - first:
+      213: -6361044619213675254
+    second: ShiftSPRT_56
+  - first:
+      213: -7940808079399819093
+    second: ShiftSPRT_57
+  - first:
+      213: -2853514457649170089
+    second: ShiftSPRT_58
+  - first:
+      213: 7732539491785889068
+    second: ShiftSPRT_59
+  - first:
+      213: -6765619673629987145
+    second: ShiftSPRT_60
+  - first:
+      213: -7458584867907435089
+    second: ShiftSPRT_61
+  - first:
+      213: 5799305638375780936
+    second: ShiftSPRT_62
+  - first:
+      213: -1371345815376289785
+    second: ShiftSPRT_63
+  - first:
+      213: -5551834657362806604
+    second: ShiftSPRT_64
+  - first:
+      213: 4549665311416946766
+    second: ShiftSPRT_65
+  - first:
+      213: 3309536106700298692
+    second: ShiftSPRT_66
+  - first:
+      213: -5238154740312965509
+    second: ShiftSPRT_67
+  - first:
+      213: -7824446531208456115
+    second: ShiftSPRT_68
+  - first:
+      213: -5967160884346751524
+    second: ShiftSPRT_69
+  - first:
+      213: 933813068949246480
+    second: ShiftSPRT_70
+  - first:
+      213: -8922322762768957414
+    second: ShiftSPRT_71
+  - first:
+      213: 6398580422921977277
+    second: ShiftSPRT_72
+  - first:
+      213: 2438921993036362353
+    second: ShiftSPRT_73
+  - first:
+      213: 7991232379491063776
+    second: ShiftSPRT_74
+  - first:
+      213: 2072002540627225534
+    second: ShiftSPRT_75
+  - first:
+      213: -6919798763902656331
+    second: ShiftSPRT_76
+  - first:
+      213: 4862890097173272257
+    second: ShiftSPRT_77
+  - first:
+      213: -6761932199931298824
+    second: ShiftSPRT_78
+  - first:
+      213: 7881124480818862303
+    second: ShiftSPRT_79
+  - first:
+      213: 421647787535758487
+    second: ShiftSPRT_80
+  - first:
+      213: -5342703192750868515
+    second: ShiftSPRT_81
+  - first:
+      213: 1706085853862065038
+    second: ShiftSPRT_82
+  - first:
+      213: -5847581814666623050
+    second: ShiftSPRT_83
+  - first:
+      213: -3910329042434083125
+    second: ShiftSPRT_84
+  - first:
+      213: -634735059373321222
+    second: ShiftSPRT_85
+  - first:
+      213: -36518898272916908
+    second: ShiftSPRT_86
+  - first:
+      213: -4547606490907167627
+    second: ShiftSPRT_87
+  - first:
+      213: -6982682473289622970
+    second: ShiftSPRT_88
+  - first:
+      213: 7646231787533568390
+    second: ShiftSPRT_89
+  - first:
+      213: 1515090984139556333
+    second: ShiftSPRT_90
+  - first:
+      213: -1474167469068077975
+    second: ShiftSPRT_91
+  - first:
+      213: -5626300801910384898
+    second: ShiftSPRT_92
+  - first:
+      213: 5574578088549183368
+    second: ShiftSPRT_93
+  - first:
+      213: 8327419404270892543
+    second: ShiftSPRT_94
+  - first:
+      213: 5576690617297532862
+    second: ShiftSPRT_95
+  - first:
+      213: 788131103205771784
+    second: ShiftSPRT_96
+  - first:
+      213: 5521393122359115669
+    second: ShiftSPRT_97
+  - first:
+      213: -8237970259528288515
+    second: ShiftSPRT_98
+  - first:
+      213: -3443489319243353172
+    second: ShiftSPRT_99
+  - first:
+      213: 3082842256933574181
+    second: ShiftSPRT_100
+  - first:
+      213: -476793413712799478
+    second: ShiftSPRT_101
+  - first:
+      213: 8345540430765324935
+    second: ShiftSPRT_102
+  - first:
+      213: 5160442095673233835
+    second: ShiftSPRT_103
+  - first:
+      213: 4179342037123220552
+    second: ShiftSPRT_104
+  - first:
+      213: 4681654613970043429
+    second: ShiftSPRT_105
+  - first:
+      213: 4243054087623012625
+    second: ShiftSPRT_106
+  - first:
+      213: -2501303425426416962
+    second: ShiftSPRT_107
+  - first:
+      213: -2024668805362476486
+    second: ShiftSPRT_108
+  - first:
+      213: 9026822489821117037
+    second: ShiftSPRT_109
+  - first:
+      213: -4054324619532170681
+    second: ShiftSPRT_110
+  - first:
+      213: 9035401071881627269
+    second: ShiftSPRT_111
+  - first:
+      213: 3702980676444826787
+    second: ShiftSPRT_112
+  - first:
+      213: 7721869448557980751
+    second: ShiftSPRT_113
+  - first:
+      213: 7474090091294390674
+    second: ShiftSPRT_114
+  - first:
+      213: -8391189244262809284
+    second: ShiftSPRT_115
+  - first:
+      213: -6330414593558803932
+    second: ShiftSPRT_116
+  - first:
+      213: 3519071722158515531
+    second: ShiftSPRT_117
+  - first:
+      213: 4275584201761359966
+    second: ShiftSPRT_118
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ShiftSPRT_0
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 9031
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c370fc2a5c68857c0800000000000000
+      internalID: -4082364878813198532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_1
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 9011
+        width: 22
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6828a003b28979720800000000000000
+      internalID: 2852916200219509382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_2
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 8960
+        width: 25
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07504d0d3c910e530800000000000000
+      internalID: 3882131207606240624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_3
+      rect:
+        serializedVersion: 2
+        x: 1558
+        y: 8905
+        width: 25
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e95e28f177c6d850800000000000000
+      internalID: 6401523212662757857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_4
+      rect:
+        serializedVersion: 2
+        x: 2070
+        y: 8884
+        width: 25
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 121ff9c9297a7d380800000000000000
+      internalID: -8946497886613409503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_5
+      rect:
+        serializedVersion: 2
+        x: 2582
+        y: 8875
+        width: 44
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0df9b8a2560ee50d0800000000000000
+      internalID: -3432059140899627056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_6
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 8944
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9b055e93259c0480800000000000000
+      internalID: -8931599980769768546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_7
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 8931
+        width: 36
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93e8d3c3c0f6b44c0800000000000000
+      internalID: -4302222920681419207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_8
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 8917
+        width: 72
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e063235920ce00d60800000000000000
+      internalID: 7854537245971330574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_9
+      rect:
+        serializedVersion: 2
+        x: 1627
+        y: 8916
+        width: 80
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e4ccd0039b40fcd0800000000000000
+      internalID: -2526436296208104219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_10
+      rect:
+        serializedVersion: 2
+        x: 2115
+        y: 8914
+        width: 104
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ccc0c160d8f589b0800000000000000
+      internalID: -5078379430913454911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_11
+      rect:
+        serializedVersion: 2
+        x: 2627
+        y: 8916
+        width: 105
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edbeab5e87a9cb900800000000000000
+      internalID: 701605486003940318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_12
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 8357
+        width: 124
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f018968268e6d710800000000000000
+      internalID: 1717815817750974709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_13
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 8404
+        width: 104
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77677292698af18e0800000000000000
+      internalID: -1720471169743227273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_14
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 8357
+        width: 304
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c1da64dbe9505460800000000000000
+      internalID: 7228376271345603017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_15
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 8357
+        width: 414
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fad5fc6bbe613df20800000000000000
+      internalID: 3446123341508730287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_16
+      rect:
+        serializedVersion: 2
+        x: 1558
+        y: 8359
+        width: 444
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5868d9c55b066e340800000000000000
+      internalID: 4892704377243797125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_17
+      rect:
+        serializedVersion: 2
+        x: 2070
+        y: 8359
+        width: 457
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d458989c3d5d0ace0800000000000000
+      internalID: -1395880778888805043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_18
+      rect:
+        serializedVersion: 2
+        x: 2582
+        y: 8357
+        width: 466
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b99df141acb96a230800000000000000
+      internalID: 3649775840253696411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_19
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 7846
+        width: 469
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d08e7ff5e10e4b30800000000000000
+      internalID: 4273355183766798548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_20
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 7845
+        width: 471
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10548ba6a6c681a30800000000000000
+      internalID: 4186215057953670401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_21
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 7846
+        width: 469
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6fcbc2d4e03eb3f0800000000000000
+      internalID: -883214717570789526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_22
+      rect:
+        serializedVersion: 2
+        x: 1558
+        y: 7845
+        width: 468
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b52fd51aafdfe9690800000000000000
+      internalID: -7593352668809137573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_23
+      rect:
+        serializedVersion: 2
+        x: 2070
+        y: 7846
+        width: 468
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fb35145485a636f0800000000000000
+      internalID: -705194303871960076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_24
+      rect:
+        serializedVersion: 2
+        x: 2582
+        y: 7845
+        width: 468
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 329a5e8f2b151cfe0800000000000000
+      internalID: -1170564599017789149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_25
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 7333
+        width: 466
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a334e9d058912b0800000000000000
+      internalID: -5613309167004337620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_26
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 7336
+        width: 472
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7de7c93d518ffba0800000000000000
+      internalID: -6052977136761311873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_27
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 7336
+        width: 472
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8938bad0e2dea95d0800000000000000
+      internalID: -3054868615163837544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_28
+      rect:
+        serializedVersion: 2
+        x: 1556
+        y: 7336
+        width: 471
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f4155d27dc5d0a70800000000000000
+      internalID: 8794787726572721394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_29
+      rect:
+        serializedVersion: 2
+        x: 2068
+        y: 7336
+        width: 470
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9208f0f6f13bec1b0800000000000000
+      internalID: -5634369136205266903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_30
+      rect:
+        serializedVersion: 2
+        x: 2582
+        y: 7333
+        width: 467
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03d763c91ef70b550800000000000000
+      internalID: 6174575696090135856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_31
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 6822
+        width: 466
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 866324c668987a770800000000000000
+      internalID: 8622011222059005544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_32
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 6822
+        width: 468
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af0869e0863df3eb0800000000000000
+      internalID: -4737835839095668486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_33
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 6821
+        width: 467
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f9a722dba6796700800000000000000
+      internalID: 534088511157414391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_34
+      rect:
+        serializedVersion: 2
+        x: 1558
+        y: 6822
+        width: 468
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b26532a541b5010800000000000000
+      internalID: 1178558104859978584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_35
+      rect:
+        serializedVersion: 2
+        x: 2070
+        y: 6820
+        width: 468
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a96b5df3c6477dc20800000000000000
+      internalID: 3231179265937880730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_36
+      rect:
+        serializedVersion: 2
+        x: 2582
+        y: 6822
+        width: 468
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c26cc85db17987c0800000000000000
+      internalID: -4068595730299985216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_37
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 6308
+        width: 470
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f990ac3b4ca0b040800000000000000
+      internalID: 4661415053468146161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_38
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 6310
+        width: 465
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ed1337b95211fcb0800000000000000
+      internalID: -4832060748656861723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_39
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 6309
+        width: 469
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ecc747ecad8f7740800000000000000
+      internalID: 5151992272489270504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_40
+      rect:
+        serializedVersion: 2
+        x: 1558
+        y: 6309
+        width: 467
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d652eef9cdba0b4d0800000000000000
+      internalID: -3120805577703414419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_41
+      rect:
+        serializedVersion: 2
+        x: 2070
+        y: 6308
+        width: 468
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a6a5379833e51b50800000000000000
+      internalID: 6563401864156915360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_42
+      rect:
+        serializedVersion: 2
+        x: 2583
+        y: 6309
+        width: 466
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c0557cf9f12e1b40800000000000000
+      internalID: 5412801159712035009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_43
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 5796
+        width: 468
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d541b98e16fe2c950800000000000000
+      internalID: 6467995218650797149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_44
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 5797
+        width: 467
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77d40f4bc72a2e040800000000000000
+      internalID: 4675478019659287927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_45
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 5797
+        width: 467
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d52568bd1736c7930800000000000000
+      internalID: 4142295097939481181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_46
+      rect:
+        serializedVersion: 2
+        x: 1558
+        y: 5796
+        width: 468
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b51621dd2a1f0ed0800000000000000
+      internalID: -2445707288554105420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_47
+      rect:
+        serializedVersion: 2
+        x: 2070
+        y: 5798
+        width: 468
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcec7b47158f7bc50800000000000000
+      internalID: 6681081600961662669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_48
+      rect:
+        serializedVersion: 2
+        x: 2582
+        y: 5798
+        width: 468
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10ef49699a2c13260800000000000000
+      internalID: 7075650523207368193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_49
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 5285
+        width: 468
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 057f0929a02303fe0800000000000000
+      internalID: -1211413278772627632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_50
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 5284
+        width: 471
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0695a7fcbf875bb50800000000000000
+      internalID: 6608321051149097312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_51
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 5284
+        width: 471
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b623eb3533aefa0800000000000000
+      internalID: -5770743537755591892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_52
+      rect:
+        serializedVersion: 2
+        x: 1557
+        y: 5284
+        width: 469
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b96df5e46c013d70800000000000000
+      internalID: 9021005156094667187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_53
+      rect:
+        serializedVersion: 2
+        x: 2069
+        y: 5283
+        width: 471
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74218616e7cbf9b00800000000000000
+      internalID: 837595306700313159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_54
+      rect:
+        serializedVersion: 2
+        x: 2580
+        y: 5285
+        width: 469
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91d24d444116c90f0800000000000000
+      internalID: -1108904668557988583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_55
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 4773
+        width: 468
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b736246c07e721d10800000000000000
+      internalID: 2094875799508378491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_56
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 4774
+        width: 468
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a05eb5ffe9709b7a0800000000000000
+      internalID: -6361044619213675254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_57
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 4774
+        width: 468
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba862ddbf159cc190800000000000000
+      internalID: -7940808079399819093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_58
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 4774
+        width: 467
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 759316628b74668d0800000000000000
+      internalID: -2853514457649170089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_59
+      rect:
+        serializedVersion: 2
+        x: 2069
+        y: 4775
+        width: 469
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c25d393f2bf7f4b60800000000000000
+      internalID: 7732539491785889068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_60
+      rect:
+        serializedVersion: 2
+        x: 2582
+        y: 4773
+        width: 468
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bee3eba0c0bb12a0800000000000000
+      internalID: -6765619673629987145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_61
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 4261
+        width: 467
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa506457498cd7890800000000000000
+      internalID: -7458584867907435089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_62
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 4262
+        width: 470
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 842fe4780c54b7050800000000000000
+      internalID: 5799305638375780936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_63
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 4262
+        width: 470
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70027422f3008fce0800000000000000
+      internalID: -1371345815376289785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_64
+      rect:
+        serializedVersion: 2
+        x: 1557
+        y: 4262
+        width: 469
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b8ff244bcbe3f2b0800000000000000
+      internalID: -5551834657362806604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_65
+      rect:
+        serializedVersion: 2
+        x: 2070
+        y: 4262
+        width: 468
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e409cedde78a32f30800000000000000
+      internalID: 4549665311416946766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_66
+      rect:
+        serializedVersion: 2
+        x: 2580
+        y: 4262
+        width: 471
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c9533bed85dded20800000000000000
+      internalID: 3309536106700298692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_67
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 3749
+        width: 469
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7efd1144065e47b0800000000000000
+      internalID: -5238154740312965509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_68
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 3750
+        width: 470
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d485847e55bf96390800000000000000
+      internalID: -7824446531208456115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_69
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 3749
+        width: 470
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd5f7e28ac2603da0800000000000000
+      internalID: -5967160884346751524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_70
+      rect:
+        serializedVersion: 2
+        x: 1558
+        y: 3750
+        width: 467
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0125655e90295fc00800000000000000
+      internalID: 933813068949246480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_71
+      rect:
+        serializedVersion: 2
+        x: 2070
+        y: 3749
+        width: 468
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1046c148ba8d2480800000000000000
+      internalID: -8922322762768957414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_72
+      rect:
+        serializedVersion: 2
+        x: 2583
+        y: 3750
+        width: 465
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbd78075ef25cc850800000000000000
+      internalID: 6398580422921977277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_73
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 3238
+        width: 468
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 172f1d571aac8d120800000000000000
+      internalID: 2438921993036362353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_74
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 3235
+        width: 469
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e71a21828f86ee60800000000000000
+      internalID: 7991232379491063776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_75
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 3236
+        width: 471
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebbeacf255b31cc10800000000000000
+      internalID: 2072002540627225534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_76
+      rect:
+        serializedVersion: 2
+        x: 1557
+        y: 3236
+        width: 469
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b02568dfafe7ff90800000000000000
+      internalID: -6919798763902656331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_77
+      rect:
+        serializedVersion: 2
+        x: 2069
+        y: 3236
+        width: 469
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c617c757c47c7340800000000000000
+      internalID: 4862890097173272257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_78
+      rect:
+        serializedVersion: 2
+        x: 2582
+        y: 3237
+        width: 468
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fbb1db8d7ac822a0800000000000000
+      internalID: -6761932199931298824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_79
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 2725
+        width: 465
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd8d7d595f06f5d60800000000000000
+      internalID: 7881124480818862303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_80
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 2725
+        width: 469
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 794f564cd6ef9d500800000000000000
+      internalID: 421647787535758487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_81
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 2725
+        width: 467
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd73db7c0c7ead5b0800000000000000
+      internalID: -5342703192750868515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_82
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 2728
+        width: 466
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8374cb7b0c3da710800000000000000
+      internalID: 1706085853862065038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_83
+      rect:
+        serializedVersion: 2
+        x: 2072
+        y: 2729
+        width: 465
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b703c5425739dea0800000000000000
+      internalID: -5847581814666623050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_84
+      rect:
+        serializedVersion: 2
+        x: 2584
+        y: 2729
+        width: 465
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc6b2d62478bbb9c0800000000000000
+      internalID: -3910329042434083125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_85
+      rect:
+        serializedVersion: 2
+        x: 2719
+        y: 2897
+        width: 136
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af3119393d7f037f0800000000000000
+      internalID: -634735059373321222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_86
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 2215
+        width: 465
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45aaad861424e7ff0800000000000000
+      internalID: -36518898272916908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_87
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 2214
+        width: 469
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 574b733adf7a3e0c0800000000000000
+      internalID: -4547606490907167627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_88
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 2387
+        width: 107
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64ad9305947881f90800000000000000
+      internalID: -6982682473289622970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_89
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 2214
+        width: 471
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6890d3e9c4fdc1a60800000000000000
+      internalID: 7646231787533568390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_90
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 2386
+        width: 107
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de50908093fa60510800000000000000
+      internalID: 1515090984139556333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_91
+      rect:
+        serializedVersion: 2
+        x: 1556
+        y: 2214
+        width: 470
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 964b2c25f74ba8be0800000000000000
+      internalID: -1474167469068077975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_92
+      rect:
+        serializedVersion: 2
+        x: 2068
+        y: 2215
+        width: 470
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef6d2a6ea3d5be1b0800000000000000
+      internalID: -5626300801910384898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_93
+      rect:
+        serializedVersion: 2
+        x: 2582
+        y: 2213
+        width: 469
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f66a47c31ec5d40800000000000000
+      internalID: 5574578088549183368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_94
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1701
+        width: 467
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff5f24fd3dfe09370800000000000000
+      internalID: 8327419404270892543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_95
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 1702
+        width: 467
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb7f542e192646d40800000000000000
+      internalID: 5576690617297532862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_96
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 1704
+        width: 468
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a440b001100fa00800000000000000
+      internalID: 788131103205771784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_97
+      rect:
+        serializedVersion: 2
+        x: 1558
+        y: 1701
+        width: 468
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59fff7b8acdef9c40800000000000000
+      internalID: 5521393122359115669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_98
+      rect:
+        serializedVersion: 2
+        x: 2070
+        y: 1701
+        width: 468
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df6759212b9dcad80800000000000000
+      internalID: -8237970259528288515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_99
+      rect:
+        serializedVersion: 2
+        x: 2582
+        y: 1702
+        width: 468
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca3f5a265b44630d0800000000000000
+      internalID: -3443489319243353172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_100
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 1189
+        width: 469
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 526d617f2b478ca20800000000000000
+      internalID: 3082842256933574181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_101
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 1191
+        width: 471
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0917689ae61269f0800000000000000
+      internalID: -476793413712799478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_102
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 1190
+        width: 470
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78a7d622ec051d370800000000000000
+      internalID: 8345540430765324935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_103
+      rect:
+        serializedVersion: 2
+        x: 1556
+        y: 1191
+        width: 471
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba1539caeb29d9740800000000000000
+      internalID: 5160442095673233835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_104
+      rect:
+        serializedVersion: 2
+        x: 2069
+        y: 1190
+        width: 471
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 844469d8071000a30800000000000000
+      internalID: 4179342037123220552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_105
+      rect:
+        serializedVersion: 2
+        x: 2589
+        y: 1192
+        width: 453
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 522c0c2211498f040800000000000000
+      internalID: 4681654613970043429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_106
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 683
+        width: 434
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 111f987463b52ea30800000000000000
+      internalID: 4243054087623012625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_107
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 685
+        width: 427
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba9dfb79c5994dd0800000000000000
+      internalID: -2501303425426416962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_108
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 685
+        width: 427
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a1e8cd27ee6e3e0800000000000000
+      internalID: -2024668805362476486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_109
+      rect:
+        serializedVersion: 2
+        x: 1573
+        y: 684
+        width: 438
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6a7b447a37b54d70800000000000000
+      internalID: 9026822489821117037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_110
+      rect:
+        serializedVersion: 2
+        x: 2075
+        y: 680
+        width: 458
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a0aa04d352cb7c0800000000000000
+      internalID: -4054324619532170681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_111
+      rect:
+        serializedVersion: 2
+        x: 2576
+        y: 676
+        width: 480
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58620bc3761346d70800000000000000
+      internalID: 9035401071881627269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_112
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 161
+        width: 492
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ac21a55e41a36330800000000000000
+      internalID: 3702980676444826787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_113
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 159
+        width: 497
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4c6d3be957992b60800000000000000
+      internalID: 7721869448557980751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_114
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 158
+        width: 499
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2997edea65d49b760800000000000000
+      internalID: 7474090091294390674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_115
+      rect:
+        serializedVersion: 2
+        x: 1541
+        y: 158
+        width: 499
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3103ac37d18c8b80800000000000000
+      internalID: -8391189244262809284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_116
+      rect:
+        serializedVersion: 2
+        x: 2053
+        y: 158
+        width: 501
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42a8af59779d528a0800000000000000
+      internalID: -6330414593558803932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_117
+      rect:
+        serializedVersion: 2
+        x: 2564
+        y: 162
+        width: 500
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b456162261146d030800000000000000
+      internalID: 3519071722158515531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShiftSPRT_118
+      rect:
+        serializedVersion: 2
+        x: 2596
+        y: 236
+        width: 469
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e580241bd2de55b30800000000000000
+      internalID: 4275584201761359966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ShiftSPRT_0: -4082364878813198532
+      ShiftSPRT_1: 2852916200219509382
+      ShiftSPRT_10: -5078379430913454911
+      ShiftSPRT_100: 3082842256933574181
+      ShiftSPRT_101: -476793413712799478
+      ShiftSPRT_102: 8345540430765324935
+      ShiftSPRT_103: 5160442095673233835
+      ShiftSPRT_104: 4179342037123220552
+      ShiftSPRT_105: 4681654613970043429
+      ShiftSPRT_106: 4243054087623012625
+      ShiftSPRT_107: -2501303425426416962
+      ShiftSPRT_108: -2024668805362476486
+      ShiftSPRT_109: 9026822489821117037
+      ShiftSPRT_11: 701605486003940318
+      ShiftSPRT_110: -4054324619532170681
+      ShiftSPRT_111: 9035401071881627269
+      ShiftSPRT_112: 3702980676444826787
+      ShiftSPRT_113: 7721869448557980751
+      ShiftSPRT_114: 7474090091294390674
+      ShiftSPRT_115: -8391189244262809284
+      ShiftSPRT_116: -6330414593558803932
+      ShiftSPRT_117: 3519071722158515531
+      ShiftSPRT_118: 4275584201761359966
+      ShiftSPRT_12: 1717815817750974709
+      ShiftSPRT_13: -1720471169743227273
+      ShiftSPRT_14: 7228376271345603017
+      ShiftSPRT_15: 3446123341508730287
+      ShiftSPRT_16: 4892704377243797125
+      ShiftSPRT_17: -1395880778888805043
+      ShiftSPRT_18: 3649775840253696411
+      ShiftSPRT_19: 4273355183766798548
+      ShiftSPRT_2: 3882131207606240624
+      ShiftSPRT_20: 4186215057953670401
+      ShiftSPRT_21: -883214717570789526
+      ShiftSPRT_22: -7593352668809137573
+      ShiftSPRT_23: -705194303871960076
+      ShiftSPRT_24: -1170564599017789149
+      ShiftSPRT_25: -5613309167004337620
+      ShiftSPRT_26: -6052977136761311873
+      ShiftSPRT_27: -3054868615163837544
+      ShiftSPRT_28: 8794787726572721394
+      ShiftSPRT_29: -5634369136205266903
+      ShiftSPRT_3: 6401523212662757857
+      ShiftSPRT_30: 6174575696090135856
+      ShiftSPRT_31: 8622011222059005544
+      ShiftSPRT_32: -4737835839095668486
+      ShiftSPRT_33: 534088511157414391
+      ShiftSPRT_34: 1178558104859978584
+      ShiftSPRT_35: 3231179265937880730
+      ShiftSPRT_36: -4068595730299985216
+      ShiftSPRT_37: 4661415053468146161
+      ShiftSPRT_38: -4832060748656861723
+      ShiftSPRT_39: 5151992272489270504
+      ShiftSPRT_4: -8946497886613409503
+      ShiftSPRT_40: -3120805577703414419
+      ShiftSPRT_41: 6563401864156915360
+      ShiftSPRT_42: 5412801159712035009
+      ShiftSPRT_43: 6467995218650797149
+      ShiftSPRT_44: 4675478019659287927
+      ShiftSPRT_45: 4142295097939481181
+      ShiftSPRT_46: -2445707288554105420
+      ShiftSPRT_47: 6681081600961662669
+      ShiftSPRT_48: 7075650523207368193
+      ShiftSPRT_49: -1211413278772627632
+      ShiftSPRT_5: -3432059140899627056
+      ShiftSPRT_50: 6608321051149097312
+      ShiftSPRT_51: -5770743537755591892
+      ShiftSPRT_52: 9021005156094667187
+      ShiftSPRT_53: 837595306700313159
+      ShiftSPRT_54: -1108904668557988583
+      ShiftSPRT_55: 2094875799508378491
+      ShiftSPRT_56: -6361044619213675254
+      ShiftSPRT_57: -7940808079399819093
+      ShiftSPRT_58: -2853514457649170089
+      ShiftSPRT_59: 7732539491785889068
+      ShiftSPRT_6: -8931599980769768546
+      ShiftSPRT_60: -6765619673629987145
+      ShiftSPRT_61: -7458584867907435089
+      ShiftSPRT_62: 5799305638375780936
+      ShiftSPRT_63: -1371345815376289785
+      ShiftSPRT_64: -5551834657362806604
+      ShiftSPRT_65: 4549665311416946766
+      ShiftSPRT_66: 3309536106700298692
+      ShiftSPRT_67: -5238154740312965509
+      ShiftSPRT_68: -7824446531208456115
+      ShiftSPRT_69: -5967160884346751524
+      ShiftSPRT_7: -4302222920681419207
+      ShiftSPRT_70: 933813068949246480
+      ShiftSPRT_71: -8922322762768957414
+      ShiftSPRT_72: 6398580422921977277
+      ShiftSPRT_73: 2438921993036362353
+      ShiftSPRT_74: 7991232379491063776
+      ShiftSPRT_75: 2072002540627225534
+      ShiftSPRT_76: -6919798763902656331
+      ShiftSPRT_77: 4862890097173272257
+      ShiftSPRT_78: -6761932199931298824
+      ShiftSPRT_79: 7881124480818862303
+      ShiftSPRT_8: 7854537245971330574
+      ShiftSPRT_80: 421647787535758487
+      ShiftSPRT_81: -5342703192750868515
+      ShiftSPRT_82: 1706085853862065038
+      ShiftSPRT_83: -5847581814666623050
+      ShiftSPRT_84: -3910329042434083125
+      ShiftSPRT_85: -634735059373321222
+      ShiftSPRT_86: -36518898272916908
+      ShiftSPRT_87: -4547606490907167627
+      ShiftSPRT_88: -6982682473289622970
+      ShiftSPRT_89: 7646231787533568390
+      ShiftSPRT_9: -2526436296208104219
+      ShiftSPRT_90: 1515090984139556333
+      ShiftSPRT_91: -1474167469068077975
+      ShiftSPRT_92: -5626300801910384898
+      ShiftSPRT_93: 5574578088549183368
+      ShiftSPRT_94: 8327419404270892543
+      ShiftSPRT_95: 5576690617297532862
+      ShiftSPRT_96: 788131103205771784
+      ShiftSPRT_97: 5521393122359115669
+      ShiftSPRT_98: -8237970259528288515
+      ShiftSPRT_99: -3443489319243353172
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

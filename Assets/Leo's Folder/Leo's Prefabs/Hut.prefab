@@ -173,6 +173,14 @@ PrefabInstance:
       propertyPath: m_text
       value: Level 1
       objectReference: {fileID: 0}
+    - target: {fileID: 320912664520189331, guid: 08a86029e84c33e478f32332bf1a6dd6, type: 3}
+      propertyPath: m_fontColor.a
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 320912664520189331, guid: 08a86029e84c33e478f32332bf1a6dd6, type: 3}
+      propertyPath: m_fontColor32.rgba
+      value: 16777215
+      objectReference: {fileID: 0}
     - target: {fileID: 2208514897737701610, guid: 08a86029e84c33e478f32332bf1a6dd6, type: 3}
       propertyPath: m_Enabled
       value: 1
@@ -180,6 +188,14 @@ PrefabInstance:
     - target: {fileID: 2324007186819036453, guid: 08a86029e84c33e478f32332bf1a6dd6, type: 3}
       propertyPath: m_Name
       value: PopUp
+      objectReference: {fileID: 0}
+    - target: {fileID: 2324007186819036453, guid: 08a86029e84c33e478f32332bf1a6dd6, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7033142794046299024, guid: 08a86029e84c33e478f32332bf1a6dd6, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7692249429310433237, guid: 08a86029e84c33e478f32332bf1a6dd6, type: 3}
       propertyPath: m_LocalPosition.x
