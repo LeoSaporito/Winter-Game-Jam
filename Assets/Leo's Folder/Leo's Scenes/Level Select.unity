@@ -2725,6 +2725,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8829376017178231240, guid: 80e766ca21820e04ca5824a526011920, type: 3}
+      propertyPath: 'musicList.Array.data[3]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 5403d4989e4370a41b599d75367e2284, type: 3}
+    - target: {fileID: 8829376017178231240, guid: 80e766ca21820e04ca5824a526011920, type: 3}
+      propertyPath: 'musicList.Array.data[4]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 840a9523a05690746bb2500ab559b247, type: 3}
     - target: {fileID: 8871811090472365449, guid: 80e766ca21820e04ca5824a526011920, type: 3}
       propertyPath: m_Name
       value: MusicManager

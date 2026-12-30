@@ -59,6 +59,9 @@ public class MusicManager : MonoBehaviour
         
         switch (activeScene)
         {
+            case "Title":
+                nextClip = musicList[0];
+                break;
             case "Level Select":
                 nextClip = musicList[0];
                 break;
