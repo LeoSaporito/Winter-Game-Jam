@@ -768,6 +768,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 4748051590824626195, guid: 3b874af3d20c8cd4db7d14afffa3f091, type: 3}
+      propertyPath: meterSpawnOffset.x
+      value: -0.48
+      objectReference: {fileID: 0}
+    - target: {fileID: 4748051590824626195, guid: 3b874af3d20c8cd4db7d14afffa3f091, type: 3}
+      propertyPath: meterSpawnOffset.y
+      value: 0.52
+      objectReference: {fileID: 0}
     - target: {fileID: 5092050755015873713, guid: 3b874af3d20c8cd4db7d14afffa3f091, type: 3}
       propertyPath: m_Name
       value: Player
@@ -882,6 +890,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1569673876900471685, guid: 3b8ab4c874c43b34c919b70c72e636ce, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4858306330657235875, guid: 3b8ab4c874c43b34c919b70c72e636ce, type: 3}
       propertyPath: m_LocalPosition.x
       value: 6.58
@@ -922,9 +934,21 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5052010877231138801, guid: 3b8ab4c874c43b34c919b70c72e636ce, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 13.95
+      objectReference: {fileID: 0}
+    - target: {fileID: 5258406182381039692, guid: 3b8ab4c874c43b34c919b70c72e636ce, type: 3}
+      propertyPath: m_SortingOrder
+      value: -10
+      objectReference: {fileID: 0}
     - target: {fileID: 6136942552362437704, guid: 3b8ab4c874c43b34c919b70c72e636ce, type: 3}
       propertyPath: m_Name
       value: Exit
+      objectReference: {fileID: 0}
+    - target: {fileID: 8906082741844491441, guid: 3b8ab4c874c43b34c919b70c72e636ce, type: 3}
+      propertyPath: m_SortingOrder
+      value: -1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

@@ -67,11 +67,11 @@ public class PlayerThrow : MonoBehaviour
     }
     private void DestroyPowerMeter()
     {
-        if (!spawnedMeterObj)
+        if (spawnedMeterObj)
         {
             Destroy(spawnedMeterObj, destroyDelay);
             
-            spawnedPowerMeter = true;
+            spawnedPowerMeter = false;
         }
     }
 

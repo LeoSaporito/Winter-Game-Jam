@@ -11,7 +11,8 @@ public class ExitStage : MonoBehaviour
     [Header("Data")]
     [SerializeField] private bool isAtExit;
     [SerializeField] private GameObject popUp;
-   
+    [SerializeField] private Animator animator;
+
     private void Start()
     {
         levelManager = FindFirstObjectByType<LevelManager>();
@@ -22,7 +23,8 @@ public class ExitStage : MonoBehaviour
     {
         if (isAtExit)
         {
-            popUp.SetActive(true);
+            animator.SetBool("IsInRange", true);
+            animator.SetTrigger("PlayAnimation");
 
             if (Keyboard.current.enterKey.wasPressedThisFrame)
             {
@@ -31,7 +33,7 @@ public class ExitStage : MonoBehaviour
         }
         else
         {
-            popUp.SetActive(false);
+            animator.SetBool("IsInRange", false);
         }
     }
 
