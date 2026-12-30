@@ -459,7 +459,7 @@ MonoBehaviour:
   accelerationTime: 0.1
   decelerationTime: 0.15
   jumpHeight: 2.5
-  canJumpInfinite: 1
+  canJumpInfinite: 0
   grabMaxSpeed: 5
   grabAccelerationTime: 1
   grabDecelerationTime: 0.1
