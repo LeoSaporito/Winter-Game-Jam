@@ -11,6 +11,7 @@ public class PlayerGrab : MonoBehaviour
     public GameObject detectedObject;
 
     public GameObject grabbedObj;
+    public GameObject grabPosition;
 
     public bool isGrabbing;
 
@@ -27,14 +28,14 @@ public class PlayerGrab : MonoBehaviour
         {
             Grab();
         }
-        else
+        else if(!isGrabbing && grabbedObj)
         {
             Release();
         }
     }
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.CompareTag("Ground") || collision.CompareTag("Interactable") && !isGrabbing)
+        if (collision.CompareTag("Interactable") && !isGrabbing)
         {
             CanGrab = true;
 
@@ -43,35 +44,38 @@ public class PlayerGrab : MonoBehaviour
     }
     private void OnTriggerExit2D(Collider2D collision)
     {
-        if (collision.gameObject == detectedObject)
+        if (collision.CompareTag("Interactable"))
         {
-            CanGrab = false;
-
+            detectedObject = null;
+            isGrabbing = false;
+         
             Release();
+
+            CanGrab = false;
         }
     }
     public void Grab()
     {
         grabbedObj = detectedObject;
 
-        grabbedObj.transform.SetParent(transform); // <<-- Temp Fix
+        if (grabbedObj.CompareTag("Interactable") && grabbedObj != null)
+        {           
+            PhysicsObject objPhysicsObject = grabbedObj.GetComponent<PhysicsObject>();
 
-        PhysicsObject objPhysicsObject = grabbedObj.GetComponent<PhysicsObject>();
+            float moveObjToHandsX = Mathf.MoveTowards(grabPosition.transform.position.x, objPhysicsObject.transform.position.y, objPhysicsObject.deceleration * Time.deltaTime);
+            float moveObjToHandsY = Mathf.MoveTowards(objPhysicsObject.transform.position.y, grabPosition.transform.position.y, objPhysicsObject.deceleration * Time.deltaTime);
 
-        float moveObjToHands = Mathf.MoveTowards(objPhysicsObject.transform.position.y, transform.position.y + pickupHeight, objPhysicsObject.deceleration * Time.deltaTime);
+            objPhysicsObject.transform.position = new Vector3(moveObjToHandsX, moveObjToHandsY, objPhysicsObject.transform.position.z);
 
-        objPhysicsObject.transform.position = new Vector3(objPhysicsObject.transform.position.x, moveObjToHands, objPhysicsObject.transform.position.z);
-                
-        objPhysicsObject.MoveBox(grabbedObj, playerPhysics.velocity);
+            objPhysicsObject.MoveBox(grabbedObj, playerPhysics.velocity);
+        }
     }
     public void Release()
     {
-        if (grabbedObj != null)
+        if (!isGrabbing && grabbedObj != null)
         {
             PhysicsObject objPhysicsObject = grabbedObj.GetComponent<PhysicsObject>();
             objPhysicsObject.ReleaseBox();
-
-            grabbedObj.transform.SetParent(null); // <<-- Temp Fix
 
             isGrabbing = false;
             grabbedObj = null;

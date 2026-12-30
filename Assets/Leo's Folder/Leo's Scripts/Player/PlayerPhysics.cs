@@ -58,7 +58,7 @@ public class PlayerPhysics : MonoBehaviour
             return;
         }
 
-        IsGrounded = Physics2D.OverlapBox(transform.position + groundCheckOffset, groundCheckSize, 0, groundedLayer);
+        IsGrounded = Physics2D.OverlapBox(transform.position + groundCheckOffset, groundCheckSize, 0, groundedLayer);        
     }
     public void Movement(float movement)
     {

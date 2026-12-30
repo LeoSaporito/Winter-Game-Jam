@@ -25,6 +25,8 @@ public class PlayerMovement : MonoBehaviour
     [Header("Jump")]
     public float jumpHeight;
     private float jumpVelocity;
+    private bool canJump;
+    public bool canJumpInfinite;
 
     [Header("Grab")]
 
@@ -33,6 +35,7 @@ public class PlayerMovement : MonoBehaviour
     public float grabAccelerationTime;
     private float grabDeceleration;
     public float grabDecelerationTime;
+    public Vector3 grabObjOffset;
 
 
     private void Awake()
@@ -55,6 +58,11 @@ public class PlayerMovement : MonoBehaviour
 
     private void Update()
     {
+        if (playerPhysics.IsGrounded)
+        {
+            canJump = true;
+        }
+
         if (levelCompleted) 
         {
             velocity.x = Mathf.MoveTowards(velocity.x, 0, deceleration * Time.deltaTime);
@@ -107,8 +115,13 @@ public class PlayerMovement : MonoBehaviour
     }
     public void JumpPressed()
     {
-        playerAnimation.PlayJumpParticles();
-        playerPhysics.Jump(jumpVelocity);
+        if (canJump || canJumpInfinite)
+        {
+            playerAnimation.PlayJumpParticles();
+            playerPhysics.Jump(jumpVelocity);
+
+            canJump = false;
+        }
     }
     private void FlipDirection(int facingDirection)
     {
@@ -116,8 +129,17 @@ public class PlayerMovement : MonoBehaviour
 
         Vector3 localScale = transform.localScale;
 
-        localScale.x *= -1f;
+        localScale.x *= -1f;        
 
-        transform.localScale = localScale;
+        if (playerGrab.grabbedObj && !facingRight)
+        {
+            playerGrab.grabbedObj.transform.position += (grabObjOffset * localScale.x);
+        }
+        else if (playerGrab.grabbedObj && facingRight)
+        {
+            playerGrab.grabbedObj.transform.position += (grabObjOffset * localScale.x);
+        }
+
+            transform.localScale = localScale;
     }
 }
