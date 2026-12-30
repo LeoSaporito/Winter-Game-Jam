@@ -13,6 +13,7 @@ public class PlayerAnimation : MonoBehaviour
 
     private AnimationState currentState;
     private Coroutine currentTransition;
+    private bool wasGrounded = false;
 
     [SerializeField] private ParticleSystem StepParticles;
     [SerializeField] private ParticleSystem JumpParticles;
@@ -59,6 +60,13 @@ public class PlayerAnimation : MonoBehaviour
     void Update()
     {
         ChangeState();
+
+        if (!wasGrounded && playerPhysics.IsGrounded)
+        {
+            PlayLandParticles();
+        }
+
+        wasGrounded = playerPhysics.IsGrounded;
     }
 
     private void ChangeState()

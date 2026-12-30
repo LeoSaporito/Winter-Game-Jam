@@ -6,6 +6,7 @@ public class PlayerMovement : MonoBehaviour
     [Header("References")]
     private PlayerPhysics playerPhysics;
     [SerializeField] private PlayerGrab playerGrab;
+    [SerializeField] private PlayerAnimation playerAnimation;
 
     [Header("Data")]
     public Vector2 directionalInput;
@@ -38,6 +39,7 @@ public class PlayerMovement : MonoBehaviour
     {
         playerPhysics = GetComponent<PlayerPhysics>();
         playerGrab = GetComponentInChildren<PlayerGrab>();
+        playerAnimation = GetComponentInChildren<PlayerAnimation>();
     }
 
     private void Start()
@@ -105,6 +107,7 @@ public class PlayerMovement : MonoBehaviour
     }
     public void JumpPressed()
     {
+        playerAnimation.PlayJumpParticles();
         playerPhysics.Jump(jumpVelocity);
     }
     private void FlipDirection(int facingDirection)
