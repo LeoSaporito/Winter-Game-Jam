@@ -24,7 +24,9 @@ public class LevelData : MonoBehaviour
 
             if (Keyboard.current.enterKey.wasPressedThisFrame)
             {
-                SceneManager.LoadScene(levelName);                
+                SceneManager.LoadScene(levelName);
+
+                FindFirstObjectByType<MusicManager>().ChangeMusicTrack();
             }
         }
         else
