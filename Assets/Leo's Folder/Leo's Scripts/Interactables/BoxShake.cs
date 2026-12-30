@@ -10,7 +10,7 @@ public class BoxShake : MonoBehaviour
     public Coroutine powerMeterShakeCoroutine;
     private float shakePower;
     public float dampenShake;
-    public void StartShakeCoroutine(float throwPower, PlayerGrab playerGrab)
+    public void StartShakeCoroutine(float throwPower)
     {
         if (powerMeterShakeCoroutine == null)
         {
@@ -42,7 +42,10 @@ public class BoxShake : MonoBehaviour
     }
     public void StopShakeCoroutine()
     {
-        StopCoroutine(powerMeterShakeCoroutine);
-        powerMeterShakeCoroutine = null;
+        if (powerMeterShakeCoroutine != null)
+        {
+            StopCoroutine(powerMeterShakeCoroutine);
+            powerMeterShakeCoroutine = null;
+        }
     }
 }

@@ -45,13 +45,13 @@ public class PlayerThrow : MonoBehaviour
         }
     }
 
-    private void StartShake()
+    public void StartShake()
     {
         BoxShake boxShake = playerGrab.grabbedObj.GetComponent<BoxShake>();
 
-        boxShake.StartShakeCoroutine(throwPower, playerGrab);
+        boxShake.StartShakeCoroutine(throwPower);
     }
-    private void StopShake()
+    public void StopShake()
     {
         BoxShake boxShake = playerGrab.grabbedObj.GetComponent<BoxShake>();
 
