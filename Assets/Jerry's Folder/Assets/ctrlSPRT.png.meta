@@ -363,7 +363,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 16384
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
@@ -394,12 +394,12 @@ TextureImporter:
       name: ctrlSPRT_0
       rect:
         serializedVersion: 2
-        x: 46
-        y: 5956
-        width: 8
-        height: 8
+        x: 0
+        y: 5632
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -416,12 +416,12 @@ TextureImporter:
       name: ctrlSPRT_1
       rect:
         serializedVersion: 2
-        x: 547
-        y: 5937
-        width: 19
-        height: 27
+        x: 512
+        y: 5632
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -438,12 +438,12 @@ TextureImporter:
       name: ctrlSPRT_2
       rect:
         serializedVersion: 2
-        x: 1055
-        y: 5889
-        width: 24
-        height: 75
+        x: 1024
+        y: 5632
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -460,12 +460,12 @@ TextureImporter:
       name: ctrlSPRT_3
       rect:
         serializedVersion: 2
-        x: 1566
-        y: 5834
-        width: 25
-        height: 129
+        x: 1536
+        y: 5632
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -482,12 +482,12 @@ TextureImporter:
       name: ctrlSPRT_4
       rect:
         serializedVersion: 2
-        x: 2079
-        y: 5814
-        width: 23
-        height: 148
+        x: 2048
+        y: 5632
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -504,12 +504,12 @@ TextureImporter:
       name: ctrlSPRT_5
       rect:
         serializedVersion: 2
-        x: 2591
-        y: 5806
-        width: 42
-        height: 157
+        x: 2560
+        y: 5632
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -526,12 +526,12 @@ TextureImporter:
       name: ctrlSPRT_6
       rect:
         serializedVersion: 2
-        x: 109
-        y: 5899
-        width: 8
-        height: 8
+        x: 0
+        y: 5120
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -548,12 +548,12 @@ TextureImporter:
       name: ctrlSPRT_7
       rect:
         serializedVersion: 2
-        x: 126
-        y: 5905
-        width: 8
-        height: 8
+        x: 512
+        y: 5120
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -570,12 +570,12 @@ TextureImporter:
       name: ctrlSPRT_8
       rect:
         serializedVersion: 2
-        x: 192
-        y: 5905
-        width: 10
-        height: 10
+        x: 1024
+        y: 5120
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -592,12 +592,12 @@ TextureImporter:
       name: ctrlSPRT_9
       rect:
         serializedVersion: 2
-        x: 621
-        y: 5861
-        width: 33
-        height: 52
+        x: 1536
+        y: 5120
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -614,12 +614,12 @@ TextureImporter:
       name: ctrlSPRT_10
       rect:
         serializedVersion: 2
-        x: 704
-        y: 5862
-        width: 10
-        height: 53
+        x: 2048
+        y: 5120
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -636,12 +636,12 @@ TextureImporter:
       name: ctrlSPRT_11
       rect:
         serializedVersion: 2
-        x: 1133
-        y: 5835
-        width: 47
-        height: 78
+        x: 2560
+        y: 5120
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -658,12 +658,12 @@ TextureImporter:
       name: ctrlSPRT_12
       rect:
         serializedVersion: 2
-        x: 1215
-        y: 5834
-        width: 12
-        height: 81
+        x: 0
+        y: 4608
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -680,12 +680,12 @@ TextureImporter:
       name: ctrlSPRT_13
       rect:
         serializedVersion: 2
-        x: 1645
-        y: 5835
-        width: 47
-        height: 79
+        x: 512
+        y: 4608
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -702,12 +702,12 @@ TextureImporter:
       name: ctrlSPRT_14
       rect:
         serializedVersion: 2
-        x: 1728
-        y: 5836
-        width: 10
-        height: 78
+        x: 1024
+        y: 4608
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -724,12 +724,12 @@ TextureImporter:
       name: ctrlSPRT_15
       rect:
         serializedVersion: 2
-        x: 2156
-        y: 5835
-        width: 48
-        height: 78
+        x: 1536
+        y: 4608
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -746,12 +746,12 @@ TextureImporter:
       name: ctrlSPRT_16
       rect:
         serializedVersion: 2
-        x: 2240
-        y: 5836
-        width: 10
-        height: 78
+        x: 2048
+        y: 4608
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -768,12 +768,12 @@ TextureImporter:
       name: ctrlSPRT_17
       rect:
         serializedVersion: 2
-        x: 2669
-        y: 5835
-        width: 47
-        height: 78
+        x: 2560
+        y: 4608
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -790,12 +790,12 @@ TextureImporter:
       name: ctrlSPRT_18
       rect:
         serializedVersion: 2
-        x: 2750
-        y: 5836
-        width: 10
-        height: 78
+        x: 0
+        y: 4096
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -812,12 +812,12 @@ TextureImporter:
       name: ctrlSPRT_19
       rect:
         serializedVersion: 2
-        x: 110
-        y: 5882
-        width: 9
-        height: 10
+        x: 512
+        y: 4096
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -834,12 +834,12 @@ TextureImporter:
       name: ctrlSPRT_20
       rect:
         serializedVersion: 2
-        x: 598
-        y: 5883
-        width: 34
-        height: 9
+        x: 1024
+        y: 4096
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -856,12 +856,12 @@ TextureImporter:
       name: ctrlSPRT_21
       rect:
         serializedVersion: 2
-        x: 670
-        y: 5874
-        width: 16
-        height: 11
+        x: 1536
+        y: 4096
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -878,12 +878,12 @@ TextureImporter:
       name: ctrlSPRT_22
       rect:
         serializedVersion: 2
-        x: 1094
-        y: 5872
-        width: 50
-        height: 19
+        x: 2048
+        y: 4096
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -900,12 +900,12 @@ TextureImporter:
       name: ctrlSPRT_23
       rect:
         serializedVersion: 2
-        x: 1179
-        y: 5836
-        width: 25
-        height: 49
+        x: 2560
+        y: 4096
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -922,12 +922,12 @@ TextureImporter:
       name: ctrlSPRT_24
       rect:
         serializedVersion: 2
-        x: 1605
-        y: 5851
-        width: 50
-        height: 42
+        x: 0
+        y: 3584
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -944,12 +944,12 @@ TextureImporter:
       name: ctrlSPRT_25
       rect:
         serializedVersion: 2
-        x: 1692
-        y: 5836
-        width: 31
-        height: 53
+        x: 512
+        y: 3584
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -966,12 +966,12 @@ TextureImporter:
       name: ctrlSPRT_26
       rect:
         serializedVersion: 2
-        x: 2117
-        y: 5841
-        width: 50
-        height: 50
+        x: 1024
+        y: 3584
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -988,12 +988,12 @@ TextureImporter:
       name: ctrlSPRT_27
       rect:
         serializedVersion: 2
-        x: 2203
-        y: 5836
-        width: 33
-        height: 54
+        x: 1536
+        y: 3584
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1010,12 +1010,12 @@ TextureImporter:
       name: ctrlSPRT_28
       rect:
         serializedVersion: 2
-        x: 2629
-        y: 5838
-        width: 50
-        height: 55
+        x: 2048
+        y: 3584
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1032,12 +1032,12 @@ TextureImporter:
       name: ctrlSPRT_29
       rect:
         serializedVersion: 2
-        x: 2716
-        y: 5836
-        width: 32
-        height: 54
+        x: 2560
+        y: 3584
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1054,12 +1054,12 @@ TextureImporter:
       name: ctrlSPRT_30
       rect:
         serializedVersion: 2
-        x: 158
-        y: 5872
-        width: 9
-        height: 10
+        x: 0
+        y: 3072
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1076,12 +1076,12 @@ TextureImporter:
       name: ctrlSPRT_31
       rect:
         serializedVersion: 2
-        x: 155
-        y: 5836
-        width: 8
-        height: 9
+        x: 512
+        y: 3072
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1098,12 +1098,12 @@ TextureImporter:
       name: ctrlSPRT_32
       rect:
         serializedVersion: 2
-        x: 667
-        y: 5836
-        width: 10
-        height: 31
+        x: 1024
+        y: 3072
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1120,12 +1120,12 @@ TextureImporter:
       name: ctrlSPRT_33
       rect:
         serializedVersion: 2
-        x: 31
-        y: 5289
-        width: 119
-        height: 162
+        x: 1536
+        y: 3072
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1142,12 +1142,12 @@ TextureImporter:
       name: ctrlSPRT_34
       rect:
         serializedVersion: 2
-        x: 109
-        y: 5323
-        width: 47
-        height: 78
+        x: 2048
+        y: 3072
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1164,12 +1164,12 @@ TextureImporter:
       name: ctrlSPRT_35
       rect:
         serializedVersion: 2
-        x: 156
-        y: 5324
-        width: 32
-        height: 54
+        x: 2560
+        y: 3072
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1186,12 +1186,12 @@ TextureImporter:
       name: ctrlSPRT_36
       rect:
         serializedVersion: 2
-        x: 192
-        y: 5324
-        width: 10
-        height: 78
+        x: 0
+        y: 2560
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1208,12 +1208,12 @@ TextureImporter:
       name: ctrlSPRT_37
       rect:
         serializedVersion: 2
-        x: 542
-        y: 5290
-        width: 293
-        height: 162
+        x: 512
+        y: 2560
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1230,12 +1230,12 @@ TextureImporter:
       name: ctrlSPRT_38
       rect:
         serializedVersion: 2
-        x: 1054
-        y: 5287
-        width: 400
-        height: 165
+        x: 1024
+        y: 2560
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1252,12 +1252,12 @@ TextureImporter:
       name: ctrlSPRT_39
       rect:
         serializedVersion: 2
-        x: 1566
-        y: 5289
-        width: 429
-        height: 163
+        x: 1536
+        y: 2560
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1274,12 +1274,12 @@ TextureImporter:
       name: ctrlSPRT_40
       rect:
         serializedVersion: 2
-        x: 2078
-        y: 5288
-        width: 441
-        height: 164
+        x: 2048
+        y: 2560
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1296,12 +1296,12 @@ TextureImporter:
       name: ctrlSPRT_41
       rect:
         serializedVersion: 2
-        x: 2590
-        y: 5288
-        width: 449
-        height: 163
+        x: 2560
+        y: 2560
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1318,12 +1318,12 @@ TextureImporter:
       name: ctrlSPRT_42
       rect:
         serializedVersion: 2
-        x: 1053
-        y: 4777
-        width: 451
-        height: 167
+        x: 0
+        y: 2048
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1340,12 +1340,12 @@ TextureImporter:
       name: ctrlSPRT_43
       rect:
         serializedVersion: 2
-        x: 1566
-        y: 4777
-        width: 450
-        height: 169
+        x: 512
+        y: 2048
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1362,12 +1362,12 @@ TextureImporter:
       name: ctrlSPRT_44
       rect:
         serializedVersion: 2
-        x: 2078
-        y: 4777
-        width: 450
-        height: 174
+        x: 1024
+        y: 2048
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1384,12 +1384,12 @@ TextureImporter:
       name: ctrlSPRT_45
       rect:
         serializedVersion: 2
-        x: 2590
-        y: 4778
-        width: 450
-        height: 172
+        x: 1536
+        y: 2048
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1406,12 +1406,12 @@ TextureImporter:
       name: ctrlSPRT_46
       rect:
         serializedVersion: 2
-        x: 2670
-        y: 4942
-        width: 126
-        height: 9
+        x: 2048
+        y: 2048
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1428,12 +1428,12 @@ TextureImporter:
       name: ctrlSPRT_47
       rect:
         serializedVersion: 2
-        x: 30
-        y: 4777
-        width: 450
-        height: 162
+        x: 2560
+        y: 2048
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1450,12 +1450,12 @@ TextureImporter:
       name: ctrlSPRT_48
       rect:
         serializedVersion: 2
-        x: 542
-        y: 4777
-        width: 452
-        height: 162
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1472,12 +1472,12 @@ TextureImporter:
       name: ctrlSPRT_49
       rect:
         serializedVersion: 2
-        x: 30
-        y: 4265
-        width: 450
-        height: 174
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1494,12 +1494,12 @@ TextureImporter:
       name: ctrlSPRT_50
       rect:
         serializedVersion: 2
-        x: 541
-        y: 4265
-        width: 453
-        height: 174
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1516,12 +1516,12 @@ TextureImporter:
       name: ctrlSPRT_51
       rect:
         serializedVersion: 2
-        x: 1054
-        y: 4267
-        width: 452
-        height: 172
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1538,12 +1538,12 @@ TextureImporter:
       name: ctrlSPRT_52
       rect:
         serializedVersion: 2
-        x: 1566
-        y: 4266
-        width: 453
-        height: 173
+        x: 2048
+        y: 1536
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1560,12 +1560,12 @@ TextureImporter:
       name: ctrlSPRT_53
       rect:
         serializedVersion: 2
-        x: 2078
-        y: 4266
-        width: 452
-        height: 173
+        x: 2560
+        y: 1536
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1582,12 +1582,12 @@ TextureImporter:
       name: ctrlSPRT_54
       rect:
         serializedVersion: 2
-        x: 2590
-        y: 4265
-        width: 452
-        height: 173
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1604,12 +1604,12 @@ TextureImporter:
       name: ctrlSPRT_55
       rect:
         serializedVersion: 2
-        x: 31
-        y: 3753
-        width: 449
-        height: 175
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1626,12 +1626,12 @@ TextureImporter:
       name: ctrlSPRT_56
       rect:
         serializedVersion: 2
-        x: 543
-        y: 3753
-        width: 450
-        height: 175
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1648,12 +1648,12 @@ TextureImporter:
       name: ctrlSPRT_57
       rect:
         serializedVersion: 2
-        x: 1055
-        y: 3753
-        width: 451
-        height: 174
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1670,12 +1670,12 @@ TextureImporter:
       name: ctrlSPRT_58
       rect:
         serializedVersion: 2
-        x: 1566
-        y: 3752
-        width: 452
-        height: 173
+        x: 2048
+        y: 1024
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1692,12 +1692,12 @@ TextureImporter:
       name: ctrlSPRT_59
       rect:
         serializedVersion: 2
-        x: 2078
-        y: 3753
-        width: 452
-        height: 172
+        x: 2560
+        y: 1024
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1714,12 +1714,12 @@ TextureImporter:
       name: ctrlSPRT_60
       rect:
         serializedVersion: 2
-        x: 2590
-        y: 3753
-        width: 452
-        height: 172
+        x: 0
+        y: 512
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1736,12 +1736,12 @@ TextureImporter:
       name: ctrlSPRT_61
       rect:
         serializedVersion: 2
-        x: 30
-        y: 3241
-        width: 452
-        height: 172
+        x: 512
+        y: 512
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1758,12 +1758,12 @@ TextureImporter:
       name: ctrlSPRT_62
       rect:
         serializedVersion: 2
-        x: 544
-        y: 3241
-        width: 449
-        height: 172
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1780,12 +1780,12 @@ TextureImporter:
       name: ctrlSPRT_63
       rect:
         serializedVersion: 2
-        x: 1054
-        y: 3241
-        width: 453
-        height: 172
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1802,12 +1802,12 @@ TextureImporter:
       name: ctrlSPRT_64
       rect:
         serializedVersion: 2
-        x: 1568
-        y: 3240
-        width: 449
-        height: 173
+        x: 2048
+        y: 512
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1824,12 +1824,12 @@ TextureImporter:
       name: ctrlSPRT_65
       rect:
         serializedVersion: 2
-        x: 2078
-        y: 3241
-        width: 451
-        height: 172
+        x: 2560
+        y: 512
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1846,12 +1846,12 @@ TextureImporter:
       name: ctrlSPRT_66
       rect:
         serializedVersion: 2
-        x: 2591
-        y: 3241
-        width: 451
-        height: 175
+        x: 0
+        y: 0
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1864,693 +1864,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: ctrlSPRT_67
-      rect:
-        serializedVersion: 2
-        x: 30
-        y: 2729
-        width: 451
-        height: 174
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 454d46bf10f361fb0800000000000000
-      internalID: -4677481885232475052
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ctrlSPRT_68
-      rect:
-        serializedVersion: 2
-        x: 543
-        y: 2729
-        width: 450
-        height: 174
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 81b5480f0336a4350800000000000000
-      internalID: 6001718515269393176
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ctrlSPRT_69
-      rect:
-        serializedVersion: 2
-        x: 1055
-        y: 2729
-        width: 451
-        height: 173
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 20bbb3b09940b6c70800000000000000
-      internalID: 8965264538576075522
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ctrlSPRT_70
-      rect:
-        serializedVersion: 2
-        x: 1566
-        y: 2729
-        width: 452
-        height: 175
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: cc9ab02d47fb79d50800000000000000
-      internalID: 6744069475471698380
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ctrlSPRT_71
-      rect:
-        serializedVersion: 2
-        x: 2078
-        y: 2729
-        width: 452
-        height: 175
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e461332fa4b0c6d20800000000000000
-      internalID: 3273003445710427726
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ctrlSPRT_72
-      rect:
-        serializedVersion: 2
-        x: 2590
-        y: 2729
-        width: 452
-        height: 175
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: abef940772a0b4200800000000000000
-      internalID: 165236975833054906
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ctrlSPRT_73
-      rect:
-        serializedVersion: 2
-        x: 30
-        y: 2217
-        width: 452
-        height: 175
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 66a0faddf56ecbe20800000000000000
-      internalID: 3367819920781806182
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ctrlSPRT_74
-      rect:
-        serializedVersion: 2
-        x: 542
-        y: 2216
-        width: 452
-        height: 173
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b906489939ffd4fc0800000000000000
-      internalID: -3508867525250883429
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ctrlSPRT_75
-      rect:
-        serializedVersion: 2
-        x: 1054
-        y: 2217
-        width: 452
-        height: 172
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6069ea09d8b4986a0800000000000000
-      internalID: -6446538320214321658
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ctrlSPRT_76
-      rect:
-        serializedVersion: 2
-        x: 1566
-        y: 2217
-        width: 452
-        height: 172
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 62da707a89b16dff0800000000000000
-      internalID: -11791606570570458
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ctrlSPRT_77
-      rect:
-        serializedVersion: 2
-        x: 2078
-        y: 2216
-        width: 452
-        height: 173
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b57928d760d715c20800000000000000
-      internalID: 3193471077611378523
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ctrlSPRT_78
-      rect:
-        serializedVersion: 2
-        x: 2589
-        y: 2216
-        width: 452
-        height: 175
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 00ced0d3d0ee7ee80800000000000000
-      internalID: -8149283260077315072
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ctrlSPRT_79
-      rect:
-        serializedVersion: 2
-        x: 29
-        y: 1705
-        width: 452
-        height: 174
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bbc79f745ee524be0800000000000000
-      internalID: -1494527787485528901
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ctrlSPRT_80
-      rect:
-        serializedVersion: 2
-        x: 541
-        y: 1705
-        width: 452
-        height: 175
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c2f088c1c8c6ecea0800000000000000
-      internalID: -5850619516877795540
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ctrlSPRT_81
-      rect:
-        serializedVersion: 2
-        x: 1053
-        y: 1704
-        width: 452
-        height: 174
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ba4a0a7d2bd41b1d0800000000000000
-      internalID: -3336800418387680085
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ctrlSPRT_82
-      rect:
-        serializedVersion: 2
-        x: 1567
-        y: 1705
-        width: 450
-        height: 173
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0a6dc600da3330890800000000000000
-      internalID: -7493088536884881760
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ctrlSPRT_83
-      rect:
-        serializedVersion: 2
-        x: 2078
-        y: 1704
-        width: 452
-        height: 173
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2e5a610a5ce7d3f40800000000000000
-      internalID: 5709859289835152866
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ctrlSPRT_84
-      rect:
-        serializedVersion: 2
-        x: 2591
-        y: 1706
-        width: 450
-        height: 172
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c25f37a9934119220800000000000000
-      internalID: 2490794306549577004
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ctrlSPRT_85
-      rect:
-        serializedVersion: 2
-        x: 31
-        y: 1193
-        width: 450
-        height: 173
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e26a08947456832f0800000000000000
-      internalID: -992932360984943058
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ctrlSPRT_86
-      rect:
-        serializedVersion: 2
-        x: 543
-        y: 1195
-        width: 451
-        height: 170
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: fbd06c49adf159f40800000000000000
-      internalID: 5734524724185533887
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ctrlSPRT_87
-      rect:
-        serializedVersion: 2
-        x: 1053
-        y: 1194
-        width: 453
-        height: 172
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 021a8d4263d6ce420800000000000000
-      internalID: 2660621559182958880
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ctrlSPRT_88
-      rect:
-        serializedVersion: 2
-        x: 1567
-        y: 1193
-        width: 451
-        height: 172
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 36293694a3108d720800000000000000
-      internalID: 2871046112299684451
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ctrlSPRT_89
-      rect:
-        serializedVersion: 2
-        x: 2082
-        y: 1194
-        width: 445
-        height: 171
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4e1d8e96ae6bf7b40800000000000000
-      internalID: 5440267992802316772
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ctrlSPRT_90
-      rect:
-        serializedVersion: 2
-        x: 2598
-        y: 1197
-        width: 435
-        height: 166
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 082a88f188794c410800000000000000
-      internalID: 1496487587094241920
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ctrlSPRT_91
-      rect:
-        serializedVersion: 2
-        x: 42
-        y: 686
-        width: 428
-        height: 165
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7ff0a0bea47864780800000000000000
-      internalID: -8699116874378899465
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ctrlSPRT_92
-      rect:
-        serializedVersion: 2
-        x: 546
-        y: 683
-        width: 444
-        height: 171
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: add9539a9e6f0d4e0800000000000000
-      internalID: -1958794354479489574
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ctrlSPRT_93
-      rect:
-        serializedVersion: 2
-        x: 1041
-        y: 678
-        width: 478
-        height: 180
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2e88522c0ce54d250800000000000000
-      internalID: 5968499588156721378
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ctrlSPRT_94
-      rect:
-        serializedVersion: 2
-        x: 1546
-        y: 673
-        width: 493
-        height: 190
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 74671fc5b3707ae00800000000000000
-      internalID: 1055820589185463879
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ctrlSPRT_95
-      rect:
-        serializedVersion: 2
-        x: 2055
-        y: 673
-        width: 496
-        height: 191
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a4bb8f174da0f0dc0800000000000000
-      internalID: -3670703263722194102
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ctrlSPRT_96
-      rect:
-        serializedVersion: 2
-        x: 2566
-        y: 673
-        width: 499
-        height: 191
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: dc08ffbd361d45960800000000000000
-      internalID: 7589921498849050829
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ctrlSPRT_97
-      rect:
-        serializedVersion: 2
-        x: 6
-        y: 161
-        width: 499
-        height: 189
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 79183d53375c62bc0800000000000000
-      internalID: -3808139336280211049
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 233609c2c02318f4cae7079e2b674ecc
     internalID: 0
     vertices: []
     indices: 
@@ -2558,7 +1876,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":512.0,"y":512.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       ctrlSPRT_0: -2005196069665913091
       ctrlSPRT_1: 2244168119269563885
@@ -2624,40 +1944,9 @@ TextureImporter:
       ctrlSPRT_64: -4419405099963745857
       ctrlSPRT_65: -368646164606462371
       ctrlSPRT_66: 6856325963359319531
-      ctrlSPRT_67: -4677481885232475052
-      ctrlSPRT_68: 6001718515269393176
-      ctrlSPRT_69: 8965264538576075522
       ctrlSPRT_7: -3931582929894989267
-      ctrlSPRT_70: 6744069475471698380
-      ctrlSPRT_71: 3273003445710427726
-      ctrlSPRT_72: 165236975833054906
-      ctrlSPRT_73: 3367819920781806182
-      ctrlSPRT_74: -3508867525250883429
-      ctrlSPRT_75: -6446538320214321658
-      ctrlSPRT_76: -11791606570570458
-      ctrlSPRT_77: 3193471077611378523
-      ctrlSPRT_78: -8149283260077315072
-      ctrlSPRT_79: -1494527787485528901
       ctrlSPRT_8: -4908614944549270961
-      ctrlSPRT_80: -5850619516877795540
-      ctrlSPRT_81: -3336800418387680085
-      ctrlSPRT_82: -7493088536884881760
-      ctrlSPRT_83: 5709859289835152866
-      ctrlSPRT_84: 2490794306549577004
-      ctrlSPRT_85: -992932360984943058
-      ctrlSPRT_86: 5734524724185533887
-      ctrlSPRT_87: 2660621559182958880
-      ctrlSPRT_88: 2871046112299684451
-      ctrlSPRT_89: 5440267992802316772
       ctrlSPRT_9: 4467211275050250818
-      ctrlSPRT_90: 1496487587094241920
-      ctrlSPRT_91: -8699116874378899465
-      ctrlSPRT_92: -1958794354479489574
-      ctrlSPRT_93: 5968499588156721378
-      ctrlSPRT_94: 1055820589185463879
-      ctrlSPRT_95: -3670703263722194102
-      ctrlSPRT_96: 7589921498849050829
-      ctrlSPRT_97: -3808139336280211049
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

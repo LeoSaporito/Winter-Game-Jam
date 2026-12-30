@@ -426,7 +426,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 16384
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
@@ -457,12 +457,12 @@ TextureImporter:
       name: ShiftSPRT_0
       rect:
         serializedVersion: 2
-        x: 39
-        y: 9031
-        width: 7
-        height: 7
+        x: 0
+        y: 8704
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -479,12 +479,12 @@ TextureImporter:
       name: ShiftSPRT_1
       rect:
         serializedVersion: 2
-        x: 538
-        y: 9011
-        width: 22
-        height: 29
+        x: 512
+        y: 8704
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -501,12 +501,12 @@ TextureImporter:
       name: ShiftSPRT_2
       rect:
         serializedVersion: 2
-        x: 1046
-        y: 8960
-        width: 25
-        height: 79
+        x: 1024
+        y: 8704
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -523,12 +523,12 @@ TextureImporter:
       name: ShiftSPRT_3
       rect:
         serializedVersion: 2
-        x: 1558
-        y: 8905
-        width: 25
-        height: 132
+        x: 1536
+        y: 8704
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -545,12 +545,12 @@ TextureImporter:
       name: ShiftSPRT_4
       rect:
         serializedVersion: 2
-        x: 2070
-        y: 8884
-        width: 25
-        height: 153
+        x: 2048
+        y: 8704
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -567,12 +567,12 @@ TextureImporter:
       name: ShiftSPRT_5
       rect:
         serializedVersion: 2
-        x: 2582
-        y: 8875
-        width: 44
-        height: 162
+        x: 2560
+        y: 8704
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -589,12 +589,12 @@ TextureImporter:
       name: ShiftSPRT_6
       rect:
         serializedVersion: 2
-        x: 164
-        y: 8944
-        width: 8
-        height: 8
+        x: 0
+        y: 8192
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -611,12 +611,12 @@ TextureImporter:
       name: ShiftSPRT_7
       rect:
         serializedVersion: 2
-        x: 648
-        y: 8931
-        width: 36
-        height: 21
+        x: 512
+        y: 8192
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -633,12 +633,12 @@ TextureImporter:
       name: ShiftSPRT_8
       rect:
         serializedVersion: 2
-        x: 1124
-        y: 8917
-        width: 72
-        height: 35
+        x: 1024
+        y: 8192
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -655,12 +655,12 @@ TextureImporter:
       name: ShiftSPRT_9
       rect:
         serializedVersion: 2
-        x: 1627
-        y: 8916
-        width: 80
-        height: 35
+        x: 1536
+        y: 8192
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -677,12 +677,12 @@ TextureImporter:
       name: ShiftSPRT_10
       rect:
         serializedVersion: 2
-        x: 2115
-        y: 8914
-        width: 104
-        height: 54
+        x: 2048
+        y: 8192
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -699,12 +699,12 @@ TextureImporter:
       name: ShiftSPRT_11
       rect:
         serializedVersion: 2
-        x: 2627
-        y: 8916
-        width: 105
-        height: 90
+        x: 2560
+        y: 8192
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -721,12 +721,12 @@ TextureImporter:
       name: ShiftSPRT_12
       rect:
         serializedVersion: 2
-        x: 22
-        y: 8357
-        width: 124
-        height: 168
+        x: 0
+        y: 7680
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -743,12 +743,12 @@ TextureImporter:
       name: ShiftSPRT_13
       rect:
         serializedVersion: 2
-        x: 67
-        y: 8404
-        width: 104
-        height: 90
+        x: 512
+        y: 7680
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -765,12 +765,12 @@ TextureImporter:
       name: ShiftSPRT_14
       rect:
         serializedVersion: 2
-        x: 534
-        y: 8357
-        width: 304
-        height: 170
+        x: 1024
+        y: 7680
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -787,12 +787,12 @@ TextureImporter:
       name: ShiftSPRT_15
       rect:
         serializedVersion: 2
-        x: 1046
-        y: 8357
-        width: 414
-        height: 169
+        x: 1536
+        y: 7680
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -809,12 +809,12 @@ TextureImporter:
       name: ShiftSPRT_16
       rect:
         serializedVersion: 2
-        x: 1558
-        y: 8359
-        width: 444
-        height: 167
+        x: 2048
+        y: 7680
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -831,12 +831,12 @@ TextureImporter:
       name: ShiftSPRT_17
       rect:
         serializedVersion: 2
-        x: 2070
-        y: 8359
-        width: 457
-        height: 168
+        x: 2560
+        y: 7680
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -853,12 +853,12 @@ TextureImporter:
       name: ShiftSPRT_18
       rect:
         serializedVersion: 2
-        x: 2582
-        y: 8357
-        width: 466
-        height: 168
+        x: 0
+        y: 7168
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -875,12 +875,12 @@ TextureImporter:
       name: ShiftSPRT_19
       rect:
         serializedVersion: 2
-        x: 21
-        y: 7846
-        width: 469
-        height: 168
+        x: 512
+        y: 7168
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -897,12 +897,12 @@ TextureImporter:
       name: ShiftSPRT_20
       rect:
         serializedVersion: 2
-        x: 532
-        y: 7845
-        width: 471
-        height: 168
+        x: 1024
+        y: 7168
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -919,12 +919,12 @@ TextureImporter:
       name: ShiftSPRT_21
       rect:
         serializedVersion: 2
-        x: 1046
-        y: 7846
-        width: 469
-        height: 173
+        x: 1536
+        y: 7168
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -941,12 +941,12 @@ TextureImporter:
       name: ShiftSPRT_22
       rect:
         serializedVersion: 2
-        x: 1558
-        y: 7845
-        width: 468
-        height: 176
+        x: 2048
+        y: 7168
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -963,12 +963,12 @@ TextureImporter:
       name: ShiftSPRT_23
       rect:
         serializedVersion: 2
-        x: 2070
-        y: 7846
-        width: 468
-        height: 179
+        x: 2560
+        y: 7168
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -985,12 +985,12 @@ TextureImporter:
       name: ShiftSPRT_24
       rect:
         serializedVersion: 2
-        x: 2582
-        y: 7845
-        width: 468
-        height: 181
+        x: 0
+        y: 6656
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1007,12 +1007,12 @@ TextureImporter:
       name: ShiftSPRT_25
       rect:
         serializedVersion: 2
-        x: 22
-        y: 7333
-        width: 466
-        height: 180
+        x: 512
+        y: 6656
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1029,12 +1029,12 @@ TextureImporter:
       name: ShiftSPRT_26
       rect:
         serializedVersion: 2
-        x: 533
-        y: 7336
-        width: 472
-        height: 179
+        x: 1024
+        y: 6656
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1051,12 +1051,12 @@ TextureImporter:
       name: ShiftSPRT_27
       rect:
         serializedVersion: 2
-        x: 1045
-        y: 7336
-        width: 472
-        height: 178
+        x: 1536
+        y: 6656
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1073,12 +1073,12 @@ TextureImporter:
       name: ShiftSPRT_28
       rect:
         serializedVersion: 2
-        x: 1556
-        y: 7336
-        width: 471
-        height: 178
+        x: 2048
+        y: 6656
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1095,12 +1095,12 @@ TextureImporter:
       name: ShiftSPRT_29
       rect:
         serializedVersion: 2
-        x: 2068
-        y: 7336
-        width: 470
-        height: 179
+        x: 2560
+        y: 6656
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1117,12 +1117,12 @@ TextureImporter:
       name: ShiftSPRT_30
       rect:
         serializedVersion: 2
-        x: 2582
-        y: 7333
-        width: 467
-        height: 182
+        x: 0
+        y: 6144
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1139,12 +1139,12 @@ TextureImporter:
       name: ShiftSPRT_31
       rect:
         serializedVersion: 2
-        x: 23
-        y: 6822
-        width: 466
-        height: 180
+        x: 512
+        y: 6144
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1161,12 +1161,12 @@ TextureImporter:
       name: ShiftSPRT_32
       rect:
         serializedVersion: 2
-        x: 535
-        y: 6822
-        width: 468
-        height: 181
+        x: 1024
+        y: 6144
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1183,12 +1183,12 @@ TextureImporter:
       name: ShiftSPRT_33
       rect:
         serializedVersion: 2
-        x: 1047
-        y: 6821
-        width: 467
-        height: 181
+        x: 1536
+        y: 6144
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1205,12 +1205,12 @@ TextureImporter:
       name: ShiftSPRT_34
       rect:
         serializedVersion: 2
-        x: 1558
-        y: 6822
-        width: 468
-        height: 178
+        x: 2048
+        y: 6144
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1227,12 +1227,12 @@ TextureImporter:
       name: ShiftSPRT_35
       rect:
         serializedVersion: 2
-        x: 2070
-        y: 6820
-        width: 468
-        height: 181
+        x: 2560
+        y: 6144
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1249,12 +1249,12 @@ TextureImporter:
       name: ShiftSPRT_36
       rect:
         serializedVersion: 2
-        x: 2582
-        y: 6822
-        width: 468
-        height: 178
+        x: 0
+        y: 5632
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1271,12 +1271,12 @@ TextureImporter:
       name: ShiftSPRT_37
       rect:
         serializedVersion: 2
-        x: 21
-        y: 6308
-        width: 470
-        height: 180
+        x: 512
+        y: 5632
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1293,12 +1293,12 @@ TextureImporter:
       name: ShiftSPRT_38
       rect:
         serializedVersion: 2
-        x: 536
-        y: 6310
-        width: 465
-        height: 178
+        x: 1024
+        y: 5632
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1315,12 +1315,12 @@ TextureImporter:
       name: ShiftSPRT_39
       rect:
         serializedVersion: 2
-        x: 1045
-        y: 6309
-        width: 469
-        height: 179
+        x: 1536
+        y: 5632
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1337,12 +1337,12 @@ TextureImporter:
       name: ShiftSPRT_40
       rect:
         serializedVersion: 2
-        x: 1558
-        y: 6309
-        width: 467
-        height: 179
+        x: 2048
+        y: 5632
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1359,12 +1359,12 @@ TextureImporter:
       name: ShiftSPRT_41
       rect:
         serializedVersion: 2
-        x: 2070
-        y: 6308
-        width: 468
-        height: 179
+        x: 2560
+        y: 5632
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1381,12 +1381,12 @@ TextureImporter:
       name: ShiftSPRT_42
       rect:
         serializedVersion: 2
-        x: 2583
-        y: 6309
-        width: 466
-        height: 182
+        x: 0
+        y: 5120
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1403,12 +1403,12 @@ TextureImporter:
       name: ShiftSPRT_43
       rect:
         serializedVersion: 2
-        x: 22
-        y: 5796
-        width: 468
-        height: 182
+        x: 512
+        y: 5120
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1425,12 +1425,12 @@ TextureImporter:
       name: ShiftSPRT_44
       rect:
         serializedVersion: 2
-        x: 534
-        y: 5797
-        width: 467
-        height: 181
+        x: 1024
+        y: 5120
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1447,12 +1447,12 @@ TextureImporter:
       name: ShiftSPRT_45
       rect:
         serializedVersion: 2
-        x: 1046
-        y: 5797
-        width: 467
-        height: 181
+        x: 1536
+        y: 5120
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1469,12 +1469,12 @@ TextureImporter:
       name: ShiftSPRT_46
       rect:
         serializedVersion: 2
-        x: 1558
-        y: 5796
-        width: 468
-        height: 183
+        x: 2048
+        y: 5120
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1491,12 +1491,12 @@ TextureImporter:
       name: ShiftSPRT_47
       rect:
         serializedVersion: 2
-        x: 2070
-        y: 5798
-        width: 468
-        height: 181
+        x: 2560
+        y: 5120
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1513,12 +1513,12 @@ TextureImporter:
       name: ShiftSPRT_48
       rect:
         serializedVersion: 2
-        x: 2582
-        y: 5798
-        width: 468
-        height: 181
+        x: 0
+        y: 4608
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1535,12 +1535,12 @@ TextureImporter:
       name: ShiftSPRT_49
       rect:
         serializedVersion: 2
-        x: 22
-        y: 5285
-        width: 468
-        height: 182
+        x: 512
+        y: 4608
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1557,12 +1557,12 @@ TextureImporter:
       name: ShiftSPRT_50
       rect:
         serializedVersion: 2
-        x: 532
-        y: 5284
-        width: 471
-        height: 181
+        x: 1024
+        y: 4608
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1579,12 +1579,12 @@ TextureImporter:
       name: ShiftSPRT_51
       rect:
         serializedVersion: 2
-        x: 1045
-        y: 5284
-        width: 471
-        height: 181
+        x: 1536
+        y: 4608
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1601,12 +1601,12 @@ TextureImporter:
       name: ShiftSPRT_52
       rect:
         serializedVersion: 2
-        x: 1557
-        y: 5284
-        width: 469
-        height: 181
+        x: 2048
+        y: 4608
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1623,12 +1623,12 @@ TextureImporter:
       name: ShiftSPRT_53
       rect:
         serializedVersion: 2
-        x: 2069
-        y: 5283
-        width: 471
-        height: 180
+        x: 2560
+        y: 4608
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1645,12 +1645,12 @@ TextureImporter:
       name: ShiftSPRT_54
       rect:
         serializedVersion: 2
-        x: 2580
-        y: 5285
-        width: 469
-        height: 182
+        x: 0
+        y: 4096
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1667,12 +1667,12 @@ TextureImporter:
       name: ShiftSPRT_55
       rect:
         serializedVersion: 2
-        x: 21
-        y: 4773
-        width: 468
-        height: 179
+        x: 512
+        y: 4096
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1689,12 +1689,12 @@ TextureImporter:
       name: ShiftSPRT_56
       rect:
         serializedVersion: 2
-        x: 533
-        y: 4774
-        width: 468
-        height: 180
+        x: 1024
+        y: 4096
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1711,12 +1711,12 @@ TextureImporter:
       name: ShiftSPRT_57
       rect:
         serializedVersion: 2
-        x: 1045
-        y: 4774
-        width: 468
-        height: 181
+        x: 1536
+        y: 4096
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1733,12 +1733,12 @@ TextureImporter:
       name: ShiftSPRT_58
       rect:
         serializedVersion: 2
-        x: 1559
-        y: 4774
-        width: 467
-        height: 178
+        x: 2048
+        y: 4096
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1755,12 +1755,12 @@ TextureImporter:
       name: ShiftSPRT_59
       rect:
         serializedVersion: 2
-        x: 2069
-        y: 4775
-        width: 469
-        height: 178
+        x: 2560
+        y: 4096
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1777,12 +1777,12 @@ TextureImporter:
       name: ShiftSPRT_60
       rect:
         serializedVersion: 2
-        x: 2582
-        y: 4773
-        width: 468
-        height: 180
+        x: 0
+        y: 3584
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1799,12 +1799,12 @@ TextureImporter:
       name: ShiftSPRT_61
       rect:
         serializedVersion: 2
-        x: 23
-        y: 4261
-        width: 467
-        height: 179
+        x: 512
+        y: 3584
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1821,12 +1821,12 @@ TextureImporter:
       name: ShiftSPRT_62
       rect:
         serializedVersion: 2
-        x: 534
-        y: 4262
-        width: 470
-        height: 178
+        x: 1024
+        y: 3584
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1843,12 +1843,12 @@ TextureImporter:
       name: ShiftSPRT_63
       rect:
         serializedVersion: 2
-        x: 1044
-        y: 4262
-        width: 470
-        height: 178
+        x: 1536
+        y: 3584
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1865,12 +1865,12 @@ TextureImporter:
       name: ShiftSPRT_64
       rect:
         serializedVersion: 2
-        x: 1557
-        y: 4262
-        width: 469
-        height: 178
+        x: 2048
+        y: 3584
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1887,12 +1887,12 @@ TextureImporter:
       name: ShiftSPRT_65
       rect:
         serializedVersion: 2
-        x: 2070
-        y: 4262
-        width: 468
-        height: 178
+        x: 2560
+        y: 3584
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1909,12 +1909,12 @@ TextureImporter:
       name: ShiftSPRT_66
       rect:
         serializedVersion: 2
-        x: 2580
-        y: 4262
-        width: 471
-        height: 181
+        x: 0
+        y: 3072
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1931,12 +1931,12 @@ TextureImporter:
       name: ShiftSPRT_67
       rect:
         serializedVersion: 2
-        x: 22
-        y: 3749
-        width: 469
-        height: 182
+        x: 512
+        y: 3072
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1953,12 +1953,12 @@ TextureImporter:
       name: ShiftSPRT_68
       rect:
         serializedVersion: 2
-        x: 534
-        y: 3750
-        width: 470
-        height: 180
+        x: 1024
+        y: 3072
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1975,12 +1975,12 @@ TextureImporter:
       name: ShiftSPRT_69
       rect:
         serializedVersion: 2
-        x: 1044
-        y: 3749
-        width: 470
-        height: 181
+        x: 1536
+        y: 3072
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1997,12 +1997,12 @@ TextureImporter:
       name: ShiftSPRT_70
       rect:
         serializedVersion: 2
-        x: 1558
-        y: 3750
-        width: 467
-        height: 180
+        x: 2048
+        y: 3072
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2019,12 +2019,12 @@ TextureImporter:
       name: ShiftSPRT_71
       rect:
         serializedVersion: 2
-        x: 2070
-        y: 3749
-        width: 468
-        height: 181
+        x: 2560
+        y: 3072
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2041,12 +2041,12 @@ TextureImporter:
       name: ShiftSPRT_72
       rect:
         serializedVersion: 2
-        x: 2583
-        y: 3750
-        width: 465
-        height: 178
+        x: 0
+        y: 2560
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2063,12 +2063,12 @@ TextureImporter:
       name: ShiftSPRT_73
       rect:
         serializedVersion: 2
-        x: 22
-        y: 3238
-        width: 468
-        height: 179
+        x: 512
+        y: 2560
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2085,12 +2085,12 @@ TextureImporter:
       name: ShiftSPRT_74
       rect:
         serializedVersion: 2
-        x: 533
-        y: 3235
-        width: 469
-        height: 181
+        x: 1024
+        y: 2560
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2107,12 +2107,12 @@ TextureImporter:
       name: ShiftSPRT_75
       rect:
         serializedVersion: 2
-        x: 1045
-        y: 3236
-        width: 471
-        height: 180
+        x: 1536
+        y: 2560
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2129,12 +2129,12 @@ TextureImporter:
       name: ShiftSPRT_76
       rect:
         serializedVersion: 2
-        x: 1557
-        y: 3236
-        width: 469
-        height: 180
+        x: 2048
+        y: 2560
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2151,12 +2151,12 @@ TextureImporter:
       name: ShiftSPRT_77
       rect:
         serializedVersion: 2
-        x: 2069
-        y: 3236
-        width: 469
-        height: 181
+        x: 2560
+        y: 2560
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2173,12 +2173,12 @@ TextureImporter:
       name: ShiftSPRT_78
       rect:
         serializedVersion: 2
-        x: 2582
-        y: 3237
-        width: 468
-        height: 179
+        x: 0
+        y: 2048
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2195,12 +2195,12 @@ TextureImporter:
       name: ShiftSPRT_79
       rect:
         serializedVersion: 2
-        x: 24
-        y: 2725
-        width: 465
-        height: 178
+        x: 512
+        y: 2048
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2217,12 +2217,12 @@ TextureImporter:
       name: ShiftSPRT_80
       rect:
         serializedVersion: 2
-        x: 533
-        y: 2725
-        width: 469
-        height: 178
+        x: 1024
+        y: 2048
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2239,12 +2239,12 @@ TextureImporter:
       name: ShiftSPRT_81
       rect:
         serializedVersion: 2
-        x: 1046
-        y: 2725
-        width: 467
-        height: 179
+        x: 1536
+        y: 2048
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2261,12 +2261,12 @@ TextureImporter:
       name: ShiftSPRT_82
       rect:
         serializedVersion: 2
-        x: 1560
-        y: 2728
-        width: 466
-        height: 178
+        x: 2048
+        y: 2048
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2283,12 +2283,12 @@ TextureImporter:
       name: ShiftSPRT_83
       rect:
         serializedVersion: 2
-        x: 2072
-        y: 2729
-        width: 465
-        height: 177
+        x: 2560
+        y: 2048
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2305,12 +2305,12 @@ TextureImporter:
       name: ShiftSPRT_84
       rect:
         serializedVersion: 2
-        x: 2584
-        y: 2729
-        width: 465
-        height: 177
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2327,12 +2327,12 @@ TextureImporter:
       name: ShiftSPRT_85
       rect:
         serializedVersion: 2
-        x: 2719
-        y: 2897
-        width: 136
-        height: 9
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2349,12 +2349,12 @@ TextureImporter:
       name: ShiftSPRT_86
       rect:
         serializedVersion: 2
-        x: 24
-        y: 2215
-        width: 465
-        height: 180
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2371,12 +2371,12 @@ TextureImporter:
       name: ShiftSPRT_87
       rect:
         serializedVersion: 2
-        x: 533
-        y: 2214
-        width: 469
-        height: 177
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2393,12 +2393,12 @@ TextureImporter:
       name: ShiftSPRT_88
       rect:
         serializedVersion: 2
-        x: 711
-        y: 2387
-        width: 107
-        height: 7
+        x: 2048
+        y: 1536
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2415,12 +2415,12 @@ TextureImporter:
       name: ShiftSPRT_89
       rect:
         serializedVersion: 2
-        x: 1043
-        y: 2214
-        width: 471
-        height: 177
+        x: 2560
+        y: 1536
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2437,12 +2437,12 @@ TextureImporter:
       name: ShiftSPRT_90
       rect:
         serializedVersion: 2
-        x: 1223
-        y: 2386
-        width: 107
-        height: 8
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2459,12 +2459,12 @@ TextureImporter:
       name: ShiftSPRT_91
       rect:
         serializedVersion: 2
-        x: 1556
-        y: 2214
-        width: 470
-        height: 178
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2481,12 +2481,12 @@ TextureImporter:
       name: ShiftSPRT_92
       rect:
         serializedVersion: 2
-        x: 2068
-        y: 2215
-        width: 470
-        height: 177
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2503,12 +2503,12 @@ TextureImporter:
       name: ShiftSPRT_93
       rect:
         serializedVersion: 2
-        x: 2582
-        y: 2213
-        width: 469
-        height: 181
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2525,12 +2525,12 @@ TextureImporter:
       name: ShiftSPRT_94
       rect:
         serializedVersion: 2
-        x: 22
-        y: 1701
-        width: 467
-        height: 181
+        x: 2048
+        y: 1024
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2547,12 +2547,12 @@ TextureImporter:
       name: ShiftSPRT_95
       rect:
         serializedVersion: 2
-        x: 535
-        y: 1702
-        width: 467
-        height: 180
+        x: 2560
+        y: 1024
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2569,12 +2569,12 @@ TextureImporter:
       name: ShiftSPRT_96
       rect:
         serializedVersion: 2
-        x: 1046
-        y: 1704
-        width: 468
-        height: 178
+        x: 0
+        y: 512
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2591,12 +2591,12 @@ TextureImporter:
       name: ShiftSPRT_97
       rect:
         serializedVersion: 2
-        x: 1558
-        y: 1701
-        width: 468
-        height: 181
+        x: 512
+        y: 512
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2613,12 +2613,12 @@ TextureImporter:
       name: ShiftSPRT_98
       rect:
         serializedVersion: 2
-        x: 2070
-        y: 1701
-        width: 468
-        height: 181
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2635,12 +2635,12 @@ TextureImporter:
       name: ShiftSPRT_99
       rect:
         serializedVersion: 2
-        x: 2582
-        y: 1702
-        width: 468
-        height: 180
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2657,12 +2657,12 @@ TextureImporter:
       name: ShiftSPRT_100
       rect:
         serializedVersion: 2
-        x: 21
-        y: 1189
-        width: 469
-        height: 181
+        x: 2048
+        y: 512
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2679,12 +2679,12 @@ TextureImporter:
       name: ShiftSPRT_101
       rect:
         serializedVersion: 2
-        x: 532
-        y: 1191
-        width: 471
-        height: 177
+        x: 2560
+        y: 512
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2701,12 +2701,12 @@ TextureImporter:
       name: ShiftSPRT_102
       rect:
         serializedVersion: 2
-        x: 1045
-        y: 1190
-        width: 470
-        height: 178
+        x: 0
+        y: 0
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2723,12 +2723,12 @@ TextureImporter:
       name: ShiftSPRT_103
       rect:
         serializedVersion: 2
-        x: 1556
-        y: 1191
-        width: 471
-        height: 176
+        x: 512
+        y: 0
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2745,12 +2745,12 @@ TextureImporter:
       name: ShiftSPRT_104
       rect:
         serializedVersion: 2
-        x: 2069
-        y: 1190
-        width: 471
-        height: 177
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2767,12 +2767,12 @@ TextureImporter:
       name: ShiftSPRT_105
       rect:
         serializedVersion: 2
-        x: 2589
-        y: 1192
-        width: 453
-        height: 175
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2789,12 +2789,12 @@ TextureImporter:
       name: ShiftSPRT_106
       rect:
         serializedVersion: 2
-        x: 39
-        y: 683
-        width: 434
-        height: 169
+        x: 2048
+        y: 0
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2811,12 +2811,12 @@ TextureImporter:
       name: ShiftSPRT_107
       rect:
         serializedVersion: 2
-        x: 554
-        y: 685
-        width: 427
-        height: 165
+        x: 2560
+        y: 0
+        width: 512
+        height: 512
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2829,253 +2829,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: ShiftSPRT_108
-      rect:
-        serializedVersion: 2
-        x: 1066
-        y: 685
-        width: 427
-        height: 165
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a3a1e8cd27ee6e3e0800000000000000
-      internalID: -2024668805362476486
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ShiftSPRT_109
-      rect:
-        serializedVersion: 2
-        x: 1573
-        y: 684
-        width: 438
-        height: 167
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d6a7b447a37b54d70800000000000000
-      internalID: 9026822489821117037
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ShiftSPRT_110
-      rect:
-        serializedVersion: 2
-        x: 2075
-        y: 680
-        width: 458
-        height: 176
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 74a0aa04d352cb7c0800000000000000
-      internalID: -4054324619532170681
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ShiftSPRT_111
-      rect:
-        serializedVersion: 2
-        x: 2576
-        y: 676
-        width: 480
-        height: 185
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 58620bc3761346d70800000000000000
-      internalID: 9035401071881627269
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ShiftSPRT_112
-      rect:
-        serializedVersion: 2
-        x: 10
-        y: 161
-        width: 492
-        height: 190
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3ac21a55e41a36330800000000000000
-      internalID: 3702980676444826787
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ShiftSPRT_113
-      rect:
-        serializedVersion: 2
-        x: 519
-        y: 159
-        width: 497
-        height: 192
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f4c6d3be957992b60800000000000000
-      internalID: 7721869448557980751
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ShiftSPRT_114
-      rect:
-        serializedVersion: 2
-        x: 1030
-        y: 158
-        width: 499
-        height: 193
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2997edea65d49b760800000000000000
-      internalID: 7474090091294390674
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ShiftSPRT_115
-      rect:
-        serializedVersion: 2
-        x: 1541
-        y: 158
-        width: 499
-        height: 192
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c3103ac37d18c8b80800000000000000
-      internalID: -8391189244262809284
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ShiftSPRT_116
-      rect:
-        serializedVersion: 2
-        x: 2053
-        y: 158
-        width: 501
-        height: 192
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 42a8af59779d528a0800000000000000
-      internalID: -6330414593558803932
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ShiftSPRT_117
-      rect:
-        serializedVersion: 2
-        x: 2564
-        y: 162
-        width: 500
-        height: 178
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b456162261146d030800000000000000
-      internalID: 3519071722158515531
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ShiftSPRT_118
-      rect:
-        serializedVersion: 2
-        x: 2596
-        y: 236
-        width: 469
-        height: 115
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e580241bd2de55b30800000000000000
-      internalID: 4275584201761359966
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: be3deb1e3c2b0564a8b2674c8f70ac26
     internalID: 0
     vertices: []
     indices: 
@@ -3083,7 +2841,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":512.0,"y":512.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       ShiftSPRT_0: -4082364878813198532
       ShiftSPRT_1: 2852916200219509382
@@ -3096,18 +2856,7 @@ TextureImporter:
       ShiftSPRT_105: 4681654613970043429
       ShiftSPRT_106: 4243054087623012625
       ShiftSPRT_107: -2501303425426416962
-      ShiftSPRT_108: -2024668805362476486
-      ShiftSPRT_109: 9026822489821117037
       ShiftSPRT_11: 701605486003940318
-      ShiftSPRT_110: -4054324619532170681
-      ShiftSPRT_111: 9035401071881627269
-      ShiftSPRT_112: 3702980676444826787
-      ShiftSPRT_113: 7721869448557980751
-      ShiftSPRT_114: 7474090091294390674
-      ShiftSPRT_115: -8391189244262809284
-      ShiftSPRT_116: -6330414593558803932
-      ShiftSPRT_117: 3519071722158515531
-      ShiftSPRT_118: 4275584201761359966
       ShiftSPRT_12: 1717815817750974709
       ShiftSPRT_13: -1720471169743227273
       ShiftSPRT_14: 7228376271345603017
