@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 902945524185745225}
   - component: {fileID: 8223415780198131228}
   - component: {fileID: 4514062993604855282}
+  - component: {fileID: 1114062758391640353}
   m_Layer: 0
   m_Name: Little Guy
   m_TagString: Untagged
@@ -30,7 +31,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 7.89, y: 3.312, z: 0}
-  m_LocalScale: {x: 0.6, y: 0.6, z: 0.6}
+  m_LocalScale: {x: 0.4, y: 0.4, z: 0.4}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
@@ -128,7 +129,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0.12502193, y: -0.023605824}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -138,7 +139,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 8.034297, y: 4.652526}
   m_EdgeRadius: 0
 --- !u!114 &8223415780198131228
 MonoBehaviour:
@@ -152,6 +153,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6620e27a1affbd84faddfba5b11f6124, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FinishingPoint
+  npcAnimations: {fileID: 0}
   stageManager: {fileID: 0}
 --- !u!95 &4514062993604855282
 Animator:
@@ -175,3 +177,16 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &1114062758391640353
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5715711583992748705}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f2523125c9738a94abecf3534b3235b8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LittleGuyAnimations
+  animator: {fileID: 0}

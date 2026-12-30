@@ -1394,24 +1394,12 @@ PrefabInstance:
       value: Little Guy
       objectReference: {fileID: 0}
     - target: {fileID: 6365053949208123341, guid: 837060b988b5268418d8e5f05e4c66cf, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 0.37
-      objectReference: {fileID: 0}
-    - target: {fileID: 6365053949208123341, guid: 837060b988b5268418d8e5f05e4c66cf, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 0.37
-      objectReference: {fileID: 0}
-    - target: {fileID: 6365053949208123341, guid: 837060b988b5268418d8e5f05e4c66cf, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 0.37
-      objectReference: {fileID: 0}
-    - target: {fileID: 6365053949208123341, guid: 837060b988b5268418d8e5f05e4c66cf, type: 3}
       propertyPath: m_LocalPosition.x
       value: -7.61
       objectReference: {fileID: 0}
     - target: {fileID: 6365053949208123341, guid: 837060b988b5268418d8e5f05e4c66cf, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.68799996
+      value: -1.02
       objectReference: {fileID: 0}
     - target: {fileID: 6365053949208123341, guid: 837060b988b5268418d8e5f05e4c66cf, type: 3}
       propertyPath: m_LocalPosition.z
