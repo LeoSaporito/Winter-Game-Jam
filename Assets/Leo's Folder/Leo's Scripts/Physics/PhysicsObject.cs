@@ -43,6 +43,8 @@ public class PhysicsObject : MonoBehaviour
     public Coroutine throwCoroutine;
     public bool isThrown;
     public float delay;
+    public float throwDeceleration;
+
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
@@ -183,7 +185,7 @@ public class PhysicsObject : MonoBehaviour
 
         while (velocity.x != 0f)
         {
-            velocity.x = Mathf.MoveTowards(velocity.x, 0, deceleration * Time.deltaTime);
+            velocity.x = Mathf.MoveTowards(velocity.x, 0, throwDeceleration * Time.deltaTime);
 
             yield return null;
         }

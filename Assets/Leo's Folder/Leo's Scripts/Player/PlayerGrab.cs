@@ -34,7 +34,7 @@ public class PlayerGrab : MonoBehaviour
     }
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.CompareTag("Ground") || collision.CompareTag("Interactable"))
+        if (collision.CompareTag("Ground") || collision.CompareTag("Interactable") && !isGrabbing)
         {
             CanGrab = true;
 

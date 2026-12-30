@@ -906,18 +906,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 445780191632418948, guid: 3b874af3d20c8cd4db7d14afffa3f091, type: 3}
-      propertyPath: maxSpeed
-      value: 4
-      objectReference: {fileID: 0}
-    - target: {fileID: 445780191632418948, guid: 3b874af3d20c8cd4db7d14afffa3f091, type: 3}
-      propertyPath: accelerationTime
-      value: 0.1
-      objectReference: {fileID: 0}
-    - target: {fileID: 445780191632418948, guid: 3b874af3d20c8cd4db7d14afffa3f091, type: 3}
-      propertyPath: decelerationTime
-      value: 0.15
-      objectReference: {fileID: 0}
     - target: {fileID: 5092050755015873713, guid: 3b874af3d20c8cd4db7d14afffa3f091, type: 3}
       propertyPath: m_Name
       value: Player

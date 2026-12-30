@@ -420,9 +420,9 @@ MonoBehaviour:
   direction: 1
   facingRight: 1
   levelCompleted: 0
-  maxSpeed: 6
-  accelerationTime: 0.2
-  decelerationTime: 0.1
+  maxSpeed: 4
+  accelerationTime: 0.1
+  decelerationTime: 0.15
   jumpHeight: 2.5
   grabMaxSpeed: 5
   grabAccelerationTime: 1
@@ -581,7 +581,7 @@ MonoBehaviour:
   spawnedMeterObj: {fileID: 0}
   meterSpawnOffset: {x: 0, y: 0, z: 0}
   destroyDelay: 0
-  powerIncrementSpeed: 10
+  powerIncrementSpeed: 20
   throwPower: 0
   maxPower: 30
   spawnedPowerMeter: 0
