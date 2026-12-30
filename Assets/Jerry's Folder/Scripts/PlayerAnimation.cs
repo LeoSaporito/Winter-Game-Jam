@@ -137,12 +137,12 @@ public class PlayerAnimation : MonoBehaviour
     public void PlayJumpParticles()
     {
         JumpParticles.Play();
-        SoundManager.instance.PlaySoundClip(jumpSfx, transform, 1);
+        SoundManager.instance.PlaySoundClip(jumpSfx, transform, 2);
     }
 
     public void PlayLandParticles()
     {
         LandParticles.Play();
-        SoundManager.instance.PlaySoundClip(landSfx, transform, 1);
+        SoundManager.instance.PlaySoundClip(landSfx, transform, 2);
     }
 }
