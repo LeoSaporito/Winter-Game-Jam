@@ -14,6 +14,8 @@ public class PlayerGrab : MonoBehaviour
 
     public bool isGrabbing;
 
+    public float pickupHeight = 0.5f;
+
     private void Awake()
     {
         playerPhysics = GetComponentInParent<PlayerPhysics>();
@@ -21,7 +23,14 @@ public class PlayerGrab : MonoBehaviour
 
     private void Update()
     {
-        Grab();
+        if (isGrabbing)
+        {
+            Grab();
+        }
+        else
+        {
+            Release();
+        }
     }
     private void OnTriggerEnter2D(Collider2D collision)
     {
@@ -42,21 +51,16 @@ public class PlayerGrab : MonoBehaviour
         }
     }
     public void Grab()
-    {
-        if (!CanGrab || !isGrabbing)
-        {
-            Release();
-            return;
-        }
+    {        
+        grabbedObj = detectedObject;
 
-        if (CanGrab && isGrabbing)
-        {
-            grabbedObj = detectedObject;            
+        PhysicsObject objPhysicsObject = grabbedObj.GetComponent<PhysicsObject>();
 
-            PhysicsObject objPhysicsObject = grabbedObj.GetComponent<PhysicsObject>();
+        float moveObjToHands = Mathf.MoveTowards(objPhysicsObject.transform.position.y, transform.position.y + pickupHeight, objPhysicsObject.deceleration * Time.deltaTime);
 
-            objPhysicsObject.MoveBox(grabbedObj, playerPhysics.velocity);
-        }
+        objPhysicsObject.transform.position = new Vector3(objPhysicsObject.transform.position.x, moveObjToHands, objPhysicsObject.transform.position.z);
+                
+        objPhysicsObject.MoveBox(grabbedObj, playerPhysics.velocity);
     }
     public void Release()
     {
@@ -64,7 +68,8 @@ public class PlayerGrab : MonoBehaviour
         {
             PhysicsObject objPhysicsObject = grabbedObj.GetComponent<PhysicsObject>();
             objPhysicsObject.ReleaseBox();
-
+            
+            isGrabbing = false;
             grabbedObj = null;
         }
     }

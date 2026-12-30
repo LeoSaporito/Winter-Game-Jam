@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using Unity.VisualScripting;
 using UnityEngine;
 
@@ -29,7 +30,7 @@ public class PhysicsObject : MonoBehaviour
 
     [Header("Friction")]
     public float friction;
-    private float deceleration;
+    public float deceleration { get; private set; }
     public float decelerationTime;
     public float maxSpeed;
 
@@ -37,6 +38,11 @@ public class PhysicsObject : MonoBehaviour
     public bool hasCollidedWithObj;
     public float xKnockbackPower;
     public float yKnockbackPower;
+
+    [Header("Throwing")]
+    public Coroutine throwCoroutine;
+    public bool isThrown;
+    public float delay;
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
@@ -50,7 +56,28 @@ public class PhysicsObject : MonoBehaviour
 
     public void SimulateUpdate()
     {
-        if(isGrabbed) { return; }
+        if(isThrown) 
+        {
+            if (throwCoroutine == null)
+            {
+                throwCoroutine = StartCoroutine(ThrowObjUpdate());                
+            }
+            else
+            {
+                StopCoroutine(ThrowObjUpdate());
+            }
+            return; 
+        }
+
+        if (isGrabbed)
+        {
+            isGravity = false;
+            return;
+        }
+        else if(throwCoroutine == null)
+        {
+            Gravity();
+        }
 
         GroundedCheck();
 
@@ -61,11 +88,6 @@ public class PhysicsObject : MonoBehaviour
             Friction();
             
             velocity.y = 0f;
-        }
-
-        if (isGravity)
-        {
-            Gravity();
         }
     }
     public void Movement(Vector2 movementVelocity)
@@ -88,31 +110,20 @@ public class PhysicsObject : MonoBehaviour
         rb.mass = increaseMass;
         isGrabbed = false;
     }
-
     public void SimulateFixedUpdate()
     {
         rb.linearVelocity = velocity;
     }
     private void Gravity()
-    {
-        if (isGrabbed)
-        {
-            return;
-        }
-        else if (isGravity && !isGrabbed)
-        {
-            velocity.y += gravity * Time.deltaTime;
-            velocity.y = Mathf.Clamp(velocity.y, terminalVelocity, velocity.y);
-
-            return;
-        }
+    {        
+        velocity.y += gravity * Time.deltaTime;
+        velocity.y = Mathf.Clamp(velocity.y, terminalVelocity, velocity.y);
     }
     public void Friction()
     {
         velocity.x = Mathf.MoveTowards(velocity.x, 0, deceleration * Time.deltaTime);
         //velocity.y = Mathf.MoveTowards(velocity.y, 0, deceleration * Time.deltaTime);
     }
-
     private void OnCollisionEnter2D(Collision2D collision)
     {
         if (collision.gameObject.CompareTag("Ground") || collision.gameObject.CompareTag("Interactable"))
@@ -123,17 +134,9 @@ public class PhysicsObject : MonoBehaviour
             
             velocity = Vector2.zero;
 
-            velocity = KnockbackPower(xKnockbackPower, yKnockbackPower, directionalMovement);
+            //velocity = KnockbackPower(xKnockbackPower, yKnockbackPower, directionalMovement);
         }
     }
-
-    /*    private void OnCollisionExit2D(Collision2D collision)
-        {
-            print(collision.gameObject.layer);
-            print(groundedLayer);
-
-            isGravity = false;
-        }*/
     private void GroundedCheck()
     {
         //isGrounded = Physics2D.OverlapBox(transform.position + groundCheckOffset, groundCheckSize, 0, groundedLayer);
@@ -164,5 +167,31 @@ public class PhysicsObject : MonoBehaviour
 
 
         return new Vector2(xKnockback, yKnockback);
+    }
+    public void ThrowObj(float xPower, float xDirection)
+    {
+        isThrown = true;
+
+        velocity.x = xPower * xDirection;
+        velocity.y = 0f;
+    }
+    private IEnumerator ThrowObjUpdate()
+    {
+        isGravity = false;
+        isGrabbed = false;
+        yield return null;
+
+        while (velocity.x != 0f)
+        {
+            velocity.x = Mathf.MoveTowards(velocity.x, 0, deceleration * Time.deltaTime);
+
+            yield return null;
+        }
+        yield return new WaitForSeconds(delay);
+
+        isGravity = true;
+        isThrown = false;
+        throwCoroutine = null;
+        yield return null;
     }
 }
