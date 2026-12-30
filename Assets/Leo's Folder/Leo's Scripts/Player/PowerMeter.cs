@@ -8,7 +8,6 @@ public class PowerMeter : MonoBehaviour
 
     private void Awake()
     {
-        meterImage = GetComponentInChildren<Image>();
         playerThrow = GetComponentInParent<PlayerThrow>();
     }
     public void InitializePlayerThrow(PlayerThrow playerThrowScript)
@@ -23,5 +22,7 @@ public class PowerMeter : MonoBehaviour
     private void Update()
     {
         meterImage.fillAmount = playerThrow.throwPower / playerThrow.maxPower;
+
+        print(meterImage.fillAmount);
     }
 }
