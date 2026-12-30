@@ -1,0 +1,3770 @@
+fileFormatVersion: 2
+guid: d9750f5f3df830740971add4db02c382
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3331158919533629013
+    second: LVL1SleepingSPRT_0
+  - first:
+      213: -5683195425708800893
+    second: LVL1SleepingSPRT_1
+  - first:
+      213: -654072940683264410
+    second: LVL1SleepingSPRT_2
+  - first:
+      213: -7607223233129860196
+    second: LVL1SleepingSPRT_3
+  - first:
+      213: 3844946703625499213
+    second: LVL1SleepingSPRT_4
+  - first:
+      213: -8960215668723147165
+    second: LVL1SleepingSPRT_5
+  - first:
+      213: 3520227612614809575
+    second: LVL1SleepingSPRT_6
+  - first:
+      213: -1877645683057932788
+    second: LVL1SleepingSPRT_7
+  - first:
+      213: 7851715057725122478
+    second: LVL1SleepingSPRT_8
+  - first:
+      213: 6676843390299950534
+    second: LVL1SleepingSPRT_9
+  - first:
+      213: -2608303523556829374
+    second: LVL1SleepingSPRT_10
+  - first:
+      213: 2492546158924590977
+    second: LVL1SleepingSPRT_11
+  - first:
+      213: 6898641574029564469
+    second: LVL1SleepingSPRT_12
+  - first:
+      213: -3678410428780838537
+    second: LVL1SleepingSPRT_13
+  - first:
+      213: -7804358450824939193
+    second: LVL1SleepingSPRT_14
+  - first:
+      213: 8832511792129416471
+    second: LVL1SleepingSPRT_15
+  - first:
+      213: -5917086713431117290
+    second: LVL1SleepingSPRT_16
+  - first:
+      213: -3041752040750690866
+    second: LVL1SleepingSPRT_17
+  - first:
+      213: -1148005546674746134
+    second: LVL1SleepingSPRT_18
+  - first:
+      213: 6007232438264983079
+    second: LVL1SleepingSPRT_19
+  - first:
+      213: 1951868578037521926
+    second: LVL1SleepingSPRT_20
+  - first:
+      213: 470078465722640215
+    second: LVL1SleepingSPRT_21
+  - first:
+      213: 174841367773168081
+    second: LVL1SleepingSPRT_22
+  - first:
+      213: -2749555749925492160
+    second: LVL1SleepingSPRT_23
+  - first:
+      213: -3056577888066318689
+    second: LVL1SleepingSPRT_24
+  - first:
+      213: 674086456757521595
+    second: LVL1SleepingSPRT_25
+  - first:
+      213: -8539809078538445209
+    second: LVL1SleepingSPRT_26
+  - first:
+      213: 1666554106240244345
+    second: LVL1SleepingSPRT_27
+  - first:
+      213: 8767181123904993636
+    second: LVL1SleepingSPRT_28
+  - first:
+      213: 3645062027184812013
+    second: LVL1SleepingSPRT_29
+  - first:
+      213: -1328202741824722705
+    second: LVL1SleepingSPRT_30
+  - first:
+      213: -2702961595137216170
+    second: LVL1SleepingSPRT_31
+  - first:
+      213: 5713749268919987628
+    second: LVL1SleepingSPRT_32
+  - first:
+      213: -2848832536226798633
+    second: LVL1SleepingSPRT_33
+  - first:
+      213: 3062060054213385650
+    second: LVL1SleepingSPRT_34
+  - first:
+      213: -7463733149668756442
+    second: LVL1SleepingSPRT_35
+  - first:
+      213: -4613821114206081888
+    second: LVL1SleepingSPRT_36
+  - first:
+      213: 2420216863917908982
+    second: LVL1SleepingSPRT_37
+  - first:
+      213: -3686524160943373321
+    second: LVL1SleepingSPRT_38
+  - first:
+      213: 6111956624081919483
+    second: LVL1SleepingSPRT_39
+  - first:
+      213: 8911142353414149767
+    second: LVL1SleepingSPRT_40
+  - first:
+      213: -9098434756456113257
+    second: LVL1SleepingSPRT_41
+  - first:
+      213: 917857598265223017
+    second: LVL1SleepingSPRT_42
+  - first:
+      213: 650113861732163721
+    second: LVL1SleepingSPRT_43
+  - first:
+      213: 6593645697492984035
+    second: LVL1SleepingSPRT_44
+  - first:
+      213: 3862167773399276140
+    second: LVL1SleepingSPRT_45
+  - first:
+      213: 7166129733858405716
+    second: LVL1SleepingSPRT_46
+  - first:
+      213: -4578171892395239942
+    second: LVL1SleepingSPRT_47
+  - first:
+      213: -7146549962505179047
+    second: LVL1SleepingSPRT_48
+  - first:
+      213: 8135660006263247681
+    second: LVL1SleepingSPRT_49
+  - first:
+      213: -6855198224732640073
+    second: LVL1SleepingSPRT_50
+  - first:
+      213: -1743936486196507997
+    second: LVL1SleepingSPRT_51
+  - first:
+      213: -8855096290220433598
+    second: LVL1SleepingSPRT_52
+  - first:
+      213: -6064528494609942559
+    second: LVL1SleepingSPRT_53
+  - first:
+      213: 6305496396767667699
+    second: LVL1SleepingSPRT_54
+  - first:
+      213: 7944822113861851383
+    second: LVL1SleepingSPRT_55
+  - first:
+      213: -8216527669109103511
+    second: LVL1SleepingSPRT_56
+  - first:
+      213: 8251382806780370961
+    second: LVL1SleepingSPRT_57
+  - first:
+      213: 5120466697499871611
+    second: LVL1SleepingSPRT_58
+  - first:
+      213: 9154832892061269375
+    second: LVL1SleepingSPRT_59
+  - first:
+      213: 7416685980414588285
+    second: LVL1SleepingSPRT_60
+  - first:
+      213: 2908576230083746606
+    second: LVL1SleepingSPRT_61
+  - first:
+      213: -3626735738955503529
+    second: LVL1SleepingSPRT_62
+  - first:
+      213: 690734408092163219
+    second: LVL1SleepingSPRT_63
+  - first:
+      213: -843657982694568891
+    second: LVL1SleepingSPRT_64
+  - first:
+      213: 8118216071521330534
+    second: LVL1SleepingSPRT_65
+  - first:
+      213: -4679689752597442823
+    second: LVL1SleepingSPRT_66
+  - first:
+      213: 6802372745638333200
+    second: LVL1SleepingSPRT_67
+  - first:
+      213: -6961395034915290887
+    second: LVL1SleepingSPRT_68
+  - first:
+      213: 6742205053348617300
+    second: LVL1SleepingSPRT_69
+  - first:
+      213: -2235892441197012056
+    second: LVL1SleepingSPRT_70
+  - first:
+      213: 6709220438984227190
+    second: LVL1SleepingSPRT_71
+  - first:
+      213: -4619222395349937818
+    second: LVL1SleepingSPRT_72
+  - first:
+      213: 4763067034548063443
+    second: LVL1SleepingSPRT_73
+  - first:
+      213: -7186963010720218909
+    second: LVL1SleepingSPRT_74
+  - first:
+      213: -6612714005540546732
+    second: LVL1SleepingSPRT_75
+  - first:
+      213: 8146973724444046959
+    second: LVL1SleepingSPRT_76
+  - first:
+      213: 8506005881611759466
+    second: LVL1SleepingSPRT_77
+  - first:
+      213: -5721765964643053347
+    second: LVL1SleepingSPRT_78
+  - first:
+      213: 1161969271304197730
+    second: LVL1SleepingSPRT_79
+  - first:
+      213: -7899793062014449726
+    second: LVL1SleepingSPRT_80
+  - first:
+      213: -1490954345722033889
+    second: LVL1SleepingSPRT_81
+  - first:
+      213: 3711834378025549905
+    second: LVL1SleepingSPRT_82
+  - first:
+      213: 4765939152931039575
+    second: LVL1SleepingSPRT_83
+  - first:
+      213: 8605652791266258719
+    second: LVL1SleepingSPRT_84
+  - first:
+      213: -68772262101831530
+    second: LVL1SleepingSPRT_85
+  - first:
+      213: -5026720510751482046
+    second: LVL1SleepingSPRT_86
+  - first:
+      213: 7960734959305085272
+    second: LVL1SleepingSPRT_87
+  - first:
+      213: 956043154010157875
+    second: LVL1SleepingSPRT_88
+  - first:
+      213: 2461967912673485806
+    second: LVL1SleepingSPRT_89
+  - first:
+      213: 1038706861810814349
+    second: LVL1SleepingSPRT_90
+  - first:
+      213: 4876132344760105233
+    second: LVL1SleepingSPRT_91
+  - first:
+      213: 481457589534076322
+    second: LVL1SleepingSPRT_92
+  - first:
+      213: 7486898276036838915
+    second: LVL1SleepingSPRT_93
+  - first:
+      213: -2651112116213815380
+    second: LVL1SleepingSPRT_94
+  - first:
+      213: 3359881818020327829
+    second: LVL1SleepingSPRT_95
+  - first:
+      213: 4654529774213690565
+    second: LVL1SleepingSPRT_96
+  - first:
+      213: 8853280234924738203
+    second: LVL1SleepingSPRT_97
+  - first:
+      213: -4475071038961332931
+    second: LVL1SleepingSPRT_98
+  - first:
+      213: -5462808593834475830
+    second: LVL1SleepingSPRT_99
+  - first:
+      213: 87326230267827342
+    second: LVL1SleepingSPRT_100
+  - first:
+      213: -3473840801467949562
+    second: LVL1SleepingSPRT_101
+  - first:
+      213: 8547839224790898662
+    second: LVL1SleepingSPRT_102
+  - first:
+      213: -3356702364123760854
+    second: LVL1SleepingSPRT_103
+  - first:
+      213: -8068364826867677936
+    second: LVL1SleepingSPRT_104
+  - first:
+      213: -6948664150511071928
+    second: LVL1SleepingSPRT_105
+  - first:
+      213: -7525217693948514404
+    second: LVL1SleepingSPRT_106
+  - first:
+      213: 9052843972051336318
+    second: LVL1SleepingSPRT_107
+  - first:
+      213: 6980595951819125095
+    second: LVL1SleepingSPRT_108
+  - first:
+      213: 6472787719710657644
+    second: LVL1SleepingSPRT_109
+  - first:
+      213: -405526275690866647
+    second: LVL1SleepingSPRT_110
+  - first:
+      213: -5542364931797409901
+    second: LVL1SleepingSPRT_111
+  - first:
+      213: 7348928466609124057
+    second: LVL1SleepingSPRT_112
+  - first:
+      213: -5522141024390592741
+    second: LVL1SleepingSPRT_113
+  - first:
+      213: -8143773046421519207
+    second: LVL1SleepingSPRT_114
+  - first:
+      213: 6330849902105676091
+    second: LVL1SleepingSPRT_115
+  - first:
+      213: -2596657962301430905
+    second: LVL1SleepingSPRT_116
+  - first:
+      213: 4122447713970157774
+    second: LVL1SleepingSPRT_117
+  - first:
+      213: 5098769889158301084
+    second: LVL1SleepingSPRT_118
+  - first:
+      213: -213553777471088646
+    second: LVL1SleepingSPRT_119
+  - first:
+      213: 2260227510364064236
+    second: LVL1SleepingSPRT_120
+  - first:
+      213: -1336520104463422756
+    second: LVL1SleepingSPRT_121
+  - first:
+      213: -8190299046598989876
+    second: LVL1SleepingSPRT_122
+  - first:
+      213: -3983847686138519962
+    second: LVL1SleepingSPRT_123
+  - first:
+      213: -6773576805601880271
+    second: LVL1SleepingSPRT_124
+  - first:
+      213: -4885961612345467699
+    second: LVL1SleepingSPRT_125
+  - first:
+      213: -7463594401310815978
+    second: LVL1SleepingSPRT_126
+  - first:
+      213: 825733594708969560
+    second: LVL1SleepingSPRT_127
+  - first:
+      213: 6580508144618747333
+    second: LVL1SleepingSPRT_128
+  - first:
+      213: 7732163237472927613
+    second: LVL1SleepingSPRT_129
+  - first:
+      213: -3550058050843640954
+    second: LVL1SleepingSPRT_130
+  - first:
+      213: 6441957596184591905
+    second: LVL1SleepingSPRT_131
+  - first:
+      213: -477135464123140858
+    second: LVL1SleepingSPRT_132
+  - first:
+      213: -8721986504590322644
+    second: LVL1SleepingSPRT_133
+  - first:
+      213: -5648296065685336935
+    second: LVL1SleepingSPRT_134
+  - first:
+      213: 7333955650696470997
+    second: LVL1SleepingSPRT_135
+  - first:
+      213: 7485165284901995629
+    second: LVL1SleepingSPRT_136
+  - first:
+      213: 2861364290536566011
+    second: LVL1SleepingSPRT_137
+  - first:
+      213: -9082790303780983202
+    second: LVL1SleepingSPRT_138
+  - first:
+      213: -1335483228759104905
+    second: LVL1SleepingSPRT_139
+  - first:
+      213: -4820852402350841758
+    second: LVL1SleepingSPRT_140
+  - first:
+      213: -1416119964493215050
+    second: LVL1SleepingSPRT_141
+  - first:
+      213: -6814016763712308043
+    second: LVL1SleepingSPRT_142
+  - first:
+      213: 5988607813379601872
+    second: LVL1SleepingSPRT_143
+  - first:
+      213: -2250259158633739435
+    second: LVL1SleepingSPRT_144
+  - first:
+      213: -5133465633071917253
+    second: LVL1SleepingSPRT_145
+  - first:
+      213: -3383898390471721506
+    second: LVL1SleepingSPRT_146
+  - first:
+      213: 824257650445343046
+    second: LVL1SleepingSPRT_147
+  - first:
+      213: -4490214494274047955
+    second: LVL1SleepingSPRT_148
+  - first:
+      213: 2062503900681145515
+    second: LVL1SleepingSPRT_149
+  - first:
+      213: -7954800787943989103
+    second: LVL1SleepingSPRT_150
+  - first:
+      213: 3040930881461829718
+    second: LVL1SleepingSPRT_151
+  - first:
+      213: -828167364926602143
+    second: LVL1SleepingSPRT_152
+  - first:
+      213: 7304431910851983839
+    second: LVL1SleepingSPRT_153
+  - first:
+      213: 8653762005234200254
+    second: LVL1SleepingSPRT_154
+  - first:
+      213: -8287685026982226092
+    second: LVL1SleepingSPRT_155
+  - first:
+      213: 6715525745069244839
+    second: LVL1SleepingSPRT_156
+  - first:
+      213: 2706392454208722489
+    second: LVL1SleepingSPRT_157
+  - first:
+      213: -3933419486497892512
+    second: LVL1SleepingSPRT_158
+  - first:
+      213: -2874190433221109472
+    second: LVL1SleepingSPRT_159
+  - first:
+      213: -2999834444504629363
+    second: LVL1SleepingSPRT_160
+  - first:
+      213: -6344432787326915897
+    second: LVL1SleepingSPRT_161
+  - first:
+      213: -8801849372003279563
+    second: LVL1SleepingSPRT_162
+  - first:
+      213: 7279621852802925556
+    second: LVL1SleepingSPRT_163
+  - first:
+      213: 1804917937493190654
+    second: LVL1SleepingSPRT_164
+  - first:
+      213: 7329903516291469775
+    second: LVL1SleepingSPRT_165
+  - first:
+      213: 4381559153484592940
+    second: LVL1SleepingSPRT_166
+  - first:
+      213: 6851214114267661261
+    second: LVL1SleepingSPRT_167
+  - first:
+      213: -1611537040009565001
+    second: LVL1SleepingSPRT_168
+  - first:
+      213: 6544974321586100133
+    second: LVL1SleepingSPRT_169
+  - first:
+      213: -6216619674894465884
+    second: LVL1SleepingSPRT_170
+  - first:
+      213: 1303894733633323837
+    second: LVL1SleepingSPRT_171
+  - first:
+      213: 6735990252180526622
+    second: LVL1SleepingSPRT_172
+  - first:
+      213: -3905542962423552594
+    second: LVL1SleepingSPRT_173
+  - first:
+      213: 4751651547810641641
+    second: LVL1SleepingSPRT_174
+  - first:
+      213: 6382033963593206231
+    second: LVL1SleepingSPRT_175
+  - first:
+      213: 8821997594034051070
+    second: LVL1SleepingSPRT_176
+  - first:
+      213: -6555896753331263711
+    second: LVL1SleepingSPRT_177
+  - first:
+      213: 3868077910649099609
+    second: LVL1SleepingSPRT_178
+  - first:
+      213: -1077765244421380094
+    second: LVL1SleepingSPRT_179
+  - first:
+      213: 7860081114610445959
+    second: LVL1SleepingSPRT_180
+  - first:
+      213: -328624972443613987
+    second: LVL1SleepingSPRT_181
+  - first:
+      213: 2622554647239440032
+    second: LVL1SleepingSPRT_182
+  - first:
+      213: 332445851651323156
+    second: LVL1SleepingSPRT_183
+  - first:
+      213: 7669351567403780397
+    second: LVL1SleepingSPRT_184
+  - first:
+      213: -8837672199567337431
+    second: LVL1SleepingSPRT_185
+  - first:
+      213: 1884353936558943411
+    second: LVL1SleepingSPRT_186
+  - first:
+      213: -4674325653980141136
+    second: LVL1SleepingSPRT_187
+  - first:
+      213: 152920330353329177
+    second: LVL1SleepingSPRT_188
+  - first:
+      213: 2743433666384278227
+    second: LVL1SleepingSPRT_189
+  - first:
+      213: 8478476403144621288
+    second: LVL1SleepingSPRT_190
+  - first:
+      213: 5356991911218122712
+    second: LVL1SleepingSPRT_191
+  - first:
+      213: -2765637740509482988
+    second: LVL1SleepingSPRT_192
+  - first:
+      213: -4325253040599282342
+    second: LVL1SleepingSPRT_193
+  - first:
+      213: -785778759554426415
+    second: LVL1SleepingSPRT_194
+  - first:
+      213: -1194306069308460375
+    second: LVL1SleepingSPRT_195
+  - first:
+      213: 1775352760583176958
+    second: LVL1SleepingSPRT_196
+  - first:
+      213: -4257662275885631335
+    second: LVL1SleepingSPRT_197
+  - first:
+      213: -6640917828523616128
+    second: LVL1SleepingSPRT_198
+  - first:
+      213: 549660635980632982
+    second: LVL1SleepingSPRT_199
+  - first:
+      213: -8395002596345698636
+    second: LVL1SleepingSPRT_200
+  - first:
+      213: -4483639289686918858
+    second: LVL1SleepingSPRT_201
+  - first:
+      213: -933748121545979294
+    second: LVL1SleepingSPRT_202
+  - first:
+      213: -6022276258495406077
+    second: LVL1SleepingSPRT_203
+  - first:
+      213: 553199913329050767
+    second: LVL1SleepingSPRT_204
+  - first:
+      213: -1701724634440113825
+    second: LVL1SleepingSPRT_205
+  - first:
+      213: 1215873119764945068
+    second: LVL1SleepingSPRT_206
+  - first:
+      213: -8840295637473234015
+    second: LVL1SleepingSPRT_207
+  - first:
+      213: -7904286383084472168
+    second: LVL1SleepingSPRT_208
+  - first:
+      213: -4220398672456004218
+    second: LVL1SleepingSPRT_209
+  - first:
+      213: -9037896088436724416
+    second: LVL1SleepingSPRT_210
+  - first:
+      213: -3547219398131218415
+    second: LVL1SleepingSPRT_211
+  - first:
+      213: -586354878616932908
+    second: LVL1SleepingSPRT_212
+  - first:
+      213: -5966726977271610509
+    second: LVL1SleepingSPRT_213
+  - first:
+      213: -7854498144744869618
+    second: LVL1SleepingSPRT_214
+  - first:
+      213: -3044422969039184187
+    second: LVL1SleepingSPRT_215
+  - first:
+      213: -1585603386118942415
+    second: LVL1SleepingSPRT_216
+  - first:
+      213: 552959377777316508
+    second: LVL1SleepingSPRT_217
+  - first:
+      213: -5086796344505966940
+    second: LVL1SleepingSPRT_218
+  - first:
+      213: 819866751826644592
+    second: LVL1SleepingSPRT_219
+  - first:
+      213: -585430241569722554
+    second: LVL1SleepingSPRT_220
+  - first:
+      213: 3303108706519620084
+    second: LVL1SleepingSPRT_221
+  - first:
+      213: 127518262843749663
+    second: LVL1SleepingSPRT_222
+  - first:
+      213: -6973593885982297248
+    second: LVL1SleepingSPRT_223
+  - first:
+      213: -2121330164751868999
+    second: LVL1SleepingSPRT_224
+  - first:
+      213: 8803621936872264962
+    second: LVL1SleepingSPRT_225
+  - first:
+      213: 2693382197219576079
+    second: LVL1SleepingSPRT_226
+  - first:
+      213: 4251861428373130935
+    second: LVL1SleepingSPRT_227
+  - first:
+      213: 7480187503833384096
+    second: LVL1SleepingSPRT_228
+  - first:
+      213: -1531289112698621188
+    second: LVL1SleepingSPRT_229
+  - first:
+      213: -1487918933628796244
+    second: LVL1SleepingSPRT_230
+  - first:
+      213: -6674710902454402352
+    second: LVL1SleepingSPRT_231
+  - first:
+      213: -4415341000955944683
+    second: LVL1SleepingSPRT_232
+  - first:
+      213: 1933995106848147457
+    second: LVL1SleepingSPRT_233
+  - first:
+      213: 2166159304128067692
+    second: LVL1SleepingSPRT_234
+  - first:
+      213: -3012624599734695129
+    second: LVL1SleepingSPRT_235
+  - first:
+      213: 4692981995349680910
+    second: LVL1SleepingSPRT_236
+  - first:
+      213: 4997769554285565237
+    second: LVL1SleepingSPRT_237
+  - first:
+      213: -1286876472365150257
+    second: LVL1SleepingSPRT_238
+  - first:
+      213: 8196929631848503034
+    second: LVL1SleepingSPRT_239
+  - first:
+      213: -7469399310429962254
+    second: LVL1SleepingSPRT_240
+  - first:
+      213: 5336527567537902589
+    second: LVL1SleepingSPRT_241
+  - first:
+      213: 5179893087058677637
+    second: LVL1SleepingSPRT_242
+  - first:
+      213: -6548206697444178789
+    second: LVL1SleepingSPRT_243
+  - first:
+      213: 4005820426531603857
+    second: LVL1SleepingSPRT_244
+  - first:
+      213: -1634422872655896967
+    second: LVL1SleepingSPRT_245
+  - first:
+      213: -7802457046280015356
+    second: LVL1SleepingSPRT_246
+  - first:
+      213: 3005507591599375164
+    second: LVL1SleepingSPRT_247
+  - first:
+      213: 4603273991508885898
+    second: LVL1SleepingSPRT_248
+  - first:
+      213: -6035399261318102433
+    second: LVL1SleepingSPRT_249
+  - first:
+      213: 1321729473871530855
+    second: LVL1SleepingSPRT_250
+  - first:
+      213: 3426450105346295392
+    second: LVL1SleepingSPRT_251
+  - first:
+      213: 2328998762742926110
+    second: LVL1SleepingSPRT_252
+  - first:
+      213: 6644751528367350850
+    second: LVL1SleepingSPRT_253
+  - first:
+      213: -7316300388761336683
+    second: LVL1SleepingSPRT_254
+  - first:
+      213: 3696913415950226861
+    second: LVL1SleepingSPRT_255
+  - first:
+      213: -2087565983796132875
+    second: LVL1SleepingSPRT_256
+  - first:
+      213: -5118982179193123255
+    second: LVL1SleepingSPRT_257
+  - first:
+      213: -597607646683787186
+    second: LVL1SleepingSPRT_258
+  - first:
+      213: -4936303557000858870
+    second: LVL1SleepingSPRT_259
+  - first:
+      213: 6814286892264819517
+    second: LVL1SleepingSPRT_260
+  - first:
+      213: -3940863872390824534
+    second: LVL1SleepingSPRT_261
+  - first:
+      213: 6373690015817949694
+    second: LVL1SleepingSPRT_262
+  - first:
+      213: 6359933008910965633
+    second: LVL1SleepingSPRT_263
+  - first:
+      213: 3050669508864233872
+    second: LVL1SleepingSPRT_264
+  - first:
+      213: 7166161186909445944
+    second: LVL1SleepingSPRT_265
+  - first:
+      213: 4354286106578378826
+    second: LVL1SleepingSPRT_266
+  - first:
+      213: -4710578470870035667
+    second: LVL1SleepingSPRT_267
+  - first:
+      213: -8316991431467851511
+    second: LVL1SleepingSPRT_268
+  - first:
+      213: -8685997124607374391
+    second: LVL1SleepingSPRT_269
+  - first:
+      213: -6032341385154359130
+    second: LVL1SleepingSPRT_270
+  - first:
+      213: -6556862863415482003
+    second: LVL1SleepingSPRT_271
+  - first:
+      213: -4124143469363195397
+    second: LVL1SleepingSPRT_272
+  - first:
+      213: 1689884842809267806
+    second: LVL1SleepingSPRT_273
+  - first:
+      213: 1004286713740825174
+    second: LVL1SleepingSPRT_274
+  - first:
+      213: -5466748713430629492
+    second: LVL1SleepingSPRT_275
+  - first:
+      213: -7513650606149716856
+    second: LVL1SleepingSPRT_276
+  - first:
+      213: -531765161507392153
+    second: LVL1SleepingSPRT_277
+  - first:
+      213: -4185840337785304758
+    second: LVL1SleepingSPRT_278
+  - first:
+      213: 2677202025191717568
+    second: LVL1SleepingSPRT_279
+  - first:
+      213: 8936449764549008609
+    second: LVL1SleepingSPRT_280
+  - first:
+      213: -9071863412666344970
+    second: LVL1SleepingSPRT_281
+  - first:
+      213: 1675017884118548120
+    second: LVL1SleepingSPRT_282
+  - first:
+      213: -3649584059336910954
+    second: LVL1SleepingSPRT_283
+  - first:
+      213: -7878234823689364033
+    second: LVL1SleepingSPRT_284
+  - first:
+      213: 5913607567190657157
+    second: LVL1SleepingSPRT_285
+  - first:
+      213: 6576576108674547610
+    second: LVL1SleepingSPRT_286
+  - first:
+      213: 1851992930510501431
+    second: LVL1SleepingSPRT_287
+  - first:
+      213: -633252643638467317
+    second: LVL1SleepingSPRT_288
+  - first:
+      213: -67303836831288758
+    second: LVL1SleepingSPRT_289
+  - first:
+      213: 5778083075265084799
+    second: LVL1SleepingSPRT_290
+  - first:
+      213: -7719978825415794792
+    second: LVL1SleepingSPRT_291
+  - first:
+      213: 849189452326711521
+    second: LVL1SleepingSPRT_292
+  - first:
+      213: -1394278939658372694
+    second: LVL1SleepingSPRT_293
+  - first:
+      213: -5557983280150712826
+    second: LVL1SleepingSPRT_294
+  - first:
+      213: 4361588432904217383
+    second: LVL1SleepingSPRT_295
+  - first:
+      213: 4564137622504952589
+    second: LVL1SleepingSPRT_296
+  - first:
+      213: 6545306473391805752
+    second: LVL1SleepingSPRT_297
+  - first:
+      213: 194531679982974249
+    second: LVL1SleepingSPRT_298
+  - first:
+      213: 6720009538281741819
+    second: LVL1SleepingSPRT_299
+  - first:
+      213: 5701622759483795585
+    second: LVL1SleepingSPRT_300
+  - first:
+      213: -2985232949421860731
+    second: LVL1SleepingSPRT_301
+  - first:
+      213: 7708430498687519644
+    second: LVL1SleepingSPRT_302
+  - first:
+      213: -4878296381707528648
+    second: LVL1SleepingSPRT_303
+  - first:
+      213: 5654110196768538053
+    second: LVL1SleepingSPRT_304
+  - first:
+      213: 5465196778447186864
+    second: LVL1SleepingSPRT_305
+  - first:
+      213: -8360032353901167018
+    second: LVL1SleepingSPRT_306
+  - first:
+      213: -3098771385247840905
+    second: LVL1SleepingSPRT_307
+  - first:
+      213: -442736113141633037
+    second: LVL1SleepingSPRT_308
+  - first:
+      213: 1611307966301010118
+    second: LVL1SleepingSPRT_309
+  - first:
+      213: -1344888141635442531
+    second: LVL1SleepingSPRT_310
+  - first:
+      213: 6712487950256446538
+    second: LVL1SleepingSPRT_311
+  - first:
+      213: -5073217389856013862
+    second: LVL1SleepingSPRT_312
+  - first:
+      213: -5987011424071320468
+    second: LVL1SleepingSPRT_313
+  - first:
+      213: 1648331707154275058
+    second: LVL1SleepingSPRT_314
+  - first:
+      213: 1319315941565003771
+    second: LVL1SleepingSPRT_315
+  - first:
+      213: -7396042686678891562
+    second: LVL1SleepingSPRT_316
+  - first:
+      213: 3216679454856988231
+    second: LVL1SleepingSPRT_317
+  - first:
+      213: -5890923411759964781
+    second: LVL1SleepingSPRT_318
+  - first:
+      213: -7376068660697396302
+    second: LVL1SleepingSPRT_319
+  - first:
+      213: -1595496826132283309
+    second: LVL1SleepingSPRT_320
+  - first:
+      213: -2479481810267667220
+    second: LVL1SleepingSPRT_321
+  - first:
+      213: 332286814213323894
+    second: LVL1SleepingSPRT_322
+  - first:
+      213: 4562088333319508932
+    second: LVL1SleepingSPRT_323
+  - first:
+      213: -1408457698196918264
+    second: LVL1SleepingSPRT_324
+  - first:
+      213: -2969769100125618689
+    second: LVL1SleepingSPRT_325
+  - first:
+      213: 4404922462282969499
+    second: LVL1SleepingSPRT_326
+  - first:
+      213: -2050782241191384589
+    second: LVL1SleepingSPRT_327
+  - first:
+      213: 8521184322161912793
+    second: LVL1SleepingSPRT_328
+  - first:
+      213: 7902134903939070026
+    second: LVL1SleepingSPRT_329
+  - first:
+      213: 17683288782943603
+    second: LVL1SleepingSPRT_330
+  - first:
+      213: -4618066475485053726
+    second: LVL1SleepingSPRT_331
+  - first:
+      213: 4492313394563514194
+    second: LVL1SleepingSPRT_332
+  - first:
+      213: -8380279883473731438
+    second: LVL1SleepingSPRT_333
+  - first:
+      213: -264565976433078052
+    second: LVL1SleepingSPRT_334
+  - first:
+      213: 901739492143667996
+    second: LVL1SleepingSPRT_335
+  - first:
+      213: 8177164930940390216
+    second: LVL1SleepingSPRT_336
+  - first:
+      213: -6376699525077952244
+    second: LVL1SleepingSPRT_337
+  - first:
+      213: 4897874352222582134
+    second: LVL1SleepingSPRT_338
+  - first:
+      213: -6987658063210918531
+    second: LVL1SleepingSPRT_339
+  - first:
+      213: 1833322874237824727
+    second: LVL1SleepingSPRT_340
+  - first:
+      213: 6042488977810242903
+    second: LVL1SleepingSPRT_341
+  - first:
+      213: 7031819820238958272
+    second: LVL1SleepingSPRT_342
+  - first:
+      213: -5164989123030238541
+    second: LVL1SleepingSPRT_343
+  - first:
+      213: -4137379541733684747
+    second: LVL1SleepingSPRT_344
+  - first:
+      213: -4697419624129919078
+    second: LVL1SleepingSPRT_345
+  - first:
+      213: -4225452367057200450
+    second: LVL1SleepingSPRT_346
+  - first:
+      213: 2201314195547415490
+    second: LVL1SleepingSPRT_347
+  - first:
+      213: -1200021396896910108
+    second: LVL1SleepingSPRT_348
+  - first:
+      213: 3806906233073671711
+    second: LVL1SleepingSPRT_349
+  - first:
+      213: 7506326889881162918
+    second: LVL1SleepingSPRT_350
+  - first:
+      213: -3277424308738607359
+    second: LVL1SleepingSPRT_351
+  - first:
+      213: -1254390053281746795
+    second: LVL1SleepingSPRT_352
+  - first:
+      213: 6480353284660835740
+    second: LVL1SleepingSPRT_353
+  - first:
+      213: 1076944890878626519
+    second: LVL1SleepingSPRT_354
+  - first:
+      213: -8798841663861265434
+    second: LVL1SleepingSPRT_355
+  - first:
+      213: 3600257491145469576
+    second: LVL1SleepingSPRT_356
+  - first:
+      213: -5842370961137599284
+    second: LVL1SleepingSPRT_357
+  - first:
+      213: 7857731039241456427
+    second: LVL1SleepingSPRT_358
+  - first:
+      213: -7866154691516272151
+    second: LVL1SleepingSPRT_359
+  - first:
+      213: -6481643584055071849
+    second: LVL1SleepingSPRT_360
+  - first:
+      213: 2795101609695437058
+    second: LVL1SleepingSPRT_361
+  - first:
+      213: -6288455940806708446
+    second: LVL1SleepingSPRT_362
+  - first:
+      213: -1421461614016087821
+    second: LVL1SleepingSPRT_363
+  - first:
+      213: 4560069804271381707
+    second: LVL1SleepingSPRT_364
+  - first:
+      213: 8365223262532163894
+    second: LVL1SleepingSPRT_365
+  - first:
+      213: 4339929165782782861
+    second: LVL1SleepingSPRT_366
+  - first:
+      213: -5841506874968052135
+    second: LVL1SleepingSPRT_367
+  - first:
+      213: 914281680822833973
+    second: LVL1SleepingSPRT_368
+  - first:
+      213: 2869067845733498634
+    second: LVL1SleepingSPRT_369
+  - first:
+      213: 556607158978490932
+    second: LVL1SleepingSPRT_370
+  - first:
+      213: -5772806125894487553
+    second: LVL1SleepingSPRT_371
+  - first:
+      213: 7849336592371253174
+    second: LVL1SleepingSPRT_372
+  - first:
+      213: 6382382864825455941
+    second: LVL1SleepingSPRT_373
+  - first:
+      213: -7494018854241115325
+    second: LVL1SleepingSPRT_374
+  - first:
+      213: 2287026855514108083
+    second: LVL1SleepingSPRT_375
+  - first:
+      213: -2848529415648959222
+    second: LVL1SleepingSPRT_376
+  - first:
+      213: -1149096631942388398
+    second: LVL1SleepingSPRT_377
+  - first:
+      213: 748908711300745691
+    second: LVL1SleepingSPRT_378
+  - first:
+      213: -7663843655523742545
+    second: LVL1SleepingSPRT_379
+  - first:
+      213: 6471319840882019140
+    second: LVL1SleepingSPRT_380
+  - first:
+      213: -2920226966493316297
+    second: LVL1SleepingSPRT_381
+  - first:
+      213: 3276640672473772781
+    second: LVL1SleepingSPRT_382
+  - first:
+      213: 5145371032930356950
+    second: LVL1SleepingSPRT_383
+  - first:
+      213: 2091355737056229104
+    second: LVL1SleepingSPRT_384
+  - first:
+      213: -3174830046487744400
+    second: LVL1SleepingSPRT_385
+  - first:
+      213: -6743605171565779241
+    second: LVL1SleepingSPRT_386
+  - first:
+      213: -3674752839776306389
+    second: LVL1SleepingSPRT_387
+  - first:
+      213: -1996152569021571099
+    second: LVL1SleepingSPRT_388
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 8704
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55e0d295367aa3e20800000000000000
+      internalID: 3331158919533629013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 8704
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38480850fdb3121b0800000000000000
+      internalID: -5683195425708800893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 8704
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ef06930244ce6f0800000000000000
+      internalID: -654072940683264410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 8704
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c93323636c6bd6690800000000000000
+      internalID: -7607223233129860196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 8704
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4238e1d7aefb5530800000000000000
+      internalID: 3844946703625499213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 8704
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36e1ed2925be6a380800000000000000
+      internalID: -8960215668723147165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 8192
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e75d6adc5c5ad030800000000000000
+      internalID: 3520227612614809575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_7
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 8192
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c06494f033341f5e0800000000000000
+      internalID: -1877645683057932788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_8
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 8192
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea7aa4dae35e6fc60800000000000000
+      internalID: 7851715057725122478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_9
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 8192
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cd4eb320b9e8ac50800000000000000
+      internalID: 6676843390299950534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_10
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 8192
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 247def3c3c17dcbd0800000000000000
+      internalID: -2608303523556829374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_11
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 8192
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18fe6f4868d479220800000000000000
+      internalID: 2492546158924590977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 7680
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53a16c406f5ecbf50800000000000000
+      internalID: 6898641574029564469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 7680
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7710d6e3439a3fcc0800000000000000
+      internalID: -3678410428780838537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 7680
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 749f2c6965951b390800000000000000
+      internalID: -7804358450824939193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 7680
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71d9254ada2639a70800000000000000
+      internalID: 8832511792129416471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_16
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 7680
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61231c4fbf842eda0800000000000000
+      internalID: -5917086713431117290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_17
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 7680
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd4c3482a689c5d0800000000000000
+      internalID: -3041752040750690866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 7168
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aec0646a9077110f0800000000000000
+      internalID: -1148005546674746134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_19
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 7168
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72eecfd231afd5350800000000000000
+      internalID: 6007232438264983079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_20
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 7168
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60e5c2a512e661b10800000000000000
+      internalID: 1951868578037521926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_21
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 7168
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75765fdbfdd068600800000000000000
+      internalID: 470078465722640215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_22
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 7168
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d1c9223c492d6200800000000000000
+      internalID: 174841367773168081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_23
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 7168
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04aee8bfc9d97d9d0800000000000000
+      internalID: -2749555749925492160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 6656
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9e4e71fa9ad495d0800000000000000
+      internalID: -3056577888066318689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_25
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 6656
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbc0fea9f06da5900800000000000000
+      internalID: 674086456757521595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_26
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 6656
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e5f0093e08c7980800000000000000
+      internalID: -8539809078538445209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_27
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 6656
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97a1b6d312ac02710800000000000000
+      internalID: 1666554106240244345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_28
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 6656
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 469fddb18c84ba970800000000000000
+      internalID: 8767181123904993636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_29
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 6656
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: defad92f99cd59230800000000000000
+      internalID: 3645062027184812013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 6144
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe866d7b4a6419de0800000000000000
+      internalID: -1328202741824722705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_31
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 6144
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 651b25800c62d7ad0800000000000000
+      internalID: -2702961595137216170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_32
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 6144
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cadaf95ffa05b4f40800000000000000
+      internalID: 5713749268919987628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_33
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 6144
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d360ade6e9e678d0800000000000000
+      internalID: -2848832536226798633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_34
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 6144
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bd5d44556f9e7a20800000000000000
+      internalID: 3062060054213385650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_35
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 6144
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 624bfa3be3e7b6890800000000000000
+      internalID: -7463733149668756442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 5632
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0acac86442a68ffb0800000000000000
+      internalID: -4613821114206081888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_37
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 5632
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f3ac353a66569120800000000000000
+      internalID: 2420216863917908982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_38
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 5632
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f34313cec5d6dcc0800000000000000
+      internalID: -3686524160943373321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_39
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 5632
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfd9ff4ca2802d450800000000000000
+      internalID: 6111956624081919483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_40
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 5632
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7865036d1ccbaab70800000000000000
+      internalID: 8911142353414149767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_41
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 5632
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79b9d596bcddbb180800000000000000
+      internalID: -9098434756456113257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 5120
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 967edf26f92ecbc00800000000000000
+      internalID: 917857598265223017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_43
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 5120
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9806a10ec1ba50900800000000000000
+      internalID: 650113861732163721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_44
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 5120
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e02ad5c3d5518b50800000000000000
+      internalID: 6593645697492984035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_45
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 5120
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6adc64902d299530800000000000000
+      internalID: 3862167773399276140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_46
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 5120
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45daef07605337360800000000000000
+      internalID: 7166129733858405716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_47
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 5120
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af59a198be01770c0800000000000000
+      internalID: -4578171892395239942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4608
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9503c435caa52dc90800000000000000
+      internalID: -7146549962505179047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_49
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 4608
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1435caecbaba7e070800000000000000
+      internalID: 8135660006263247681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_50
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 4608
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc2ce5f8817dd0a0800000000000000
+      internalID: -6855198224732640073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_51
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 4608
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aa0a6d610b4cc7e0800000000000000
+      internalID: -1743936486196507997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_52
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 4608
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f188127d06c1580800000000000000
+      internalID: -8855096290220433598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_53
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 4608
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e73a84277776dba0800000000000000
+      internalID: -6064528494609942559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_54
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4096
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f5a7dd909f918750800000000000000
+      internalID: 6305496396767667699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_55
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 4096
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f8576c7e9da14e60800000000000000
+      internalID: 7944822113861851383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_56
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 4096
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96465933e9709fd80800000000000000
+      internalID: -8216527669109103511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_57
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 4096
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110e8efe1fcc28270800000000000000
+      internalID: 8251382806780370961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_58
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 4096
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7982bcf45d8f0740800000000000000
+      internalID: 5120466697499871611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_59
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 4096
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7dbf5dc2008c0f70800000000000000
+      internalID: 9154832892061269375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d753b399a9c5de660800000000000000
+      internalID: 7416685980414588285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_61
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b5944cba65d5820800000000000000
+      internalID: 2908576230083746606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_62
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 758e7598f0f3badc0800000000000000
+      internalID: -3626735738955503529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_63
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39c1974d84bf59900800000000000000
+      internalID: 690734408092163219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_64
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c419dd889ba44f0800000000000000
+      internalID: -843657982694568891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_65
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66565e04182b9a070800000000000000
+      internalID: 8118216071521330534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_66
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fec46dc6f66e0fb0800000000000000
+      internalID: -4679689752597442823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_67
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01b429db8f1e66e50800000000000000
+      internalID: 6802372745638333200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_68
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f0c4ba4918246f90800000000000000
+      internalID: -6961395034915290887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_69
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c10b736cf119d50800000000000000
+      internalID: 6742205053348617300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_70
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab9876cba388f0e0800000000000000
+      internalID: -2235892441197012056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_71
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 679f1793170fb1d50800000000000000
+      internalID: 6709220438984227190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_72
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66153a284b935efb0800000000000000
+      internalID: -4619222395349937818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_73
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc4c9b6b30d91240800000000000000
+      internalID: 4763067034548063443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_74
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e0462c4837c24c90800000000000000
+      internalID: -7186963010720218909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_75
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 457518ac5abea34a0800000000000000
+      internalID: -6612714005540546732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_76
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f66bde7107ddf0170800000000000000
+      internalID: 8146973724444046959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_77
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f2ad658476b0670800000000000000
+      internalID: 8506005881611759466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_78
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd0d78d9b243890b0800000000000000
+      internalID: -5721765964643053347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_79
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 266910855e4202010800000000000000
+      internalID: 1161969271304197730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_80
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c78883a01c4e5290800000000000000
+      internalID: -7899793062014449726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_81
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f19c9e60ce01f4be0800000000000000
+      internalID: -1490954345722033889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_82
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 150cb4f53b5138330800000000000000
+      internalID: 3711834378025549905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_83
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 759a4979864042240800000000000000
+      internalID: 4765939152931039575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_84
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1f26c37e9b6d6770800000000000000
+      internalID: 8605652791266258719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_85
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6903503fdfbab0ff0800000000000000
+      internalID: -68772262101831530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_86
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24fdc7304508d3ab0800000000000000
+      internalID: -5026720510751482046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_87
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 851d96884463a7e60800000000000000
+      internalID: 7960734959305085272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_88
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33338b8ee2c844d00800000000000000
+      internalID: 956043154010157875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_89
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee32053c5caaa2220800000000000000
+      internalID: 2461967912673485806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_90
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8d8ef3336a3a6e00800000000000000
+      internalID: 1038706861810814349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_91
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 119f73f58808ba340800000000000000
+      internalID: 4876132344760105233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_92
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad2896702b7ea600800000000000000
+      internalID: 481457589534076322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_93
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30609a4905ec6e760800000000000000
+      internalID: 7486898276036838915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_94
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca76755939b553bd0800000000000000
+      internalID: -2651112116213815380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_95
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 591356a46b2b0ae20800000000000000
+      internalID: 3359881818020327829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_96
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c47c7c3b26389040800000000000000
+      internalID: 4654529774213690565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_97
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b960dab877b2dda70800000000000000
+      internalID: 8853280234924738203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_98
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3d421a999a55e1c0800000000000000
+      internalID: -4475071038961332931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_99
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace7b80f6843034b0800000000000000
+      internalID: -5462808593834475830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_100
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8410b66ebe363100800000000000000
+      internalID: 87326230267827342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_101
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60e9e3e32307acfc0800000000000000
+      internalID: -3473840801467949562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_102
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e7dfce8c7600a670800000000000000
+      internalID: 8547839224790898662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_103
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2770b10cf89a61d0800000000000000
+      internalID: -3356702364123760854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_104
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 015cb4020f8670090800000000000000
+      internalID: -8068364826867677936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_105
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84dcb4d45c2619f90800000000000000
+      internalID: -6948664150511071928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_106
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9fe6bea06e019790800000000000000
+      internalID: -7525217693948514404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL1SleepingSPRT_107
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7cf729e0a922ad70800000000000000
+      internalID: 9052843972051336318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3ff8821c2392db941894947ac330229b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":512.0,"y":512.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      LVL1SleepingSPRT_0: 3331158919533629013
+      LVL1SleepingSPRT_1: -5683195425708800893
+      LVL1SleepingSPRT_10: -2608303523556829374
+      LVL1SleepingSPRT_100: 87326230267827342
+      LVL1SleepingSPRT_101: -3473840801467949562
+      LVL1SleepingSPRT_102: 8547839224790898662
+      LVL1SleepingSPRT_103: -3356702364123760854
+      LVL1SleepingSPRT_104: -8068364826867677936
+      LVL1SleepingSPRT_105: -6948664150511071928
+      LVL1SleepingSPRT_106: -7525217693948514404
+      LVL1SleepingSPRT_107: 9052843972051336318
+      LVL1SleepingSPRT_11: 2492546158924590977
+      LVL1SleepingSPRT_12: 6898641574029564469
+      LVL1SleepingSPRT_13: -3678410428780838537
+      LVL1SleepingSPRT_14: -7804358450824939193
+      LVL1SleepingSPRT_15: 8832511792129416471
+      LVL1SleepingSPRT_16: -5917086713431117290
+      LVL1SleepingSPRT_17: -3041752040750690866
+      LVL1SleepingSPRT_18: -1148005546674746134
+      LVL1SleepingSPRT_19: 6007232438264983079
+      LVL1SleepingSPRT_2: -654072940683264410
+      LVL1SleepingSPRT_20: 1951868578037521926
+      LVL1SleepingSPRT_21: 470078465722640215
+      LVL1SleepingSPRT_22: 174841367773168081
+      LVL1SleepingSPRT_23: -2749555749925492160
+      LVL1SleepingSPRT_24: -3056577888066318689
+      LVL1SleepingSPRT_25: 674086456757521595
+      LVL1SleepingSPRT_26: -8539809078538445209
+      LVL1SleepingSPRT_27: 1666554106240244345
+      LVL1SleepingSPRT_28: 8767181123904993636
+      LVL1SleepingSPRT_29: 3645062027184812013
+      LVL1SleepingSPRT_3: -7607223233129860196
+      LVL1SleepingSPRT_30: -1328202741824722705
+      LVL1SleepingSPRT_31: -2702961595137216170
+      LVL1SleepingSPRT_32: 5713749268919987628
+      LVL1SleepingSPRT_33: -2848832536226798633
+      LVL1SleepingSPRT_34: 3062060054213385650
+      LVL1SleepingSPRT_35: -7463733149668756442
+      LVL1SleepingSPRT_36: -4613821114206081888
+      LVL1SleepingSPRT_37: 2420216863917908982
+      LVL1SleepingSPRT_38: -3686524160943373321
+      LVL1SleepingSPRT_39: 6111956624081919483
+      LVL1SleepingSPRT_4: 3844946703625499213
+      LVL1SleepingSPRT_40: 8911142353414149767
+      LVL1SleepingSPRT_41: -9098434756456113257
+      LVL1SleepingSPRT_42: 917857598265223017
+      LVL1SleepingSPRT_43: 650113861732163721
+      LVL1SleepingSPRT_44: 6593645697492984035
+      LVL1SleepingSPRT_45: 3862167773399276140
+      LVL1SleepingSPRT_46: 7166129733858405716
+      LVL1SleepingSPRT_47: -4578171892395239942
+      LVL1SleepingSPRT_48: -7146549962505179047
+      LVL1SleepingSPRT_49: 8135660006263247681
+      LVL1SleepingSPRT_5: -8960215668723147165
+      LVL1SleepingSPRT_50: -6855198224732640073
+      LVL1SleepingSPRT_51: -1743936486196507997
+      LVL1SleepingSPRT_52: -8855096290220433598
+      LVL1SleepingSPRT_53: -6064528494609942559
+      LVL1SleepingSPRT_54: 6305496396767667699
+      LVL1SleepingSPRT_55: 7944822113861851383
+      LVL1SleepingSPRT_56: -8216527669109103511
+      LVL1SleepingSPRT_57: 8251382806780370961
+      LVL1SleepingSPRT_58: 5120466697499871611
+      LVL1SleepingSPRT_59: 9154832892061269375
+      LVL1SleepingSPRT_6: 3520227612614809575
+      LVL1SleepingSPRT_60: 7416685980414588285
+      LVL1SleepingSPRT_61: 2908576230083746606
+      LVL1SleepingSPRT_62: -3626735738955503529
+      LVL1SleepingSPRT_63: 690734408092163219
+      LVL1SleepingSPRT_64: -843657982694568891
+      LVL1SleepingSPRT_65: 8118216071521330534
+      LVL1SleepingSPRT_66: -4679689752597442823
+      LVL1SleepingSPRT_67: 6802372745638333200
+      LVL1SleepingSPRT_68: -6961395034915290887
+      LVL1SleepingSPRT_69: 6742205053348617300
+      LVL1SleepingSPRT_7: -1877645683057932788
+      LVL1SleepingSPRT_70: -2235892441197012056
+      LVL1SleepingSPRT_71: 6709220438984227190
+      LVL1SleepingSPRT_72: -4619222395349937818
+      LVL1SleepingSPRT_73: 4763067034548063443
+      LVL1SleepingSPRT_74: -7186963010720218909
+      LVL1SleepingSPRT_75: -6612714005540546732
+      LVL1SleepingSPRT_76: 8146973724444046959
+      LVL1SleepingSPRT_77: 8506005881611759466
+      LVL1SleepingSPRT_78: -5721765964643053347
+      LVL1SleepingSPRT_79: 1161969271304197730
+      LVL1SleepingSPRT_8: 7851715057725122478
+      LVL1SleepingSPRT_80: -7899793062014449726
+      LVL1SleepingSPRT_81: -1490954345722033889
+      LVL1SleepingSPRT_82: 3711834378025549905
+      LVL1SleepingSPRT_83: 4765939152931039575
+      LVL1SleepingSPRT_84: 8605652791266258719
+      LVL1SleepingSPRT_85: -68772262101831530
+      LVL1SleepingSPRT_86: -5026720510751482046
+      LVL1SleepingSPRT_87: 7960734959305085272
+      LVL1SleepingSPRT_88: 956043154010157875
+      LVL1SleepingSPRT_89: 2461967912673485806
+      LVL1SleepingSPRT_9: 6676843390299950534
+      LVL1SleepingSPRT_90: 1038706861810814349
+      LVL1SleepingSPRT_91: 4876132344760105233
+      LVL1SleepingSPRT_92: 481457589534076322
+      LVL1SleepingSPRT_93: 7486898276036838915
+      LVL1SleepingSPRT_94: -2651112116213815380
+      LVL1SleepingSPRT_95: 3359881818020327829
+      LVL1SleepingSPRT_96: 4654529774213690565
+      LVL1SleepingSPRT_97: 8853280234924738203
+      LVL1SleepingSPRT_98: -4475071038961332931
+      LVL1SleepingSPRT_99: -5462808593834475830
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,2443 @@
+fileFormatVersion: 2
+guid: 165c6676288d83940b3f94da04e9ee7a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1799106583444670916
+    second: LVL2ReactionSPRT_0
+  - first:
+      213: 4683216687915235988
+    second: LVL2ReactionSPRT_1
+  - first:
+      213: -4574412797080967496
+    second: LVL2ReactionSPRT_2
+  - first:
+      213: -3334797458727352029
+    second: LVL2ReactionSPRT_3
+  - first:
+      213: 1207720778375233750
+    second: LVL2ReactionSPRT_4
+  - first:
+      213: 2998680594102534226
+    second: LVL2ReactionSPRT_5
+  - first:
+      213: -7438151918976114086
+    second: LVL2ReactionSPRT_6
+  - first:
+      213: 5855648046766436690
+    second: LVL2ReactionSPRT_7
+  - first:
+      213: -4091082876682592241
+    second: LVL2ReactionSPRT_8
+  - first:
+      213: -3919625991452806523
+    second: LVL2ReactionSPRT_9
+  - first:
+      213: 3764108357718884499
+    second: LVL2ReactionSPRT_10
+  - first:
+      213: 1745983978301422758
+    second: LVL2ReactionSPRT_11
+  - first:
+      213: 2689366570202474518
+    second: LVL2ReactionSPRT_12
+  - first:
+      213: -3687168796607649422
+    second: LVL2ReactionSPRT_13
+  - first:
+      213: 7541807490682207813
+    second: LVL2ReactionSPRT_14
+  - first:
+      213: -4856669555640255100
+    second: LVL2ReactionSPRT_15
+  - first:
+      213: -6729066586811253370
+    second: LVL2ReactionSPRT_16
+  - first:
+      213: 2176101539242820287
+    second: LVL2ReactionSPRT_17
+  - first:
+      213: -7995988798200410904
+    second: LVL2ReactionSPRT_18
+  - first:
+      213: 4703703883631708969
+    second: LVL2ReactionSPRT_19
+  - first:
+      213: 6994191866292223171
+    second: LVL2ReactionSPRT_20
+  - first:
+      213: -1575285275686057427
+    second: LVL2ReactionSPRT_21
+  - first:
+      213: -6636137999043036696
+    second: LVL2ReactionSPRT_22
+  - first:
+      213: 8314805217226283005
+    second: LVL2ReactionSPRT_23
+  - first:
+      213: -1722321404218204879
+    second: LVL2ReactionSPRT_24
+  - first:
+      213: -6334155823265749051
+    second: LVL2ReactionSPRT_25
+  - first:
+      213: 1304608438629645776
+    second: LVL2ReactionSPRT_26
+  - first:
+      213: 2360841264917320631
+    second: LVL2ReactionSPRT_27
+  - first:
+      213: -701840163707768588
+    second: LVL2ReactionSPRT_28
+  - first:
+      213: -6402271303987775777
+    second: LVL2ReactionSPRT_29
+  - first:
+      213: -6962996125184029311
+    second: LVL2ReactionSPRT_30
+  - first:
+      213: -3516189511790765222
+    second: LVL2ReactionSPRT_31
+  - first:
+      213: 5348818754581683056
+    second: LVL2ReactionSPRT_32
+  - first:
+      213: -4316881403527912052
+    second: LVL2ReactionSPRT_33
+  - first:
+      213: -2679638775144176810
+    second: LVL2ReactionSPRT_34
+  - first:
+      213: -1252669231865892789
+    second: LVL2ReactionSPRT_35
+  - first:
+      213: -4474685611049496707
+    second: LVL2ReactionSPRT_36
+  - first:
+      213: -7039540028579535379
+    second: LVL2ReactionSPRT_37
+  - first:
+      213: -8020386047989994713
+    second: LVL2ReactionSPRT_38
+  - first:
+      213: -4662017867687322065
+    second: LVL2ReactionSPRT_39
+  - first:
+      213: 6812269017184980262
+    second: LVL2ReactionSPRT_40
+  - first:
+      213: -6743967432570331839
+    second: LVL2ReactionSPRT_41
+  - first:
+      213: -8651490595363469837
+    second: LVL2ReactionSPRT_42
+  - first:
+      213: -2115985117901266821
+    second: LVL2ReactionSPRT_43
+  - first:
+      213: -2772598382150048113
+    second: LVL2ReactionSPRT_44
+  - first:
+      213: 1117814115131631314
+    second: LVL2ReactionSPRT_45
+  - first:
+      213: -8066944722962357210
+    second: LVL2ReactionSPRT_46
+  - first:
+      213: -2965863779406259986
+    second: LVL2ReactionSPRT_47
+  - first:
+      213: 6260475801069809826
+    second: LVL2ReactionSPRT_48
+  - first:
+      213: -8705488102150692354
+    second: LVL2ReactionSPRT_49
+  - first:
+      213: -2600317381611286303
+    second: LVL2ReactionSPRT_50
+  - first:
+      213: 3592808284406021022
+    second: LVL2ReactionSPRT_51
+  - first:
+      213: 6165696901301402891
+    second: LVL2ReactionSPRT_52
+  - first:
+      213: 1033004492481523395
+    second: LVL2ReactionSPRT_53
+  - first:
+      213: -3302448915500871530
+    second: LVL2ReactionSPRT_54
+  - first:
+      213: -5597032123607337622
+    second: LVL2ReactionSPRT_55
+  - first:
+      213: 7232037960857309145
+    second: LVL2ReactionSPRT_56
+  - first:
+      213: -8761700374339032899
+    second: LVL2ReactionSPRT_57
+  - first:
+      213: 6615932872435274701
+    second: LVL2ReactionSPRT_58
+  - first:
+      213: -4764305616396890426
+    second: LVL2ReactionSPRT_59
+  - first:
+      213: 3309384430831448184
+    second: LVL2ReactionSPRT_60
+  - first:
+      213: 7649821798566266775
+    second: LVL2ReactionSPRT_61
+  - first:
+      213: -5928306792770404506
+    second: LVL2ReactionSPRT_62
+  - first:
+      213: -3605509333300753477
+    second: LVL2ReactionSPRT_63
+  - first:
+      213: -2949973472186179470
+    second: LVL2ReactionSPRT_64
+  - first:
+      213: -3667737220236632490
+    second: LVL2ReactionSPRT_65
+  - first:
+      213: -8311234498482122211
+    second: LVL2ReactionSPRT_66
+  - first:
+      213: 3271168816918833249
+    second: LVL2ReactionSPRT_67
+  - first:
+      213: -2399327062017876514
+    second: LVL2ReactionSPRT_68
+  - first:
+      213: -3299901951564319372
+    second: LVL2ReactionSPRT_69
+  - first:
+      213: 6402308415068722935
+    second: LVL2ReactionSPRT_70
+  - first:
+      213: 2731132808144107074
+    second: LVL2ReactionSPRT_71
+  - first:
+      213: -4020784066407965746
+    second: LVL2ReactionSPRT_72
+  - first:
+      213: -7162786332221816656
+    second: LVL2ReactionSPRT_73
+  - first:
+      213: -3467488221968789201
+    second: LVL2ReactionSPRT_74
+  - first:
+      213: -7380675347609561922
+    second: LVL2ReactionSPRT_75
+  - first:
+      213: 8595945700981609420
+    second: LVL2ReactionSPRT_76
+  - first:
+      213: 1457022022370513086
+    second: LVL2ReactionSPRT_77
+  - first:
+      213: -9195902552839641196
+    second: LVL2ReactionSPRT_78
+  - first:
+      213: 1460033666377426898
+    second: LVL2ReactionSPRT_79
+  - first:
+      213: -97864919467070006
+    second: LVL2ReactionSPRT_80
+  - first:
+      213: -6395612359086846872
+    second: LVL2ReactionSPRT_81
+  - first:
+      213: 2495358424757997381
+    second: LVL2ReactionSPRT_82
+  - first:
+      213: -5097753426153754154
+    second: LVL2ReactionSPRT_83
+  - first:
+      213: -1682787307604338965
+    second: LVL2ReactionSPRT_84
+  - first:
+      213: -5127814407102164529
+    second: LVL2ReactionSPRT_85
+  - first:
+      213: 7645043703912404295
+    second: LVL2ReactionSPRT_86
+  - first:
+      213: -3849309099532358585
+    second: LVL2ReactionSPRT_87
+  - first:
+      213: 1576183899319033679
+    second: LVL2ReactionSPRT_88
+  - first:
+      213: -3771450100810344657
+    second: LVL2ReactionSPRT_89
+  - first:
+      213: -7078328445122521489
+    second: LVL2ReactionSPRT_90
+  - first:
+      213: 4816272584153392807
+    second: LVL2ReactionSPRT_91
+  - first:
+      213: -2957958948843793519
+    second: LVL2ReactionSPRT_92
+  - first:
+      213: -254967638512584586
+    second: LVL2ReactionSPRT_93
+  - first:
+      213: 6963860428882655614
+    second: LVL2ReactionSPRT_94
+  - first:
+      213: 3439253258808657326
+    second: LVL2ReactionSPRT_95
+  - first:
+      213: -6957353870805378159
+    second: LVL2ReactionSPRT_96
+  - first:
+      213: 1359223976670566844
+    second: LVL2ReactionSPRT_97
+  - first:
+      213: 8579356191757817375
+    second: LVL2ReactionSPRT_98
+  - first:
+      213: -4401295167617184943
+    second: LVL2ReactionSPRT_99
+  - first:
+      213: -3067941431299031525
+    second: LVL2ReactionSPRT_100
+  - first:
+      213: -7770335271217381444
+    second: LVL2ReactionSPRT_101
+  - first:
+      213: 7504056927495791337
+    second: LVL2ReactionSPRT_102
+  - first:
+      213: 72193349438809388
+    second: LVL2ReactionSPRT_103
+  - first:
+      213: -4189189600489815452
+    second: LVL2ReactionSPRT_104
+  - first:
+      213: 3942288762469541389
+    second: LVL2ReactionSPRT_105
+  - first:
+      213: 2600632787556199372
+    second: LVL2ReactionSPRT_106
+  - first:
+      213: 2808368332504621088
+    second: LVL2ReactionSPRT_107
+  - first:
+      213: 5350667217440515000
+    second: LVL2ReactionSPRT_108
+  - first:
+      213: -7565744667160511687
+    second: LVL2ReactionSPRT_109
+  - first:
+      213: -4632679285826070908
+    second: LVL2ReactionSPRT_110
+  - first:
+      213: 8661260416051448305
+    second: LVL2ReactionSPRT_111
+  - first:
+      213: 8061678833888786437
+    second: LVL2ReactionSPRT_112
+  - first:
+      213: -8377836642246836333
+    second: LVL2ReactionSPRT_113
+  - first:
+      213: 3889895372261277934
+    second: LVL2ReactionSPRT_114
+  - first:
+      213: 6074681267737393388
+    second: LVL2ReactionSPRT_115
+  - first:
+      213: 4728934107289355271
+    second: LVL2ReactionSPRT_116
+  - first:
+      213: 3622177832967874827
+    second: LVL2ReactionSPRT_117
+  - first:
+      213: -8235506200662976441
+    second: LVL2ReactionSPRT_118
+  - first:
+      213: -9027323852901969640
+    second: LVL2ReactionSPRT_119
+  - first:
+      213: 1679248662802284834
+    second: LVL2ReactionSPRT_120
+  - first:
+      213: 7868366188065106345
+    second: LVL2ReactionSPRT_121
+  - first:
+      213: -7932013022455424402
+    second: LVL2ReactionSPRT_122
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 7168
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c36b6bc281a4807e0800000000000000
+      internalID: -1799106583444670916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 7168
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49a7e51d3c02ef040800000000000000
+      internalID: 4683216687915235988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 7168
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b6ecfd1ccb6480c0800000000000000
+      internalID: -4574412797080967496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 7168
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3294eaa316b68b1d0800000000000000
+      internalID: -3334797458727352029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 7168
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d00aee26afa2c010800000000000000
+      internalID: 1207720778375233750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 7168
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 250c656dc147d9920800000000000000
+      internalID: 2998680594102534226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 6656
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a52e90c1d3066c890800000000000000
+      internalID: -7438151918976114086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_7
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 6656
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 251393dbfd0734150800000000000000
+      internalID: 5855648046766436690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_8
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 6656
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f00a6a49ccd8937c0800000000000000
+      internalID: -4091082876682592241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_9
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 6656
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58231178de0ba99c0800000000000000
+      internalID: -3919625991452806523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_10
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 6656
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 390c9e5bb9ccc3430800000000000000
+      internalID: 3764108357718884499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_11
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 6656
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6acfd2a7d2bfa3810800000000000000
+      internalID: 1745983978301422758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 6144
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 618aabf85ac825520800000000000000
+      internalID: 2689366570202474518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_13
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 6144
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 279eb43d38b84dcc0800000000000000
+      internalID: -3687168796607649422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 6144
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54e3e7e54f1e9a860800000000000000
+      internalID: 7541807490682207813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_15
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 6144
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48dbb9855c4a99cb0800000000000000
+      internalID: -4856669555640255100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_16
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 6144
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68d3a27679d8d92a0800000000000000
+      internalID: -6729066586811253370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_17
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 6144
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2cfb902d0133e10800000000000000
+      internalID: 2176101539242820287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 5632
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ec03477d8a880190800000000000000
+      internalID: -7995988798200410904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_19
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 5632
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92b4e78c2c9e64140800000000000000
+      internalID: 4703703883631708969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_20
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 5632
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cc3641127c501160800000000000000
+      internalID: 6994191866292223171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_21
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 5632
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a44d25366732ae0800000000000000
+      internalID: -1575285275686057427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_22
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 5632
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e9719e46a3b7e3a0800000000000000
+      internalID: -6636137999043036696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_23
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 5632
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df756559a4f146370800000000000000
+      internalID: 8314805217226283005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 5120
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13d9580eec51918e0800000000000000
+      internalID: -1722321404218204879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_25
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 5120
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c7e54aa6de8818a0800000000000000
+      internalID: -6334155823265749051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_26
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 5120
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd3f7b7676ea1210800000000000000
+      internalID: 1304608438629645776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_27
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 5120
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b31b764f9463c020800000000000000
+      internalID: 2360841264917320631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_28
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 5120
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f0b811f6109246f0800000000000000
+      internalID: -701840163707768588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_29
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 5120
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd6b1227b209627a0800000000000000
+      internalID: -6402271303987775777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4608
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d0cf96ae77e5f90800000000000000
+      internalID: -6962996125184029311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_31
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 4608
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5bd1c2c44cf33fc0800000000000000
+      internalID: -3516189511790765222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_32
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 4608
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07bd9ca6152da3a40800000000000000
+      internalID: 5348818754581683056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_33
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 4608
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c85aa3d3c3b5714c0800000000000000
+      internalID: -4316881403527912052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_34
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 4608
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6532b293bb200dad0800000000000000
+      internalID: -2679638775144176810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_35
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 4608
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b40729578ff9d9ee0800000000000000
+      internalID: -1252669231865892789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4096
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7fc7d70529b6e1c0800000000000000
+      internalID: -4474685611049496707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_37
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 4096
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de5af5e14a78e4e90800000000000000
+      internalID: -7039540028579535379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_38
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 4096
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72bae08126dd1b090800000000000000
+      internalID: -8020386047989994713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_39
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 4096
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e19f3237f2d4fb0800000000000000
+      internalID: -4662017867687322065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_40
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 4096
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62dc5b3049a0a8e50800000000000000
+      internalID: 6812269017184980262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_41
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 4096
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d97d4e95d9862a0800000000000000
+      internalID: -6743967432570331839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f54abd142bbfe780800000000000000
+      internalID: -8651490595363469837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_43
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b706b790fb282a2e0800000000000000
+      internalID: -2115985117901266821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_44
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f86af171670c589d0800000000000000
+      internalID: -2772598382150048113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_45
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d6a659e306438f00800000000000000
+      internalID: 1117814115131631314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_46
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 624ed15d3847c0090800000000000000
+      internalID: -8066944722962357210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_47
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 3584
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee8da404b9227d6d0800000000000000
+      internalID: -2965863779406259986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a0f1b7529da1e650800000000000000
+      internalID: 6260475801069809826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_49
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef12bead1b4ef2780800000000000000
+      internalID: -8705488102150692354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_50
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e019c55e11d9ebd0800000000000000
+      internalID: -2600317381611286303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_51
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9bf91269183cd130800000000000000
+      internalID: 3592808284406021022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_52
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0dfbca1aa4f09550800000000000000
+      internalID: 6165696901301402891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_53
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 3072
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ce6eb1ec18f55e00800000000000000
+      internalID: 1033004492481523395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_54
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69052be55385b22d0800000000000000
+      internalID: -3302448915500871530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_55
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a653feb10f85352b0800000000000000
+      internalID: -5597032123607337622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_56
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9df4a0b553c5d5460800000000000000
+      internalID: 7232037960857309145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_57
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db86d175eef286680800000000000000
+      internalID: -8761700374339032899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_58
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc3955f05e380db50800000000000000
+      internalID: 6615932872435274701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_59
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 2560
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cec345c849c1edb0800000000000000
+      internalID: -4764305616396890426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 870bae02b9b4ded20800000000000000
+      internalID: 3309384430831448184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_61
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79705923560a92a60800000000000000
+      internalID: 7649821798566266775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_62
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f7269a16c6abda0800000000000000
+      internalID: -5928306792770404506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_63
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbbc04a3d58a6fdc0800000000000000
+      internalID: -3605509333300753477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_64
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2706485b1c69f07d0800000000000000
+      internalID: -2949973472186179470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_65
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 2048
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65e11524e64991dc0800000000000000
+      internalID: -3667737220236632490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_66
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d125009224098ac80800000000000000
+      internalID: -8311234498482122211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_67
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16828c425b6856d20800000000000000
+      internalID: 3271168816918833249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_68
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edd5170dfb0e3bed0800000000000000
+      internalID: -2399327062017876514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_69
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 475f36f98a46432d0800000000000000
+      internalID: -3299901951564319372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_70
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f65aa6259199d850800000000000000
+      internalID: 6402308415068722935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_71
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 1536
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24638df91dee6e520800000000000000
+      internalID: 2731132808144107074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_72
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecbd333d13e4338c0800000000000000
+      internalID: -4020784066407965746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_73
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b045e9e7cba89c90800000000000000
+      internalID: -7162786332221816656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_74
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2113ba65d101efc0800000000000000
+      internalID: -3467488221968789201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_75
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb4df3730e2929990800000000000000
+      internalID: -7380675347609561922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_76
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc31e8f521fea4770800000000000000
+      internalID: 8595945700981609420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_77
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 1024
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb0d0594fc1683410800000000000000
+      internalID: 1457022022370513086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_78
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 497a2e4a957916080800000000000000
+      internalID: -9195902552839641196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_79
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d7a98c42e4134410800000000000000
+      internalID: 1460033666377426898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_80
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acd613fcf5054aef0800000000000000
+      internalID: -97864919467070006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_81
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86cc78fd1783e37a0800000000000000
+      internalID: -6395612359086846872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_82
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f8afe244b41a220800000000000000
+      internalID: 2495358424757997381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_83
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d1339994442149b0800000000000000
+      internalID: -5097753426153754154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LVL2ReactionSPRT_84
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be615b90cd985a8e0800000000000000
+      internalID: -1682787307604338965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 09626939fb6c6094b8a801f9f54cf6e9
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":512.0,"y":512.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      LVL2ReactionSPRT_0: -1799106583444670916
+      LVL2ReactionSPRT_1: 4683216687915235988
+      LVL2ReactionSPRT_10: 3764108357718884499
+      LVL2ReactionSPRT_11: 1745983978301422758
+      LVL2ReactionSPRT_12: 2689366570202474518
+      LVL2ReactionSPRT_13: -3687168796607649422
+      LVL2ReactionSPRT_14: 7541807490682207813
+      LVL2ReactionSPRT_15: -4856669555640255100
+      LVL2ReactionSPRT_16: -6729066586811253370
+      LVL2ReactionSPRT_17: 2176101539242820287
+      LVL2ReactionSPRT_18: -7995988798200410904
+      LVL2ReactionSPRT_19: 4703703883631708969
+      LVL2ReactionSPRT_2: -4574412797080967496
+      LVL2ReactionSPRT_20: 6994191866292223171
+      LVL2ReactionSPRT_21: -1575285275686057427
+      LVL2ReactionSPRT_22: -6636137999043036696
+      LVL2ReactionSPRT_23: 8314805217226283005
+      LVL2ReactionSPRT_24: -1722321404218204879
+      LVL2ReactionSPRT_25: -6334155823265749051
+      LVL2ReactionSPRT_26: 1304608438629645776
+      LVL2ReactionSPRT_27: 2360841264917320631
+      LVL2ReactionSPRT_28: -701840163707768588
+      LVL2ReactionSPRT_29: -6402271303987775777
+      LVL2ReactionSPRT_3: -3334797458727352029
+      LVL2ReactionSPRT_30: -6962996125184029311
+      LVL2ReactionSPRT_31: -3516189511790765222
+      LVL2ReactionSPRT_32: 5348818754581683056
+      LVL2ReactionSPRT_33: -4316881403527912052
+      LVL2ReactionSPRT_34: -2679638775144176810
+      LVL2ReactionSPRT_35: -1252669231865892789
+      LVL2ReactionSPRT_36: -4474685611049496707
+      LVL2ReactionSPRT_37: -7039540028579535379
+      LVL2ReactionSPRT_38: -8020386047989994713
+      LVL2ReactionSPRT_39: -4662017867687322065
+      LVL2ReactionSPRT_4: 1207720778375233750
+      LVL2ReactionSPRT_40: 6812269017184980262
+      LVL2ReactionSPRT_41: -6743967432570331839
+      LVL2ReactionSPRT_42: -8651490595363469837
+      LVL2ReactionSPRT_43: -2115985117901266821
+      LVL2ReactionSPRT_44: -2772598382150048113
+      LVL2ReactionSPRT_45: 1117814115131631314
+      LVL2ReactionSPRT_46: -8066944722962357210
+      LVL2ReactionSPRT_47: -2965863779406259986
+      LVL2ReactionSPRT_48: 6260475801069809826
+      LVL2ReactionSPRT_49: -8705488102150692354
+      LVL2ReactionSPRT_5: 2998680594102534226
+      LVL2ReactionSPRT_50: -2600317381611286303
+      LVL2ReactionSPRT_51: 3592808284406021022
+      LVL2ReactionSPRT_52: 6165696901301402891
+      LVL2ReactionSPRT_53: 1033004492481523395
+      LVL2ReactionSPRT_54: -3302448915500871530
+      LVL2ReactionSPRT_55: -5597032123607337622
+      LVL2ReactionSPRT_56: 7232037960857309145
+      LVL2ReactionSPRT_57: -8761700374339032899
+      LVL2ReactionSPRT_58: 6615932872435274701
+      LVL2ReactionSPRT_59: -4764305616396890426
+      LVL2ReactionSPRT_6: -7438151918976114086
+      LVL2ReactionSPRT_60: 3309384430831448184
+      LVL2ReactionSPRT_61: 7649821798566266775
+      LVL2ReactionSPRT_62: -5928306792770404506
+      LVL2ReactionSPRT_63: -3605509333300753477
+      LVL2ReactionSPRT_64: -2949973472186179470
+      LVL2ReactionSPRT_65: -3667737220236632490
+      LVL2ReactionSPRT_66: -8311234498482122211
+      LVL2ReactionSPRT_67: 3271168816918833249
+      LVL2ReactionSPRT_68: -2399327062017876514
+      LVL2ReactionSPRT_69: -3299901951564319372
+      LVL2ReactionSPRT_7: 5855648046766436690
+      LVL2ReactionSPRT_70: 6402308415068722935
+      LVL2ReactionSPRT_71: 2731132808144107074
+      LVL2ReactionSPRT_72: -4020784066407965746
+      LVL2ReactionSPRT_73: -7162786332221816656
+      LVL2ReactionSPRT_74: -3467488221968789201
+      LVL2ReactionSPRT_75: -7380675347609561922
+      LVL2ReactionSPRT_76: 8595945700981609420
+      LVL2ReactionSPRT_77: 1457022022370513086
+      LVL2ReactionSPRT_78: -9195902552839641196
+      LVL2ReactionSPRT_79: 1460033666377426898
+      LVL2ReactionSPRT_8: -4091082876682592241
+      LVL2ReactionSPRT_80: -97864919467070006
+      LVL2ReactionSPRT_81: -6395612359086846872
+      LVL2ReactionSPRT_82: 2495358424757997381
+      LVL2ReactionSPRT_83: -5097753426153754154
+      LVL2ReactionSPRT_84: -1682787307604338965
+      LVL2ReactionSPRT_9: -3919625991452806523
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
