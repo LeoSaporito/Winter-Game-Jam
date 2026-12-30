@@ -41,6 +41,9 @@ TagManager:
   - 
   - 
   m_SortingLayers:
+  - name: Background
+    uniqueID: 483373985
+    locked: 0
   - name: Particles
     uniqueID: 3696301277
     locked: 0
