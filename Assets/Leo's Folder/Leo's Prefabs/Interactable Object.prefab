@@ -359,8 +359,10 @@ MonoBehaviour:
   xKnockbackPower: 0.3
   yKnockbackPower: 0.3
   isThrown: 0
-  delay: 0
+  delay: 1
   throwDeceleration: 1.05
+  boxShake: {fileID: 0}
+  boxShakeFrequency: 1
 --- !u!114 &726557983944242799
 MonoBehaviour:
   m_ObjectHideFlags: 0

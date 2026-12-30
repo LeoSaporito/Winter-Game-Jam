@@ -44,11 +44,14 @@ public class PhysicsObject : MonoBehaviour
     public bool isThrown;
     public float delay;
     public float throwDeceleration;
+    public BoxShake boxShake;
+    public float boxShakeFrequency;
 
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
         col = GetComponent<Collider2D>();
+        boxShake = GetComponent<BoxShake>();
 
         gravity = -2 * apexHeight / Mathf.Pow(apexTime, 2);
         terminalVelocity = gravity * apexTime;
@@ -191,9 +194,15 @@ public class PhysicsObject : MonoBehaviour
         }
         yield return new WaitForSeconds(delay);
 
+        boxShake.StartShakeCoroutine(boxShakeFrequency);
+
+        yield return new WaitForSeconds(delay);
+
         isGravity = true;
         isThrown = false;
         throwCoroutine = null;
+        boxShake.StopShakeCoroutine();
+
         yield return null;
     }
 }
