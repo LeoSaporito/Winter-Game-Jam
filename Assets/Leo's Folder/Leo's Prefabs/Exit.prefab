@@ -104,7 +104,7 @@ GameObject:
   - component: {fileID: 799179100364289166}
   m_Layer: 0
   m_Name: Exit
-  m_TagString: Exit Door
+  m_TagString: ExitDoor
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

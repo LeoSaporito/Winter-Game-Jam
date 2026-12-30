@@ -656,6 +656,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Exit
       objectReference: {fileID: 0}
+    - target: {fileID: 6136942552362437704, guid: 3b8ab4c874c43b34c919b70c72e636ce, type: 3}
+      propertyPath: m_TagString
+      value: ExitDoor
+      objectReference: {fileID: 0}
     - target: {fileID: 7038843179112815802, guid: 3b8ab4c874c43b34c919b70c72e636ce, type: 3}
       propertyPath: m_LocalPosition.y
       value: 0.66

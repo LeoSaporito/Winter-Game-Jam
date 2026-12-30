@@ -38,8 +38,8 @@ public class BoxAnimation : MonoBehaviour
             }
             pickupParticles.Play();
 
-            SoundManager.instance.PlaySoundClip(pickupSfx, transform, 1f);
-            FadeVolume(dragSfx, 1, .3f);
+            SoundManager.instance.PlaySoundClip(pickupSfx, transform, .2f);
+            FadeVolume(dragSfx, .5f, .3f);
         }
         if (!box.isGrabbed && wasGrabbed)
         {

@@ -131,7 +131,7 @@ public class PlayerAnimation : MonoBehaviour
         AudioClip randomClip = randomInt == 0 ? step1Sfx : step2Sfx;
 
         StepParticles.Play();
-        SoundManager.instance.PlaySoundClip(randomClip, transform, 1);
+        SoundManager.instance.PlaySoundClip(randomClip, transform, .5f);
     }
 
     public void PlayJumpParticles()

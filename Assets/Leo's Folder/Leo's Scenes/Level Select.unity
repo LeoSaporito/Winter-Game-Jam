@@ -190,11 +190,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5696666825530760857, guid: 3b874af3d20c8cd4db7d14afffa3f091, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 2.59
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5696666825530760857, guid: 3b874af3d20c8cd4db7d14afffa3f091, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -3.42
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5696666825530760857, guid: 3b874af3d20c8cd4db7d14afffa3f091, type: 3}
       propertyPath: m_LocalPosition.z
@@ -233,6 +233,37 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 3b874af3d20c8cd4db7d14afffa3f091, type: 3}
+--- !u!1 &423055373
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 423055374}
+  m_Layer: 0
+  m_Name: DoorReference
+  m_TagString: ExitDoor
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &423055374
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 423055373}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.85503, y: -1.21804, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &605958280
 GameObject:
   m_ObjectHideFlags: 0
@@ -450,7 +481,7 @@ Transform:
   m_GameObject: {fileID: 617200271}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1.06511, y: -0.15108, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1034,11 +1065,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 335057183678077984, guid: 7bff5e28fdb972640955bd54d02d59bf, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -1.06511
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 335057183678077984, guid: 7bff5e28fdb972640955bd54d02d59bf, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.15108
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 335057183678077984, guid: 7bff5e28fdb972640955bd54d02d59bf, type: 3}
       propertyPath: m_LocalPosition.z
@@ -3433,3 +3464,4 @@ SceneRoots:
   - {fileID: 241972932}
   - {fileID: 1984447458}
   - {fileID: 2053539610}
+  - {fileID: 423055374}

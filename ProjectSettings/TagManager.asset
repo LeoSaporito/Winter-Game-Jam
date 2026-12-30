@@ -6,8 +6,8 @@ TagManager:
   tags:
   - Interactable
   - Ground
-  - Exit Door
   - CameraReference
+  - ExitDoor
   layers:
   - Default
   - TransparentFX
