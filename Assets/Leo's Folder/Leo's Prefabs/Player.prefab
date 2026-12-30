@@ -140,6 +140,37 @@ MonoBehaviour:
   step2Sfx: {fileID: 8300000, guid: 3de83019d51f9f04f82d4ba76a079224, type: 3}
   jumpSfx: {fileID: 8300000, guid: d097b516f269c2f4f8e01c673d3bb529, type: 3}
   landSfx: {fileID: 8300000, guid: a856b7f8de8b5eb4fa7bd17f9f2e7bd9, type: 3}
+--- !u!1 &2384196219290290088
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 151005688457942013}
+  m_Layer: 0
+  m_Name: Grab Position
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &151005688457942013
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2384196219290290088}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.46, y: 0.36, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1826870944591253284}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &5092050755015873713
 GameObject:
   m_ObjectHideFlags: 0
@@ -428,9 +459,11 @@ MonoBehaviour:
   accelerationTime: 0.1
   decelerationTime: 0.15
   jumpHeight: 2.5
+  canJumpInfinite: 1
   grabMaxSpeed: 5
   grabAccelerationTime: 1
   grabDecelerationTime: 0.1
+  grabObjOffset: {x: 2, y: 0, z: 0}
 --- !u!114 &794584968548241508
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -499,7 +532,8 @@ Transform:
   m_LocalPosition: {x: 0.31, y: 0.22, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 151005688457942013}
   m_Father: {fileID: 5696666825530760857}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!61 &47670648062660330
@@ -563,6 +597,7 @@ MonoBehaviour:
   playerPhysics: {fileID: 3634497703793437238}
   detectedObject: {fileID: 0}
   grabbedObj: {fileID: 0}
+  grabPosition: {fileID: 2384196219290290088}
   isGrabbing: 0
   pickupHeight: 0.5
 --- !u!114 &4748051590824626195
