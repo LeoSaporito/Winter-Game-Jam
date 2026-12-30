@@ -28,9 +28,13 @@ public class StageManager : MonoBehaviour
     public void LevelRestart()
     {
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+
+        FindFirstObjectByType<MusicManager>().ChangeMusicTrack();
     }
     public void ExitLevel()
     {
         SceneManager.LoadScene("Level Select");
+
+        FindFirstObjectByType<MusicManager>().ChangeMusicTrack();
     }
 }
