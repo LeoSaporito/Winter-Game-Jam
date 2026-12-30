@@ -16,15 +16,17 @@ public class ExitStage : MonoBehaviour
     private void Start()
     {
         levelManager = FindFirstObjectByType<LevelManager>();
-        popUp = GetComponentInChildren<PopUp>().gameObject;        
+        popUp = GetComponentInChildren<PopUp>().gameObject;
+        animator = GetComponentInChildren<Animator>();
     }
 
     private void Update()
     {
         if (isAtExit)
         {
-            animator.SetBool("IsInRange", true);
+            animator.SetBool("IsExit", true);
             animator.SetTrigger("PlayAnimation");
+            animator.SetBool("IsInRange", true);
 
             if (Keyboard.current.enterKey.wasPressedThisFrame)
             {
