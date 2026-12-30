@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
@@ -10,27 +11,31 @@ public class ExitStage : MonoBehaviour
     [Header("Data")]
     [SerializeField] private bool isAtExit;
     [SerializeField] private GameObject popUp;
+    [SerializeField] private Animator animator;
 
-    private void Awake()
+    private void Start()
     {
         levelManager = FindFirstObjectByType<LevelManager>();
         popUp = GetComponentInChildren<PopUp>().gameObject;
-    }    
+        animator = GetComponentInChildren<Animator>();
+    }
 
     private void Update()
     {
         if (isAtExit)
         {
-            popUp.SetActive(true);
+            animator.SetBool("IsExit", true);
+            animator.SetTrigger("PlayAnimation");
+            animator.SetBool("IsInRange", true);
 
             if (Keyboard.current.enterKey.wasPressedThisFrame)
             {
-                SceneManager.LoadScene("Level Select");
+                levelManager.LoadingNextScene("Level Select");
             }
         }
         else
         {
-            popUp.SetActive(false);
+            animator.SetBool("IsInRange", false);
         }
     }
 

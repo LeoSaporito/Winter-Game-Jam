@@ -160,6 +160,7 @@ MonoBehaviour:
   levelName: Level 1
   popUp: {fileID: 5334435814223091186}
   isAtHut: 0
+  animator: {fileID: 0}
 --- !u!1001 &7658143726588272855
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -168,6 +169,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2249786268474502234}
     m_Modifications:
+    - target: {fileID: 320912664520189331, guid: 08a86029e84c33e478f32332bf1a6dd6, type: 3}
+      propertyPath: m_text
+      value: Level 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2208514897737701610, guid: 08a86029e84c33e478f32332bf1a6dd6, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2324007186819036453, guid: 08a86029e84c33e478f32332bf1a6dd6, type: 3}
       propertyPath: m_Name
       value: PopUp

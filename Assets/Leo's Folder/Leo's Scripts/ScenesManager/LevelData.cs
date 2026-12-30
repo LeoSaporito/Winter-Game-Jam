@@ -11,27 +11,28 @@ public class LevelData : MonoBehaviour
     [SerializeField] private string levelName;
     [SerializeField] private GameObject popUp;
     [SerializeField] private bool isAtHut;
+    [SerializeField] private Animator animator;
 
     private void Awake()
     {
         levelManager = FindFirstObjectByType<LevelManager>();
+        animator = GetComponentInChildren<Animator>();
     }
     private void Update()
     {
         if (isAtHut)
         {
-            popUp.SetActive(true);
+            animator.SetBool("IsInRange", true);
+            animator.SetTrigger("PlayAnimation");
 
             if (Keyboard.current.enterKey.wasPressedThisFrame)
             {
-                SceneManager.LoadScene(levelName);
-
-                FindFirstObjectByType<MusicManager>().ChangeMusicTrack();
+                levelManager.LoadingNextScene(levelName);                
             }
         }
         else
         {
-            popUp.SetActive(false);
+            animator.SetBool("IsInRange", false);
         }
     }
     private void OnTriggerEnter2D(Collider2D collision)

@@ -5,6 +5,7 @@ using UnityEngine.SceneManagement;
 public class StageManager : MonoBehaviour
 {
     [SerializeField] private PlayerMovement playerMovement;
+    [SerializeField] private LevelManager levelManager;
 
     [Header("Level Completed Data")]
     [SerializeField] private float levelCompleteDelay;
@@ -12,6 +13,7 @@ public class StageManager : MonoBehaviour
     private void Awake()
     {
         playerMovement = FindFirstObjectByType<PlayerMovement>();
+        levelManager = FindFirstObjectByType<LevelManager>();
     }
     public void LevelCompleted()
     {
@@ -27,14 +29,10 @@ public class StageManager : MonoBehaviour
     }
     public void LevelRestart()
     {
-        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
-
-        FindFirstObjectByType<MusicManager>().ChangeMusicTrack();
+        levelManager.LoadingNextScene(SceneManager.GetActiveScene().name);
     }
     public void ExitLevel()
     {
-        SceneManager.LoadScene("Level Select");
-
-        FindFirstObjectByType<MusicManager>().ChangeMusicTrack();
+        levelManager.LoadingNextScene("Level Select");
     }
 }

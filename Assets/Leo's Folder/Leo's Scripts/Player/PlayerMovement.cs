@@ -70,7 +70,7 @@ public class PlayerMovement : MonoBehaviour
         {
             movement.x += 1;
 
-            if (!facingRight && !playerGrab.isGrabbing)
+            if (!facingRight)
             {
                 direction = 1;
 
@@ -81,7 +81,7 @@ public class PlayerMovement : MonoBehaviour
         {
             movement.x -= 1;            
 
-            if (facingRight && !playerGrab.isGrabbing)
+            if (facingRight)
             {
                 direction = -1;
 

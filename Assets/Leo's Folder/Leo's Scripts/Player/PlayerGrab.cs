@@ -51,8 +51,10 @@ public class PlayerGrab : MonoBehaviour
         }
     }
     public void Grab()
-    {        
+    {
         grabbedObj = detectedObject;
+
+        grabbedObj.transform.SetParent(transform); // <<-- Temp Fix
 
         PhysicsObject objPhysicsObject = grabbedObj.GetComponent<PhysicsObject>();
 
@@ -68,7 +70,9 @@ public class PlayerGrab : MonoBehaviour
         {
             PhysicsObject objPhysicsObject = grabbedObj.GetComponent<PhysicsObject>();
             objPhysicsObject.ReleaseBox();
-            
+
+            grabbedObj.transform.SetParent(null); // <<-- Temp Fix
+
             isGrabbing = false;
             grabbedObj = null;
         }
