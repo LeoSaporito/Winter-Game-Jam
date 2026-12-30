@@ -8,6 +8,17 @@ public class TransitionCanvas : MonoBehaviour
 
     private void Awake()
     {
+        int numberOfMusicManager = FindObjectsByType<MusicManager>(FindObjectsSortMode.None).Length;
+
+        if (numberOfMusicManager > 1)
+        {
+            Destroy(gameObject);
+        }
+        else
+        {
+            DontDestroyOnLoad(gameObject);
+        }
+
         transitionAnimator = GetComponent<Animator>();
     }
     private void Update()
@@ -19,7 +30,7 @@ public class TransitionCanvas : MonoBehaviour
     }
     public void PlayTransition()
     {
-        transitionAnimator.SetTrigger("LittleGuy");
-        loadingAnimator.SetTrigger("Loading");
+        transitionAnimator.SetTrigger("Loading");
+        loadingAnimator.SetTrigger("LittleGuy");
     }
 }

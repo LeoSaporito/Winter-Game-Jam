@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
@@ -10,12 +11,12 @@ public class ExitStage : MonoBehaviour
     [Header("Data")]
     [SerializeField] private bool isAtExit;
     [SerializeField] private GameObject popUp;
-
-    private void Awake()
+   
+    private void Start()
     {
         levelManager = FindFirstObjectByType<LevelManager>();
-        popUp = GetComponentInChildren<PopUp>().gameObject;
-    }    
+        popUp = GetComponentInChildren<PopUp>().gameObject;        
+    }
 
     private void Update()
     {
@@ -25,7 +26,7 @@ public class ExitStage : MonoBehaviour
 
             if (Keyboard.current.enterKey.wasPressedThisFrame)
             {
-                SceneManager.LoadScene("Level Select");
+                levelManager.LoadingNextScene("Level Select");
             }
         }
         else
