@@ -130,6 +130,7 @@ GameObject:
   - component: {fileID: 464807384}
   - component: {fileID: 464807385}
   - component: {fileID: 464807386}
+  - component: {fileID: 464807387}
   m_Layer: 0
   m_Name: Backwall3
   m_TagString: Untagged
@@ -233,6 +234,21 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &464807387
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 464807383}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1d8be16167c1e44d8263aeecdca2d90, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ParallaxLayer
+  cameraTransform: {fileID: 0}
+  parallaxRatio: 0.2
+  heightExtend: 0
 --- !u!114 &593769570 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 2803828097541163862, guid: 21f87cafb3c31f846bf265e2a114e2ff, type: 3}
@@ -9118,7 +9134,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6365053949208123341, guid: 837060b988b5268418d8e5f05e4c66cf, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.34
+      value: 1.89
       objectReference: {fileID: 0}
     - target: {fileID: 6365053949208123341, guid: 837060b988b5268418d8e5f05e4c66cf, type: 3}
       propertyPath: m_LocalPosition.z
