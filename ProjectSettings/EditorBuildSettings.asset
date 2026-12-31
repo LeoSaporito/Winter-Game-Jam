@@ -12,13 +12,13 @@ EditorBuildSettings:
     path: Assets/Leo's Folder/Leo's Scenes/Level Select.unity
     guid: 9bf8b62b5b9a57e44bc4a1151d28cfed
   - enabled: 1
-    path: Assets/Leo's Folder/Leo's Scenes/Level 1.unity
+    path: Assets/Leo's Folder/Leo's Scenes/Level 3.unity
     guid: efdadd84890a7734f87571e14a5b97bf
   - enabled: 1
-    path: Assets/Leo's Folder/Leo's Scenes/Level 3.unity
+    path: Assets/Leo's Folder/Leo's Scenes/Level 2.unity
     guid: e93b56cea5b89154ebc8fa0bb962e9e9
   - enabled: 1
-    path: Assets/Leo's Folder/Leo's Scenes/Level 2.unity
+    path: Assets/Leo's Folder/Leo's Scenes/Level 1.unity
     guid: 42a74b73eb18fcb4d9ca6b91c9774d79
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
