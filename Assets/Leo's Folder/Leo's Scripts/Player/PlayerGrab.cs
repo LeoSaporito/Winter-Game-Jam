@@ -61,6 +61,7 @@ public class PlayerGrab : MonoBehaviour
         if (grabbedObj.CompareTag("Interactable") && grabbedObj != null)
         {           
             PhysicsObject objPhysicsObject = grabbedObj.GetComponent<PhysicsObject>();
+            objPhysicsObject.InitializePlayerGrab(this);
 
             float moveObjToHandsX = Mathf.MoveTowards(grabPosition.transform.position.x, objPhysicsObject.transform.position.y, objPhysicsObject.deceleration * Time.deltaTime);
             float moveObjToHandsY = Mathf.MoveTowards(objPhysicsObject.transform.position.y, grabPosition.transform.position.y, objPhysicsObject.deceleration * Time.deltaTime);

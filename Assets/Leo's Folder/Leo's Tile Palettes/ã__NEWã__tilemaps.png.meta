@@ -262,6 +262,28 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: "\xE3__NEW\xE3__tilemaps_7"
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 500
+        width: 499
+        height: 499
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d4bb7009ee36284da70b7e27e4c8b36
+      internalID: -1426943671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -283,6 +305,7 @@ TextureImporter:
       "\xE3__NEW\xE3__tilemaps_4": 2125883333
       "\xE3__NEW\xE3__tilemaps_5": 702450639
       "\xE3__NEW\xE3__tilemaps_6": -1939182953
+      "\xE3__NEW\xE3__tilemaps_7": -1426943671
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

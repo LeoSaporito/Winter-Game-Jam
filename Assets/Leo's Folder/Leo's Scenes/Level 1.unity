@@ -167,6 +167,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ParallaxLayer
   cameraTransform: {fileID: 0}
   parallaxRatio: 0.2
+  heightExtend: 0
 --- !u!95 &221194113
 Animator:
   serializedVersion: 7
